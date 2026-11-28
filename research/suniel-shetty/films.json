@@ -2327,7 +2327,7 @@
     "character": "Himself",
     "role_type": "Self appearance",
     "source_ids": "SOURCE-001; SOURCE-066",
-    "research_notes": "Filmography notes: Guest appearance. The appearance is not corroborated by any fetched source: the article's cast list, the Rediff review and the BBC review were all checked and none names him. It is kept on the filmography's 'guest appearance' note (SOURCE-001). Phase 3: Virgin EMI, listed among the song composers, is the soundtrack label and was removed from song_composer. Phase 3 (2026-11-26): the copy of the Page 3 article downloaded in phase 3 (SOURCE-066) lists 'Sunil Shetty as himself (cameo appearance)' in its cast, which corroborates the guest appearance. The phase-2 note above says the cast list did not name him: either the article has changed since, or the 'Sunil' spelling was missed. Confidence is left at Low pending review.",
+    "research_notes": "Filmography notes: Guest appearance. The appearance is not corroborated by any fetched source: the article's cast list, the Rediff review and the BBC review were all checked and none names him. It is kept on the filmography's 'guest appearance' note (SOURCE-001). Phase 3: Virgin EMI, listed among the song composers, is the soundtrack label and was removed from song_composer. Phase 3 (2026-11-26): the copy of the Page 3 article downloaded in phase 3 (SOURCE-066) lists 'Sunil Shetty as himself (cameo appearance)' in its cast, which corroborates the guest appearance. The phase-2 note above says the cast list did not name him: either the article has changed since, or the 'Sunil' spelling was missed. Confidence is left at Low pending review. Confidence raised from Low to Medium on 2026-11-26 by user decision, on the strength of the article's cast-list entry 'Sunil Shetty as himself (cameo appearance)'; no fetched review describes the appearance.",
     "genre": "Drama",
     "secondary_genre": "Social drama",
     "character_occupation": "Film actor (himself)",
@@ -2340,7 +2340,7 @@
     "character_outcome": "Not applicable",
     "romance_presence": "None",
     "relationship_classification": "No meaningful romance",
-    "confidence": "Low"
+    "confidence": "Medium"
   },
   {
     "film_id": "FILM-068",
