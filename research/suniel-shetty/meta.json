@@ -1,6 +1,37 @@
 {
   "actor": "Suniel Shetty",
   "research_cutoff": "2026-10-28",
-  "scope_note": "Released feature-film acting appearances by Suniel Shetty (born 11 August 1961), from his debut lead in Balwaan (1992) to Welcome to the Jungle (June 2026), through the research cutoff of 28 October 2026. Includes lead, co-lead, supporting and antagonist roles, anthology segments (Darna Zaroori Hai, Dus Kahaniyaan), special and guest appearances, appearances as himself, a voice role (Delhi Safari), streaming premieres (Operation Fryday on ZEE5, Nadaaniyan on Netflix), and his work in Malayalam, Tamil, Telugu, Kannada, Tulu, Marathi, English (Don't Stop Dreaming) and Turkish (Miras). The spine is the Wikipedia article 'Suniel Shetty filmography', whose acting credits sit in two tables (Hindi, 119 rows; non-Hindi, 14 rows); of those 133 rows, 131 are kept. Excluded: Sweetheart (1993), a short film; and Chirayu (listed as a 2011 Hindi guest appearance), which could not be verified — the only film of that name located is a 2014 Kannada release whose cast lists do not name him. Considered and not added: Ek Hindustani (2003), a lead role whose article gives a release date but which its director's own article marks unreleased; and Paltan (2018), for which he was announced but which released without him. Also excluded: producer-only credits (Bhagam Bhag, EMI, Mumbai Chakachak), web series (Dharavi Bank, Hunter Tootega Nahi Todega) and television. Six films have no Wikipedia article and rest on year lists, Box Office India, a newspaper review, a Turkish film database and a streaming listing: Raghuveer (1995), Khanjar: The Knife (2003), Miras (2008), Barood (2010), Raada Rox (2011) and 2 Chehare (2015).",
-  "career_phases": []
+  "scope_note": "Released feature-film acting appearances by Suniel Shetty (born 11 August 1961), from his debut lead in Balwaan (1992) to Welcome to the Jungle (June 2026), through the research cutoff of 28 October 2026. Includes lead, co-lead, supporting and antagonist roles, anthology segments (Darna Zaroori Hai, Dus Kahaniyaan), special and guest appearances, appearances as himself, a voice role (Delhi Safari), streaming premieres (Operation Fryday on ZEE5, Nadaaniyan on Netflix), and his work in Malayalam, Tamil, Telugu, Kannada, Tulu, Marathi, English (Don't Stop Dreaming) and Turkish (Miras). The spine is the Wikipedia article 'Suniel Shetty filmography', whose acting credits sit in two tables (Hindi, 119 rows; non-Hindi, 14 rows); of those 133 rows, 131 are kept. Excluded: Sweetheart (1993), a short film; and Chirayu (listed as a 2011 Hindi guest appearance), which could not be verified — the only film of that name located is a 2014 Kannada release whose cast lists do not name him. Considered and not added: Ek Hindustani (2003), a lead role whose article gives a release date but which its director's own article marks unreleased; and Paltan (2018), for which he was announced but which released without him. Also excluded: producer-only credits (Bhagam Bhag, EMI, Mumbai Chakachak), web series (Dharavi Bank, Hunter Tootega Nahi Todega) and television. Six films have no Wikipedia article and rest on year lists, Box Office India, a newspaper review, a Turkish film database and a streaming listing: Raghuveer (1995), Khanjar: The Knife (2003), Miras (2008), Barood (2010), Raada Rox (2011) and 2 Chehare (2015). Awards scope: every result in which Shetty is himself the recipient is recorded, from any organisation; all Filmfare and National Film Award results for his films are recorded in full, wins and nominations alike, including Filmfare Awards South for his South Indian films; and from every other organisation only film-level honours are recorded: Best Film, Best Director and its variants, and festival prizes to the film. Co-star, music and technical results from bodies such as IIFA, the Screen Awards, Zee Cine, Stardust, SIIMA and the Kerala State Film Awards are therefore deliberately absent. The 71st Filmfare Awards, for 2025 films, have no article yet, so his 2025 and 2026 releases have not been checked against Filmfare.",
+  "career_phases": [
+    {
+      "phase": "Action-hero lead",
+      "start_year": 1992,
+      "end_year": 1996,
+      "summary": "From his debut in Balwaan (1992, a hit) through Krishna (1996), 17 of his 18 films are leads, co-leads or ensemble leads, all in Hindi and mostly action films. Mohra (1994, a super hit, with Akshay Kumar and Raveena Tandon) and Dilwale (1994, his first Filmfare nomination) are the peaks. The 9 romances of the period score the lowest pair friction of his career (1.4) against high external opposition (7.0): the heroine is someone he protects or avenges, not someone he argues with."
+    },
+    {
+      "phase": "Character turn: soldier, villain and comedian",
+      "start_year": 1997,
+      "end_year": 2004,
+      "summary": "Border (1997), the year's highest-grossing Hindi film, in which he was a supporting player and Filmfare-nominated, begins a widening range across 48 films. War films with J. P. Dutta (Border, Refugee, LOC Kargil); Hera Pheri (2000), the comedy that later became a franchise; and a run of possessive or villainous parts: Dhadkan (2000) won him his only Filmfare award, for Best Villain, and Main Hoon Na (2004) another villain nomination. The 27 romances of the period nearly treble pair friction (4.1) and lower relationship health (4.6)."
+    },
+    {
+      "phase": "Multi-starrers, comedies and guest spots",
+      "start_year": 2005,
+      "end_year": 2010,
+      "summary": "36 films, about half as an ensemble or supporting member: Phir Hera Pheri (2006, a super hit), Dus, De Dana Dan, Shootout at Lokhandwala, and appearances as himself in Welcome and Om Shanti Om. Only 10 romances in six years. Red Alert: The War Within (2010), one of his four leads in the period, won him the Best Actor award at the South Asian International Film Festival."
+    },
+    {
+      "phase": "Sparse output and regional films",
+      "start_year": 2011,
+      "end_year": 2019,
+      "summary": "17 films in nine years, 8 of them cameos, self appearances or a voice role (Delhi Safari, 2012), and 5 outside Hindi, among them Raada Rox (Marathi), Kalimannu (Malayalam) and his Kannada debut, Pailwaan (2019). Two romances in the whole period."
+    },
+    {
+      "phase": "Pan-Indian character actor and franchise returns",
+      "start_year": 2020,
+      "end_year": 2026,
+      "summary": "12 films through the research cutoff, only one a co-lead (Kesari Veer, 2025), and five in Tamil, Telugu, Malayalam and Kannada/Tulu: the villain of Darbar (2020, a SIIMA nomination), Mosagallu, Marakkar: Lion of the Arabian Sea (2021, the National Award for Best Feature Film) and Ghani. Nadaaniyan (2025) casts him as a father. Border 2 (2026) brings back his Border character only in a closing tribute, and Welcome to the Jungle (2026) gives him a main role in the Welcome series, in which he first appeared as himself in 2007."
+    }
+  ]
 }
