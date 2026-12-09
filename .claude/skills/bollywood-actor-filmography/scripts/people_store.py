@@ -19,13 +19,17 @@ usage (run from the project root):
   people_store.py sync RESEARCH_DIR [--adopt] [--dry-run]
         after phase 3: register the actor's rows in the store and report where they disagree with it;
         --adopt takes the actor's values for shared fields that differ
-  people_store.py report [--store PATH] [--review]
+  people_store.py report [--review]
+        counts, and with --review every conflict, review note and title variant
+
+--store PATH, given before the command, points any command at another store file.
 
 Identity: a record is keyed on the person's Wikipedia article when a row cites one whose title matches the name
 (same words, the name's words contained in the title, or initials: "S. D. Burman" = "Sachin Dev Burman"), and
 otherwise on the normalised name and the aliases seen. A cited article whose title does not match the name (a
-banner citing its founder's article) is kept as a source but never used for identity. Ambiguous names and title
-variants are flagged in the record's "review" list rather than resolved silently.
+banner citing its founder's article) is kept as a source but never used for identity. Ambiguous names and homonyms
+are flagged in the record's "review" list, and other article titles for the same person go in "title_variants",
+rather than being resolved silently.
 """
 import argparse, difflib, json, re, sys, urllib.parse
 from pathlib import Path
@@ -292,10 +296,6 @@ def cmd_seed(a):
     if not a.dry_run:
         st.save()
         print("wrote", st.path)
-
-
-def roster_index(act):
-    return {r["person_id"]: r for r in act.roster}
 
 
 def cmd_match(a):
