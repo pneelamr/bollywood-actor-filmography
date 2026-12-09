@@ -1,0 +1,66 @@
+{
+ "_note": "Identity decisions for people_store.py seed. 'same': rows that are one collaborator under different spellings, with the evidence. 'possible': unproven candidates, kept as separate records and listed in each record's review.",
+ "same": [
+  {
+   "refs": [
+    "rishi-kapoor/PERSON-527",
+    "aamir-khan/PERSON-219",
+    "shah-rukh-khan/PERSON-361"
+   ],
+   "evidence": "rishi-kapoor's row says Uttank Vora's cinema career began with Pehla Nasha (1993), the film credited to Uttankk V. Vora for aamir-khan and shah-rukh-khan."
+  },
+  {
+   "refs": [
+    "suniel-shetty/PERSON-477",
+    "shah-rukh-khan/PERSON-322"
+   ],
+   "evidence": "suniel-shetty's row says Sanjay Masoom is credited on some projects as Sanjay Masoomm and lists Alag (2006), shah-rukh-khan's film credited to Sanjay Masoom."
+  },
+  {
+   "refs": [
+    "suniel-shetty/PERSON-541",
+    "rishi-kapoor/PERSON-505"
+   ],
+   "evidence": "suniel-shetty's row credits Suresh Grover on Pyar Ke Kabil (1987), rishi-kapoor's film credited to Suresh K Grover."
+  },
+  {
+   "refs": [
+    "suniel-shetty/PERSON-336",
+    "amitabh-bachchan/PERSON-178"
+   ],
+   "evidence": "amitabh-bachchan's row says MAD Films is credited as MAD Entertainment Ltd.; suniel-shetty's row credits it on Cheeni Kum (2007), one of amitabh-bachchan's films."
+  },
+  {
+   "refs": [
+    "amitabh-bachchan/PERSON-209",
+    "suniel-shetty/PERSON-126",
+    "shah-rukh-khan/PERSON-307"
+   ],
+   "evidence": "suniel-shetty's and amitabh-bachchan's rows say the company is also known as Sahara Motion Pictures, the name credited for shah-rukh-khan."
+  }
+ ],
+ "possible": [
+  {
+   "refs": [
+    "shashi-kapoor/PERSON-123",
+    "suniel-shetty/PERSON-216",
+    "aamir-khan/PERSON-096"
+   ],
+   "note": "B/V spelling variant; Jawani Zindabad (1990) falls inside Banmali's 1975-1995 credits, but no source links the two."
+  },
+  {
+   "refs": [
+    "shashi-kapoor/PERSON-227",
+    "rishi-kapoor/PERSON-334"
+   ],
+   "note": "spelling variant; no source says Mohan Segal (1921-2005, active mainly in the 1950s-60s) directed Sher Dil (1990)."
+  },
+  {
+   "refs": [
+    "rishi-kapoor/PERSON-226",
+    "rishi-kapoor/PERSON-227"
+   ],
+   "note": "rishi-kapoor's two rows each say they may be the same producer; unconfirmed."
+  }
+ ]
+}

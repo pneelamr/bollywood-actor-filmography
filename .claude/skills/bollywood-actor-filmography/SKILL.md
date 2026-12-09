@@ -45,25 +45,43 @@ $PY $EX reviews WORK research/<actor-slug> --ids FILM-001-FILM-030 --terms "<Sur
 
 ### Batch and research scripts
 
-Five more scripts in `scripts/` carry the per-phase batch workflow. The merge scripts take the research directory first, upsert by ID, are idempotent, and accept `--dry-run`, so a batch can be checked before it is applied. Run them from the project root: `webtext.py` resolves the skill path relatively.
+Six more scripts in `scripts/` carry the per-phase batch workflow. The merge scripts take the research directory first, upsert by ID, are idempotent, and accept `--dry-run`, so a batch can be checked before it is applied. Run them from the project root: `webtext.py` resolves the skill path relatively.
 
 ```bash
 S=.claude/skills/bollywood-actor-filmography/scripts
 R=research/<actor-slug>
 $PY $S/merge_batch.py $R --sources S.json --films A.json B.json --romances R1.json [--dry-run]
-$PY $S/merge_collaborators.py $R $R/collaborator_roster.json C1.json [--dry-run]
+$PY $S/merge_collaborators.py $R $R/collaborator_roster.json C1.json [--layer] [--dry-run]
 $PY $S/merge_cast.py $R CAST1.json --actor "<Actor Name>" [--dry-run]
 $PY $S/fetch_people.py $R/collaborator_roster.json WORK/people 46 90 [--titles extra.json]
 $PY $S/webtext.py WORK $R spec.json
+$PY $S/people_store.py match $R [--write] [--link PERSON-001=COLLAB-0001 ...]
+$PY $S/people_store.py prefill $R PERSON-001 PERSON-045 -o P1.json [--dry-run]
+$PY $S/people_store.py sync $R [--adopt] [--dry-run]
 ```
 
 * **`merge_batch.py`** (phase 2) upserts films, romances and sources. Films files map `film_id` to fields, with three special keys: `add_sources` merges into `source_ids`, `notes_add` appends to `research_notes`, and `overwrite` lists the keys allowed to replace a non-empty existing value. Source rows get `film_ids` and `pairing_ids` back-links for every reference automatically.
-* **`merge_collaborators.py`** (phase 3) upserts collaborator rows, checks `person_id`, name and `film_ids` against the frozen roster and reports drift, leaves `collaboration_count` for the build to derive, and fills `collaboration_film_ids` from the roster when a row omits it. It does not touch `sources.json`: the Sources sheet has no person column, so there is no reverse back-link to write.
+* **`merge_collaborators.py`** (phase 3) upserts collaborator rows, checks `person_id`, name and `film_ids` against the frozen roster and reports drift, leaves `collaboration_count` for the build to derive, and fills `collaboration_film_ids` from the roster when a row omits it. It does not touch `sources.json`: the Sources sheet has no person column, so there is no reverse back-link to write. With `--layer`, rows for the same `person_id` in several input files are combined key by key, later files winning and `source_ids` accumulating, so hand-written rows can be laid over a `people_store.py prefill` file.
 * **`merge_cast.py`** (phase 4) upserts ensemble rows, checks both controlled vocabularies, drops the derived `film` and `release_year`, and warns when a row names the selected actor himself. That last check takes the name from the research directory's `meta.json`, so it is correct for any actor; `--actor` overrides it, and the check is skipped with no false positives if neither is available.
 * **`fetch_people.py`** (phase 3) fetches roster entries `PERSON-<START>` to `PERSON-<END>` as raw wikitext into `OUTDIR/<person_id>.txt` and follows one `#REDIRECT`. `--titles` maps a `person_id` to an explicit Wikipedia title when the article title differs from the credit. **A missing article returns a ~1929-byte HTML error page rather than an empty body**, so never trust the script's own found/missing report: reject anything starting with `<!DOCTYPE` or containing "Wikimedia Error", then read each article's short description to confirm it describes the right person in the right profession. Well-formed articles about the wrong person pass every size and keyword check.
 * **`webtext.py`** fetches cited non-Wikipedia pages and keeps only the paragraphs matching given terms. Each row of `spec.json` is `{"film": "FILM-001", "domain": "rediff.com", "terms": ["<Surname>", "chemistry"], "cap": 1500, "url": "..."}`. `domain` is required even when `url` is given; without `url` it takes the first `|url=` in the film's cached wikitext containing `domain`, and `cap` defaults to 1500.
   * It reads only `<p>`, `<li>`, `<h1>` and `<h2>` text longer than 40 characters, so Blogger post bodies (`div.post-body`, which separates lines with `<br>`) come back empty and must be extracted directly.
   * It caches pages to `WORK/html/<md5>.html` and **returns an empty string with no error when `WORK/html/` does not exist**. Create that directory when reusing a previous session's scratchpad, or every fetch silently yields nothing.
+
+### Shared collaborator store
+
+`research/_people/people.json` keeps one record per collaborator across every actor researched in the project, so a director or composer researched for one actor is not researched again for the next. Each record (`COLLAB-0001`) holds the facts that do not depend on the actor: `birth_year`, `death_year`, `years_active`, `industry`, `career_background`, `debut`, `major_works`, `recurring_themes`, `creative_style`, `major_awards` and `historical_importance`. It also holds the person's own sources and an `appearances` list linking it to each actor's `PERSON` row. The function, the relationship with the actor, the most important collaboration, the Extended Biography and the confidence grade stay per actor. The biography cannot be shared, because most biographies are written around the actor.
+
+The store is optional. Each actor's research directory stays self-contained, and `build_workbook.py` never reads the store, so a project without `research/_people/` works exactly as before. The store never changes an actor's files except through `prefill`, which adds source rows to that actor's `sources.json`.
+
+In phase 3, after freezing the roster:
+
+1. `people_store.py match $R` lists the roster entries with exactly one store record of the same name, alias or Wikipedia title, and the "possible" matches (spelling variants, initials, banners named after people). Check the printed functions and years, confirm each true possible match with `--link PERSON-xxx=COLLAB-xxxx`, then rerun with `--write` to add `store_id` to the matched roster entries.
+2. For each batch, `people_store.py prefill $R PERSON-LO PERSON-HI -o P.json` writes rows holding the store's shared fields for the matched people. It copies the supporting source rows into `sources.json` under new `SOURCE` ids, reusing any existing row with the same URL. It prints, for each person, the shared fields the store lacks or holds only in wording about another actor. Those fields are written by hand along with the per-actor ones.
+3. Write the hand rows (per-actor fields, plus the full row for people not in the store) and merge with `merge_collaborators.py $R $R/collaborator_roster.json P.json H.json --layer`.
+4. After the last batch, `people_store.py sync $R` links the actor's rows into the store and creates records for the new people. If a hand row changed a shared fact, keep the store's value unless the new research is better sourced; `--adopt` takes the actor's values instead.
+
+Identity follows the Wikipedia article only when a cited article's title matches the name: the same words, the name contained in the title, or initials ("S. D. Burman" = "Sachin Dev Burman"). Otherwise identity follows the normalised name and the known aliases. A banner citing its founder's article never merges with the founder. Spelling variants proven by a source go in `identity.json` under `same` with the evidence, and unproven ones under `possible`, where they are added to each record's `review` list. Differing birth years, death years and years active are recorded under `conflicts`. Text written about one actor (for example "With Kapoor: …") is listed under `actor_specific` and never prefilled. `people_store.py seed research` rebuilds the store from every actor's `collaborators.json`, keeping existing `COLLAB` ids, and `people_store.py report --review` lists everything flagged.
 
 The collaborator roster, `research/<actor-slug>/collaborator_roster.json`, is load-bearing rather than a scratch file: `PERSON` ids are frozen against it, and any data fix that changes a collaborator's film count reorders the whole list and invalidates every id. Apply data fixes before freezing the roster, never after, and key any article cache by name slug rather than by `person_id`.
 
@@ -73,6 +91,7 @@ Research files, one directory per actor:
 * `films.json`, `romances.json`, `collaborators.json`, `ensemble_cast.json`, `awards.json`, `sources.json`: JSON arrays with one object per row, using the keys printed by `schema`
 * `unreleased.json` (optional): unreleased or abandoned films, only when the user asks for them; IDs `UNREL-001`; no commercial figures
 * `collaborator_roster.json` (phase 3): the frozen collaborator list that fixes the `PERSON` ids and their film counts, read by `merge_collaborators.py` and `fetch_people.py`
+* `research/_people/` (optional, shared by every actor): `people.json`, the shared collaborator store, and `identity.json`, the spelling-variant decisions; see **Shared collaborator store**
 
 Data conventions:
 
