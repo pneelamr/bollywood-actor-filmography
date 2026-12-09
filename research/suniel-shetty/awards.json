@@ -1,1 +1,2793 @@
-[]
+[
+ {
+  "award_id": "AWARD-001",
+  "film_id": "FILM-002",
+  "ceremony_year": 1994,
+  "organization": "Filmfare Awards",
+  "category": "Best Performance in a Comic Role",
+  "recipient": "Anupam Kher",
+  "recipient_type": "Actor",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "39th Filmfare Awards, held in 1994, for Hindi films of 1993. Kher was nominated three times in the category that year; it went to him for Darr.",
+  "source_ids": [
+   "SOURCE-909"
+  ],
+  "confidence": "Medium"
+ },
+ {
+  "award_id": "AWARD-002",
+  "film_id": "FILM-004",
+  "ceremony_year": 1995,
+  "organization": "Filmfare Awards",
+  "category": "Best Action",
+  "recipient": "Ravi Dewan",
+  "recipient_type": "Technician",
+  "result": "Win",
+  "competitive": "Competitive",
+  "notes": "40th Filmfare Awards, held on 25 February 1995, for Hindi films of 1994. The ceremony article names only the film; the recipient is from the category's list article.",
+  "source_ids": [
+   "SOURCE-910",
+   "SOURCE-911"
+  ],
+  "confidence": "Medium"
+ },
+ {
+  "award_id": "AWARD-003",
+  "film_id": "FILM-005",
+  "ceremony_year": 1995,
+  "organization": "Filmfare Awards",
+  "category": "Best Supporting Actor",
+  "recipient": "Suniel Shetty",
+  "recipient_type": "Actor",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "40th Filmfare Awards, held on 25 February 1995, for Hindi films of 1994. The first Filmfare nomination of Shetty's career, credited as Sunil Shetty. Bollywood Hungama's awards page dates it 1994, by film year.",
+  "source_ids": [
+   "SOURCE-005",
+   "SOURCE-910",
+   "SOURCE-425",
+   "SOURCE-912"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-004",
+  "film_id": "FILM-006",
+  "ceremony_year": 1995,
+  "organization": "Filmfare Awards",
+  "category": "Best Film",
+  "recipient": "Gulshan Rai",
+  "recipient_type": "Producer",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "40th Filmfare Awards, held on 25 February 1995, for Hindi films of 1994. Mohra had nine nominations, behind only 1942: A Love Story and Hum Aapke Hain Koun..! with thirteen each, and won one.",
+  "source_ids": [
+   "SOURCE-007",
+   "SOURCE-910"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-005",
+  "film_id": "FILM-006",
+  "ceremony_year": 1995,
+  "organization": "Filmfare Awards",
+  "category": "Best Director",
+  "recipient": "Rajiv Rai",
+  "recipient_type": "Director",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "40th Filmfare Awards, held on 25 February 1995, for Hindi films of 1994.",
+  "source_ids": [
+   "SOURCE-007",
+   "SOURCE-910"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-006",
+  "film_id": "FILM-006",
+  "ceremony_year": 1995,
+  "organization": "Filmfare Awards",
+  "category": "Best Performance in a Comic Role",
+  "recipient": "Paresh Rawal",
+  "recipient_type": "Actor",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "40th Filmfare Awards, held on 25 February 1995, for Hindi films of 1994.",
+  "source_ids": [
+   "SOURCE-007",
+   "SOURCE-910"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-007",
+  "film_id": "FILM-006",
+  "ceremony_year": 1995,
+  "organization": "Filmfare Awards",
+  "category": "Best Performance in a Negative Role",
+  "recipient": "Naseeruddin Shah",
+  "recipient_type": "Actor",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "40th Filmfare Awards, held on 25 February 1995, for Hindi films of 1994.",
+  "source_ids": [
+   "SOURCE-007",
+   "SOURCE-910"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-008",
+  "film_id": "FILM-006",
+  "ceremony_year": 1995,
+  "organization": "Filmfare Awards",
+  "category": "Best Music Director",
+  "recipient": "Viju Shah",
+  "recipient_type": "Music director",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "40th Filmfare Awards, held on 25 February 1995, for Hindi films of 1994.",
+  "source_ids": [
+   "SOURCE-007",
+   "SOURCE-910"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-009",
+  "film_id": "FILM-006",
+  "ceremony_year": 1995,
+  "organization": "Filmfare Awards",
+  "category": "Best Lyricist",
+  "recipient": "Anand Bakshi",
+  "recipient_type": "Lyricist",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "40th Filmfare Awards, held on 25 February 1995, for Hindi films of 1994. For 'Tu Cheez Badi Hai Mast Mast'.",
+  "source_ids": [
+   "SOURCE-007",
+   "SOURCE-910"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-010",
+  "film_id": "FILM-006",
+  "ceremony_year": 1995,
+  "organization": "Filmfare Awards",
+  "category": "Best Male Playback Singer",
+  "recipient": "Udit Narayan",
+  "recipient_type": "Playback singer",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "40th Filmfare Awards, held on 25 February 1995, for Hindi films of 1994. For 'Tu Cheez Badi Hai Mast Mast'.",
+  "source_ids": [
+   "SOURCE-007",
+   "SOURCE-910"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-011",
+  "film_id": "FILM-006",
+  "ceremony_year": 1995,
+  "organization": "Filmfare Awards",
+  "category": "Best Female Playback Singer",
+  "recipient": "Kavita Krishnamurthy",
+  "recipient_type": "Playback singer",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "40th Filmfare Awards, held on 25 February 1995, for Hindi films of 1994. For 'Tu Cheez Badi Hai Mast Mast'.",
+  "source_ids": [
+   "SOURCE-007",
+   "SOURCE-910"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-012",
+  "film_id": "FILM-006",
+  "ceremony_year": 1995,
+  "organization": "Filmfare Awards",
+  "category": "Best Choreography",
+  "recipient": "Chinni Prakash",
+  "recipient_type": "Choreographer",
+  "result": "Win",
+  "competitive": "Competitive",
+  "notes": "40th Filmfare Awards, held on 25 February 1995, for Hindi films of 1994. For 'Tu Cheez Badi Hai Mast Mast', the film's only win. The ceremony article names the song; the film's article names the choreographer.",
+  "source_ids": [
+   "SOURCE-007",
+   "SOURCE-910"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-013",
+  "film_id": "FILM-021",
+  "ceremony_year": 1998,
+  "organization": "Filmfare Awards",
+  "category": "Best Film",
+  "recipient": "J. P. Dutta",
+  "recipient_type": "Producer",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "43rd Filmfare Awards, held on 31 January 1998, for Hindi films of 1997. Border had twelve nominations, tied with Pardes behind Virasat's sixteen, and won five.",
+  "source_ids": [
+   "SOURCE-020",
+   "SOURCE-913"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-014",
+  "film_id": "FILM-021",
+  "ceremony_year": 1998,
+  "organization": "Filmfare Awards",
+  "category": "Best Director",
+  "recipient": "J. P. Dutta",
+  "recipient_type": "Director",
+  "result": "Win",
+  "competitive": "Competitive",
+  "notes": "43rd Filmfare Awards, held on 31 January 1998, for Hindi films of 1997.",
+  "source_ids": [
+   "SOURCE-020",
+   "SOURCE-913"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-015",
+  "film_id": "FILM-021",
+  "ceremony_year": 1998,
+  "organization": "Filmfare Awards",
+  "category": "Best Actor",
+  "recipient": "Sunny Deol",
+  "recipient_type": "Actor",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "43rd Filmfare Awards, held on 31 January 1998, for Hindi films of 1997.",
+  "source_ids": [
+   "SOURCE-020",
+   "SOURCE-913"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-016",
+  "film_id": "FILM-021",
+  "ceremony_year": 1998,
+  "organization": "Filmfare Awards",
+  "category": "Best Supporting Actor",
+  "recipient": "Suniel Shetty",
+  "recipient_type": "Actor",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "43rd Filmfare Awards, held on 31 January 1998, for Hindi films of 1997. Shetty and Akshaye Khanna were both nominated for Border; the award went to Amrish Puri for Virasat. Bollywood Hungama's awards page dates it 1997, by film year.",
+  "source_ids": [
+   "SOURCE-020",
+   "SOURCE-913",
+   "SOURCE-425",
+   "SOURCE-912"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-017",
+  "film_id": "FILM-021",
+  "ceremony_year": 1998,
+  "organization": "Filmfare Awards",
+  "category": "Best Supporting Actor",
+  "recipient": "Akshaye Khanna",
+  "recipient_type": "Actor",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "43rd Filmfare Awards, held on 31 January 1998, for Hindi films of 1997.",
+  "source_ids": [
+   "SOURCE-020",
+   "SOURCE-913"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-018",
+  "film_id": "FILM-021",
+  "ceremony_year": 1998,
+  "organization": "Filmfare Awards",
+  "category": "Best Supporting Actress",
+  "recipient": "Raakhee",
+  "recipient_type": "Actress",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "43rd Filmfare Awards, held on 31 January 1998, for Hindi films of 1997.",
+  "source_ids": [
+   "SOURCE-020",
+   "SOURCE-913"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-019",
+  "film_id": "FILM-021",
+  "ceremony_year": 1998,
+  "organization": "Filmfare Awards",
+  "category": "Best Male Debut",
+  "recipient": "Akshaye Khanna",
+  "recipient_type": "Actor",
+  "result": "Win",
+  "competitive": "Competitive",
+  "notes": "43rd Filmfare Awards, held on 31 January 1998, for Hindi films of 1997.",
+  "source_ids": [
+   "SOURCE-020",
+   "SOURCE-913"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-020",
+  "film_id": "FILM-021",
+  "ceremony_year": 1998,
+  "organization": "Filmfare Awards",
+  "category": "Best Music Director",
+  "recipient": "Anu Malik",
+  "recipient_type": "Music director",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "43rd Filmfare Awards, held on 31 January 1998, for Hindi films of 1997.",
+  "source_ids": [
+   "SOURCE-020",
+   "SOURCE-913"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-021",
+  "film_id": "FILM-021",
+  "ceremony_year": 1998,
+  "organization": "Filmfare Awards",
+  "category": "Best Lyricist",
+  "recipient": "Javed Akhtar",
+  "recipient_type": "Lyricist",
+  "result": "Win",
+  "competitive": "Competitive",
+  "notes": "43rd Filmfare Awards, held on 31 January 1998, for Hindi films of 1997. For 'Sandese Aate Hai'.",
+  "source_ids": [
+   "SOURCE-020",
+   "SOURCE-913"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-022",
+  "film_id": "FILM-021",
+  "ceremony_year": 1998,
+  "organization": "Filmfare Awards",
+  "category": "Best Male Playback Singer",
+  "recipient": "Sonu Nigam; Roop Kumar Rathod",
+  "recipient_type": "Playback singer",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "43rd Filmfare Awards, held on 31 January 1998, for Hindi films of 1997. For 'Sandese Aate Hai'.",
+  "source_ids": [
+   "SOURCE-020",
+   "SOURCE-913"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-023",
+  "film_id": "FILM-021",
+  "ceremony_year": 1998,
+  "organization": "Filmfare Awards",
+  "category": "Best Action",
+  "recipient": "Bhiku Verma; Tinnu Verma",
+  "recipient_type": "Technician",
+  "result": "Win",
+  "competitive": "Competitive",
+  "notes": "43rd Filmfare Awards, held on 31 January 1998, for Hindi films of 1997. The ceremony article lists no technical awards; the film's article and the category's list article both give this win.",
+  "source_ids": [
+   "SOURCE-020",
+   "SOURCE-913",
+   "SOURCE-911"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-024",
+  "film_id": "FILM-021",
+  "ceremony_year": 1998,
+  "organization": "Filmfare Awards",
+  "category": "Best Sound Recording",
+  "recipient": "Vinod Potdar",
+  "recipient_type": "Technician",
+  "result": "Win",
+  "competitive": "Competitive",
+  "notes": "43rd Filmfare Awards, held on 31 January 1998, for Hindi films of 1997. The ceremony article lists no technical awards; the film's article and the category's list article both give this win.",
+  "source_ids": [
+   "SOURCE-020",
+   "SOURCE-913",
+   "SOURCE-914"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-025",
+  "film_id": "FILM-021",
+  "ceremony_year": 1998,
+  "organization": "National Film Awards",
+  "category": "Nargis Dutt Award for Best Feature Film on National Integration",
+  "recipient": "J. P. Dutta",
+  "recipient_type": "Producer",
+  "result": "Win",
+  "competitive": "Competitive",
+  "notes": "45th National Film Awards, presented 10 July 1998, for films certified in 1997. Awarded to Dutta as both producer and director.",
+  "source_ids": [
+   "SOURCE-020",
+   "SOURCE-915"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-026",
+  "film_id": "FILM-021",
+  "ceremony_year": 1998,
+  "organization": "National Film Awards",
+  "category": "Best Male Playback Singer",
+  "recipient": "Hariharan",
+  "recipient_type": "Playback singer",
+  "result": "Win",
+  "competitive": "Competitive",
+  "notes": "45th National Film Awards, presented 10 July 1998, for films certified in 1997. For 'Mere Dushman Mere Bhai'.",
+  "source_ids": [
+   "SOURCE-020",
+   "SOURCE-915"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-027",
+  "film_id": "FILM-021",
+  "ceremony_year": 1998,
+  "organization": "National Film Awards",
+  "category": "Best Lyrics",
+  "recipient": "Javed Akhtar",
+  "recipient_type": "Lyricist",
+  "result": "Win",
+  "competitive": "Competitive",
+  "notes": "45th National Film Awards, presented 10 July 1998, for films certified in 1997. For 'Sandese Aate Hai'.",
+  "source_ids": [
+   "SOURCE-020",
+   "SOURCE-915"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-028",
+  "film_id": "FILM-021",
+  "ceremony_year": 1998,
+  "organization": "Screen Awards",
+  "category": "Best Film",
+  "recipient": "J. P. Dutta",
+  "recipient_type": "Producer",
+  "result": "Win",
+  "competitive": "Competitive",
+  "notes": "4th Screen Awards, held 17 January 1998, for films of 1997. Border won seven Screen Awards, the most of the ceremony.",
+  "source_ids": [
+   "SOURCE-020",
+   "SOURCE-916"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-029",
+  "film_id": "FILM-021",
+  "ceremony_year": 1998,
+  "organization": "Screen Awards",
+  "category": "Best Director",
+  "recipient": "J. P. Dutta",
+  "recipient_type": "Director",
+  "result": "Win",
+  "competitive": "Competitive",
+  "notes": "4th Screen Awards, held 17 January 1998, for films of 1997.",
+  "source_ids": [
+   "SOURCE-020",
+   "SOURCE-916"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-030",
+  "film_id": "FILM-021",
+  "ceremony_year": 1998,
+  "organization": "Screen Awards",
+  "category": "Best Supporting Actor",
+  "recipient": "Suniel Shetty",
+  "recipient_type": "Actor",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "4th Screen Awards, held 17 January 1998, for films of 1997. Shetty's own article lists this nomination without a citation, but the ceremony article names five nominees (Amrish Puri, the winner, with Om Puri, Paresh Rawal, Sayaji Shinde and Shivaji Satam) and not Shetty, and the film's article does not list it. Recorded as the actor's article gives it, not corroborated.",
+  "source_ids": [
+   "SOURCE-916",
+   "SOURCE-425"
+  ],
+  "confidence": "Low"
+ },
+ {
+  "award_id": "AWARD-031",
+  "film_id": "FILM-021",
+  "ceremony_year": 1998,
+  "organization": "Zee Cine Awards",
+  "category": "Best Film",
+  "recipient": "J. P. Dutta",
+  "recipient_type": "Producer",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "1st Zee Cine Awards, held 14 March 1998, for films of 1997.",
+  "source_ids": [
+   "SOURCE-020",
+   "SOURCE-917"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-032",
+  "film_id": "FILM-021",
+  "ceremony_year": 1998,
+  "organization": "Zee Cine Awards",
+  "category": "Best Director",
+  "recipient": "J. P. Dutta",
+  "recipient_type": "Director",
+  "result": "Win",
+  "competitive": "Competitive",
+  "notes": "1st Zee Cine Awards, held 14 March 1998, for films of 1997.",
+  "source_ids": [
+   "SOURCE-020",
+   "SOURCE-917"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-033",
+  "film_id": "FILM-021",
+  "ceremony_year": 1998,
+  "organization": "Zee Cine Awards",
+  "category": "Best Actor in a Supporting Role – Male",
+  "recipient": "Suniel Shetty",
+  "recipient_type": "Actor",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "1st Zee Cine Awards, held 14 March 1998, for films of 1997. The award went to his co-star Akshaye Khanna for the same film. Not in Shetty's own article's accolade list.",
+  "source_ids": [
+   "SOURCE-020",
+   "SOURCE-917"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-034",
+  "film_id": "FILM-029",
+  "ceremony_year": 2000,
+  "organization": "Filmfare Awards",
+  "category": "Best Actress",
+  "recipient": "Tabu",
+  "recipient_type": "Actress",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "45th Filmfare Awards, held on 13 February 2000, for Hindi films of 1999.",
+  "source_ids": [
+   "SOURCE-030",
+   "SOURCE-918"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-035",
+  "film_id": "FILM-029",
+  "ceremony_year": 2000,
+  "organization": "Filmfare Awards",
+  "category": "Best Actress (Critics)",
+  "recipient": "Tabu",
+  "recipient_type": "Actress",
+  "result": "Win",
+  "competitive": "Competitive",
+  "notes": "45th Filmfare Awards, held on 13 February 2000, for Hindi films of 1999.",
+  "source_ids": [
+   "SOURCE-030",
+   "SOURCE-918"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-036",
+  "film_id": "FILM-029",
+  "ceremony_year": 2000,
+  "organization": "Filmfare Awards",
+  "category": "Best Supporting Actress",
+  "recipient": "Suhasini Mulay",
+  "recipient_type": "Actress",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "45th Filmfare Awards, held on 13 February 2000, for Hindi films of 1999.",
+  "source_ids": [
+   "SOURCE-030",
+   "SOURCE-918"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-037",
+  "film_id": "FILM-029",
+  "ceremony_year": 2000,
+  "organization": "National Film Awards",
+  "category": "Best Supporting Actress",
+  "recipient": "Suhasini Mulay",
+  "recipient_type": "Actress",
+  "result": "Win",
+  "competitive": "Competitive",
+  "notes": "46th National Film Awards, presented 15 February 2000, for films certified in 1998. The 46th awards honoured films certified in 1998, which is why a 1999 release appears there.",
+  "source_ids": [
+   "SOURCE-030",
+   "SOURCE-919"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-038",
+  "film_id": "FILM-029",
+  "ceremony_year": 2000,
+  "organization": "Zee Cine Awards",
+  "category": "Best Director",
+  "recipient": "Gulzar",
+  "recipient_type": "Director",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "3rd Zee Cine Awards, held 11 March 2000, for films of 1999.",
+  "source_ids": [
+   "SOURCE-030",
+   "SOURCE-920"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-039",
+  "film_id": "FILM-033",
+  "ceremony_year": 2001,
+  "organization": "Filmfare Awards",
+  "category": "Best Performance in a Comic Role",
+  "recipient": "Paresh Rawal",
+  "recipient_type": "Actor",
+  "result": "Win",
+  "competitive": "Competitive",
+  "notes": "46th Filmfare Awards, held on 17 February 2001, for Hindi films of 2000. The film's only Filmfare result; Rawal also won the IIFA and Screen comedy awards for it.",
+  "source_ids": [
+   "SOURCE-034",
+   "SOURCE-921"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-040",
+  "film_id": "FILM-034",
+  "ceremony_year": 2001,
+  "organization": "Filmfare Awards",
+  "category": "Best Supporting Actor",
+  "recipient": "Suniel Shetty",
+  "recipient_type": "Actor",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "46th Filmfare Awards, held on 17 February 2001, for Hindi films of 2000. Shetty was nominated as Mohammad Ashraf, the Pakistan Rangers officer. Bollywood Hungama's awards page dates it 2000, by film year.",
+  "source_ids": [
+   "SOURCE-035",
+   "SOURCE-921",
+   "SOURCE-425",
+   "SOURCE-912"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-041",
+  "film_id": "FILM-034",
+  "ceremony_year": 2001,
+  "organization": "Filmfare Awards",
+  "category": "Best Male Debut",
+  "recipient": "Abhishek Bachchan",
+  "recipient_type": "Actor",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "46th Filmfare Awards, held on 17 February 2001, for Hindi films of 2000. Only the film's article gives this nomination; the ceremony article lists the debut awards as winners only (Hrithik Roshan for Kaho Naa... Pyaar Hai).",
+  "source_ids": [
+   "SOURCE-035",
+   "SOURCE-921"
+  ],
+  "confidence": "Low"
+ },
+ {
+  "award_id": "AWARD-042",
+  "film_id": "FILM-034",
+  "ceremony_year": 2001,
+  "organization": "Filmfare Awards",
+  "category": "Best Female Debut",
+  "recipient": "Kareena Kapoor",
+  "recipient_type": "Actress",
+  "result": "Win",
+  "competitive": "Competitive",
+  "notes": "46th Filmfare Awards, held on 17 February 2001, for Hindi films of 2000.",
+  "source_ids": [
+   "SOURCE-035",
+   "SOURCE-921"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-043",
+  "film_id": "FILM-034",
+  "ceremony_year": 2001,
+  "organization": "Filmfare Awards",
+  "category": "Best Lyricist",
+  "recipient": "Javed Akhtar",
+  "recipient_type": "Lyricist",
+  "result": "Win",
+  "competitive": "Competitive",
+  "notes": "46th Filmfare Awards, held on 17 February 2001, for Hindi films of 2000. For 'Panchhi Nadiyan Pawan Ke Jhonke'.",
+  "source_ids": [
+   "SOURCE-035",
+   "SOURCE-921"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-044",
+  "film_id": "FILM-034",
+  "ceremony_year": 2001,
+  "organization": "Filmfare Awards",
+  "category": "Best Male Playback Singer",
+  "recipient": "Sonu Nigam",
+  "recipient_type": "Playback singer",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "46th Filmfare Awards, held on 17 February 2001, for Hindi films of 2000. For 'Panchhi Nadiyan Pawan Ke Jhonke'.",
+  "source_ids": [
+   "SOURCE-035",
+   "SOURCE-921"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-045",
+  "film_id": "FILM-034",
+  "ceremony_year": 2001,
+  "organization": "Filmfare Awards",
+  "category": "Best Female Playback Singer",
+  "recipient": "Alka Yagnik",
+  "recipient_type": "Playback singer",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "46th Filmfare Awards, held on 17 February 2001, for Hindi films of 2000. For 'Panchhi Nadiyan Pawan Ke Jhonke'.",
+  "source_ids": [
+   "SOURCE-035",
+   "SOURCE-921"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-046",
+  "film_id": "FILM-034",
+  "ceremony_year": 2001,
+  "organization": "Filmfare Awards",
+  "category": "Best Dialogue",
+  "recipient": "O. P. Dutta",
+  "recipient_type": "Writer",
+  "result": "Win",
+  "competitive": "Competitive",
+  "notes": "46th Filmfare Awards, held on 17 February 2001, for Hindi films of 2000. The ceremony article names J. P. Dutta, the director; the film's article and the category's list article both name his father O. P. Dutta, who wrote the dialogue. Recorded as O. P. Dutta.",
+  "source_ids": [
+   "SOURCE-035",
+   "SOURCE-921",
+   "SOURCE-922"
+  ],
+  "confidence": "Medium"
+ },
+ {
+  "award_id": "AWARD-047",
+  "film_id": "FILM-034",
+  "ceremony_year": 2001,
+  "organization": "Filmfare Awards",
+  "category": "Best Cinematography",
+  "recipient": "Basheer Ali",
+  "recipient_type": "Cinematographer",
+  "result": "Win",
+  "competitive": "Competitive",
+  "notes": "46th Filmfare Awards, held on 17 February 2001, for Hindi films of 2000.",
+  "source_ids": [
+   "SOURCE-035",
+   "SOURCE-921"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-048",
+  "film_id": "FILM-034",
+  "ceremony_year": 2001,
+  "organization": "Filmfare Awards",
+  "category": "Special Award",
+  "recipient": "Anu Malik",
+  "recipient_type": "Music director",
+  "result": "Win",
+  "competitive": "Honorary",
+  "notes": "46th Filmfare Awards, held on 17 February 2001, for Hindi films of 2000. The ceremony article calls it the Special Jury Award.",
+  "source_ids": [
+   "SOURCE-035",
+   "SOURCE-921"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-049",
+  "film_id": "FILM-034",
+  "ceremony_year": 2001,
+  "organization": "National Film Awards",
+  "category": "Best Music Direction",
+  "recipient": "Anu Malik",
+  "recipient_type": "Music director",
+  "result": "Win",
+  "competitive": "Competitive",
+  "notes": "48th National Film Awards, presented 12 December 2001, for films certified in 2000. For both songs and background score.",
+  "source_ids": [
+   "SOURCE-035",
+   "SOURCE-923"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-050",
+  "film_id": "FILM-034",
+  "ceremony_year": 2001,
+  "organization": "National Film Awards",
+  "category": "Best Lyrics",
+  "recipient": "Javed Akhtar",
+  "recipient_type": "Lyricist",
+  "result": "Win",
+  "competitive": "Competitive",
+  "notes": "48th National Film Awards, presented 12 December 2001, for films certified in 2000. For 'Panchhi Nadiyan'; shared that year with Yusufali Kechery for Mazha.",
+  "source_ids": [
+   "SOURCE-035",
+   "SOURCE-923"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-051",
+  "film_id": "FILM-034",
+  "ceremony_year": 2001,
+  "organization": "IIFA Awards",
+  "category": "Best Supporting Actor",
+  "recipient": "Suniel Shetty",
+  "recipient_type": "Actor",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "2nd IIFA Awards, held 16 June 2001, for films of 2000. The IIFA list article confirms the nomination, as Ranger Mohammad Ashraf.",
+  "source_ids": [
+   "SOURCE-035",
+   "SOURCE-924",
+   "SOURCE-425",
+   "SOURCE-925"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-052",
+  "film_id": "FILM-035",
+  "ceremony_year": 2001,
+  "organization": "Filmfare Awards",
+  "category": "Best Background Score",
+  "recipient": "Sandeep Chowta",
+  "recipient_type": "Music director",
+  "result": "Win",
+  "competitive": "Competitive",
+  "notes": "46th Filmfare Awards, held on 17 February 2001, for Hindi films of 2000.",
+  "source_ids": [
+   "SOURCE-036",
+   "SOURCE-921",
+   "SOURCE-926"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-053",
+  "film_id": "FILM-035",
+  "ceremony_year": 2001,
+  "organization": "Screen Awards",
+  "category": "Best Director",
+  "recipient": "Ram Gopal Varma",
+  "recipient_type": "Director",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "7th Screen Awards, held 20 January 2001, for films of 2000.",
+  "source_ids": [
+   "SOURCE-036",
+   "SOURCE-927"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-054",
+  "film_id": "FILM-036",
+  "ceremony_year": 2001,
+  "organization": "Filmfare Awards",
+  "category": "Best Film",
+  "recipient": "Ratan Jain",
+  "recipient_type": "Producer",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "46th Filmfare Awards, held on 17 February 2001, for Hindi films of 2000.",
+  "source_ids": [
+   "SOURCE-037",
+   "SOURCE-921"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-055",
+  "film_id": "FILM-036",
+  "ceremony_year": 2001,
+  "organization": "Filmfare Awards",
+  "category": "Best Director",
+  "recipient": "Dharmesh Darshan",
+  "recipient_type": "Director",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "46th Filmfare Awards, held on 17 February 2001, for Hindi films of 2000.",
+  "source_ids": [
+   "SOURCE-037",
+   "SOURCE-921"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-056",
+  "film_id": "FILM-036",
+  "ceremony_year": 2001,
+  "organization": "Filmfare Awards",
+  "category": "Best Supporting Actress",
+  "recipient": "Mahima Chaudhry",
+  "recipient_type": "Actress",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "46th Filmfare Awards, held on 17 February 2001, for Hindi films of 2000.",
+  "source_ids": [
+   "SOURCE-037",
+   "SOURCE-921"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-057",
+  "film_id": "FILM-036",
+  "ceremony_year": 2001,
+  "organization": "Filmfare Awards",
+  "category": "Best Performance in a Negative Role",
+  "recipient": "Suniel Shetty",
+  "recipient_type": "Actor",
+  "result": "Win",
+  "competitive": "Competitive",
+  "notes": "46th Filmfare Awards, held on 17 February 2001, for Hindi films of 2000. The only Filmfare award of Shetty's career, for his role as Dev. Bollywood Hungama's awards page dates it 2000, by film year. The film's article also lists it, mislabelled, among its Screen Awards wins; the 7th Screen Awards article does not name him, so no Screen row is recorded.",
+  "source_ids": [
+   "SOURCE-037",
+   "SOURCE-921",
+   "SOURCE-425",
+   "SOURCE-912"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-058",
+  "film_id": "FILM-036",
+  "ceremony_year": 2001,
+  "organization": "Filmfare Awards",
+  "category": "Best Music Director",
+  "recipient": "Nadeem–Shravan",
+  "recipient_type": "Music director",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "46th Filmfare Awards, held on 17 February 2001, for Hindi films of 2000.",
+  "source_ids": [
+   "SOURCE-037",
+   "SOURCE-921"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-059",
+  "film_id": "FILM-036",
+  "ceremony_year": 2001,
+  "organization": "Filmfare Awards",
+  "category": "Best Lyricist",
+  "recipient": "Sameer",
+  "recipient_type": "Lyricist",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "46th Filmfare Awards, held on 17 February 2001, for Hindi films of 2000. For 'Tum Dil Ki Dhadkan Mein'.",
+  "source_ids": [
+   "SOURCE-037",
+   "SOURCE-921"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-060",
+  "film_id": "FILM-036",
+  "ceremony_year": 2001,
+  "organization": "Filmfare Awards",
+  "category": "Best Male Playback Singer",
+  "recipient": "Udit Narayan",
+  "recipient_type": "Playback singer",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "46th Filmfare Awards, held on 17 February 2001, for Hindi films of 2000. For 'Dil Ne Yeh Kaha Hai Dil Se'.",
+  "source_ids": [
+   "SOURCE-037",
+   "SOURCE-921"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-061",
+  "film_id": "FILM-036",
+  "ceremony_year": 2001,
+  "organization": "Filmfare Awards",
+  "category": "Best Female Playback Singer",
+  "recipient": "Alka Yagnik",
+  "recipient_type": "Playback singer",
+  "result": "Win",
+  "competitive": "Competitive",
+  "notes": "46th Filmfare Awards, held on 17 February 2001, for Hindi films of 2000. For 'Dil Ne Yeh Kaha Hai Dil Se'.",
+  "source_ids": [
+   "SOURCE-037",
+   "SOURCE-921"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-062",
+  "film_id": "FILM-036",
+  "ceremony_year": 2001,
+  "organization": "IIFA Awards",
+  "category": "Best Film",
+  "recipient": "Ratan Jain",
+  "recipient_type": "Producer",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "2nd IIFA Awards, held 16 June 2001, for films of 2000.",
+  "source_ids": [
+   "SOURCE-037",
+   "SOURCE-924"
+  ],
+  "confidence": "Medium"
+ },
+ {
+  "award_id": "AWARD-063",
+  "film_id": "FILM-036",
+  "ceremony_year": 2001,
+  "organization": "IIFA Awards",
+  "category": "Best Director",
+  "recipient": "Dharmesh Darshan",
+  "recipient_type": "Director",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "2nd IIFA Awards, held 16 June 2001, for films of 2000.",
+  "source_ids": [
+   "SOURCE-037",
+   "SOURCE-924"
+  ],
+  "confidence": "Medium"
+ },
+ {
+  "award_id": "AWARD-064",
+  "film_id": "FILM-036",
+  "ceremony_year": 2001,
+  "organization": "IIFA Awards",
+  "category": "Best Performance in a Negative Role",
+  "recipient": "Suniel Shetty",
+  "recipient_type": "Actor",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "2nd IIFA Awards, held 16 June 2001, for films of 2000.",
+  "source_ids": [
+   "SOURCE-037",
+   "SOURCE-924",
+   "SOURCE-425"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-065",
+  "film_id": "FILM-036",
+  "ceremony_year": 2001,
+  "organization": "Zee Cine Awards",
+  "category": "Best Actor in a Supporting Role – Male",
+  "recipient": "Suniel Shetty",
+  "recipient_type": "Actor",
+  "result": "Win",
+  "competitive": "Competitive",
+  "notes": "4th Zee Cine Awards, held 3 March 2001, for films of 2000. Zee honoured the same performance in its supporting category while Filmfare honoured it as a villain. No ceremony article exists; the Zee category list article and Shetty's own article agree.",
+  "source_ids": [
+   "SOURCE-425",
+   "SOURCE-928"
+  ],
+  "confidence": "Medium"
+ },
+ {
+  "award_id": "AWARD-066",
+  "film_id": "FILM-045",
+  "ceremony_year": 2002,
+  "organization": "Filmfare Awards",
+  "category": "Best Performance in a Comic Role",
+  "recipient": "Paresh Rawal",
+  "recipient_type": "Actor",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "47th Filmfare Awards, held on 16 February 2002, for Hindi films of 2001.",
+  "source_ids": [
+   "SOURCE-929"
+  ],
+  "confidence": "Medium"
+ },
+ {
+  "award_id": "AWARD-067",
+  "film_id": "FILM-047",
+  "ceremony_year": 2003,
+  "organization": "Filmfare Awards",
+  "category": "Best Performance in a Comic Role",
+  "recipient": "Paresh Rawal",
+  "recipient_type": "Actor",
+  "result": "Win",
+  "competitive": "Competitive",
+  "notes": "48th Filmfare Awards, held on 21 February 2003, for Hindi films of 2002.",
+  "source_ids": [
+   "SOURCE-046",
+   "SOURCE-930"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-068",
+  "film_id": "FILM-047",
+  "ceremony_year": 2003,
+  "organization": "Filmfare Awards",
+  "category": "Best Action",
+  "recipient": "Philip Ko; Abbas Ali Moghal",
+  "recipient_type": "Technician",
+  "result": "Win",
+  "competitive": "Competitive",
+  "notes": "48th Filmfare Awards, held on 21 February 2003, for Hindi films of 2002. The film's article lists only Rawal's award; this one is from the ceremony article.",
+  "source_ids": [
+   "SOURCE-930"
+  ],
+  "confidence": "Medium"
+ },
+ {
+  "award_id": "AWARD-069",
+  "film_id": "FILM-052",
+  "ceremony_year": 2003,
+  "organization": "Filmfare Awards",
+  "category": "Best Film",
+  "recipient": "Pritish Nandy; Sanjay Gupta",
+  "recipient_type": "Producer",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "48th Filmfare Awards, held on 21 February 2003, for Hindi films of 2002. Six nominations, no wins.",
+  "source_ids": [
+   "SOURCE-051",
+   "SOURCE-930"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-070",
+  "film_id": "FILM-052",
+  "ceremony_year": 2003,
+  "organization": "Filmfare Awards",
+  "category": "Best Director",
+  "recipient": "Sanjay Gupta",
+  "recipient_type": "Director",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "48th Filmfare Awards, held on 21 February 2003, for Hindi films of 2002.",
+  "source_ids": [
+   "SOURCE-051",
+   "SOURCE-930"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-071",
+  "film_id": "FILM-052",
+  "ceremony_year": 2003,
+  "organization": "Filmfare Awards",
+  "category": "Best Actor",
+  "recipient": "Amitabh Bachchan",
+  "recipient_type": "Actor",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "48th Filmfare Awards, held on 21 February 2003, for Hindi films of 2002.",
+  "source_ids": [
+   "SOURCE-051",
+   "SOURCE-930"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-072",
+  "film_id": "FILM-052",
+  "ceremony_year": 2003,
+  "organization": "Filmfare Awards",
+  "category": "Best Supporting Actor",
+  "recipient": "Sanjay Dutt",
+  "recipient_type": "Actor",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "48th Filmfare Awards, held on 21 February 2003, for Hindi films of 2002.",
+  "source_ids": [
+   "SOURCE-051",
+   "SOURCE-930"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-073",
+  "film_id": "FILM-052",
+  "ceremony_year": 2003,
+  "organization": "Filmfare Awards",
+  "category": "Best Performance in a Comic Role",
+  "recipient": "Mahesh Manjrekar",
+  "recipient_type": "Actor",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "48th Filmfare Awards, held on 21 February 2003, for Hindi films of 2002.",
+  "source_ids": [
+   "SOURCE-051",
+   "SOURCE-930"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-074",
+  "film_id": "FILM-052",
+  "ceremony_year": 2003,
+  "organization": "Filmfare Awards",
+  "category": "Best Music Director",
+  "recipient": "Anand Raaj Anand",
+  "recipient_type": "Music director",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "48th Filmfare Awards, held on 21 February 2003, for Hindi films of 2002.",
+  "source_ids": [
+   "SOURCE-051",
+   "SOURCE-930"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-075",
+  "film_id": "FILM-056",
+  "ceremony_year": 2004,
+  "organization": "Filmfare Awards",
+  "category": "Best Action",
+  "recipient": "Allan Amin",
+  "recipient_type": "Technician",
+  "result": "Win",
+  "competitive": "Competitive",
+  "notes": "49th Filmfare Awards, held on 20 February 2004, for Hindi films of 2003. The film's only Filmfare result.",
+  "source_ids": [
+   "SOURCE-931"
+  ],
+  "confidence": "Medium"
+ },
+ {
+  "award_id": "AWARD-076",
+  "film_id": "FILM-056",
+  "ceremony_year": 2004,
+  "organization": "IIFA Awards",
+  "category": "Best Supporting Actor",
+  "recipient": "Suniel Shetty",
+  "recipient_type": "Actor",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "5th IIFA Awards, held 22 May 2004, for films of 2003. As Akram Sheikh. The ceremony article and the IIFA list article both confirm it; Shetty's own article carries it with a citation-needed tag.",
+  "source_ids": [
+   "SOURCE-932",
+   "SOURCE-425",
+   "SOURCE-925"
+  ],
+  "confidence": "Medium"
+ },
+ {
+  "award_id": "AWARD-077",
+  "film_id": "FILM-058",
+  "ceremony_year": 2004,
+  "organization": "Filmfare Awards",
+  "category": "Best Director",
+  "recipient": "J. P. Dutta",
+  "recipient_type": "Director",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "49th Filmfare Awards, held on 20 February 2004, for Hindi films of 2003. Four nominations, no wins.",
+  "source_ids": [
+   "SOURCE-057",
+   "SOURCE-931"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-078",
+  "film_id": "FILM-058",
+  "ceremony_year": 2004,
+  "organization": "Filmfare Awards",
+  "category": "Best Supporting Actor",
+  "recipient": "Manoj Bajpayee",
+  "recipient_type": "Actor",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "49th Filmfare Awards, held on 20 February 2004, for Hindi films of 2003.",
+  "source_ids": [
+   "SOURCE-057",
+   "SOURCE-931"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-079",
+  "film_id": "FILM-058",
+  "ceremony_year": 2004,
+  "organization": "Filmfare Awards",
+  "category": "Best Music Director",
+  "recipient": "Anu Malik",
+  "recipient_type": "Music director",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "49th Filmfare Awards, held on 20 February 2004, for Hindi films of 2003.",
+  "source_ids": [
+   "SOURCE-057",
+   "SOURCE-931"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-080",
+  "film_id": "FILM-058",
+  "ceremony_year": 2004,
+  "organization": "Filmfare Awards",
+  "category": "Best Lyricist",
+  "recipient": "Javed Akhtar",
+  "recipient_type": "Lyricist",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "49th Filmfare Awards, held on 20 February 2004, for Hindi films of 2003. For 'Ek Saathi Aur Bhi Tha'.",
+  "source_ids": [
+   "SOURCE-057",
+   "SOURCE-931"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-081",
+  "film_id": "FILM-060",
+  "ceremony_year": 2005,
+  "organization": "Filmfare Awards",
+  "category": "Best Film",
+  "recipient": "Red Chillies Entertainment",
+  "recipient_type": "Producer",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "50th Filmfare Awards, held on 26 February 2005, for Hindi films of 2004. Twelve nominations, second only to Veer-Zaara's fifteen, and one win.",
+  "source_ids": [
+   "SOURCE-059",
+   "SOURCE-933"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-082",
+  "film_id": "FILM-060",
+  "ceremony_year": 2005,
+  "organization": "Filmfare Awards",
+  "category": "Best Director",
+  "recipient": "Farah Khan",
+  "recipient_type": "Director",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "50th Filmfare Awards, held on 26 February 2005, for Hindi films of 2004.",
+  "source_ids": [
+   "SOURCE-059",
+   "SOURCE-933"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-083",
+  "film_id": "FILM-060",
+  "ceremony_year": 2005,
+  "organization": "Filmfare Awards",
+  "category": "Best Actor",
+  "recipient": "Shah Rukh Khan",
+  "recipient_type": "Actor",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "50th Filmfare Awards, held on 26 February 2005, for Hindi films of 2004.",
+  "source_ids": [
+   "SOURCE-059",
+   "SOURCE-933"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-084",
+  "film_id": "FILM-060",
+  "ceremony_year": 2005,
+  "organization": "Filmfare Awards",
+  "category": "Best Supporting Actor",
+  "recipient": "Zayed Khan",
+  "recipient_type": "Actor",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "50th Filmfare Awards, held on 26 February 2005, for Hindi films of 2004.",
+  "source_ids": [
+   "SOURCE-059",
+   "SOURCE-933"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-085",
+  "film_id": "FILM-060",
+  "ceremony_year": 2005,
+  "organization": "Filmfare Awards",
+  "category": "Best Supporting Actress",
+  "recipient": "Amrita Rao",
+  "recipient_type": "Actress",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "50th Filmfare Awards, held on 26 February 2005, for Hindi films of 2004.",
+  "source_ids": [
+   "SOURCE-059",
+   "SOURCE-933"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-086",
+  "film_id": "FILM-060",
+  "ceremony_year": 2005,
+  "organization": "Filmfare Awards",
+  "category": "Best Performance in a Comic Role",
+  "recipient": "Boman Irani",
+  "recipient_type": "Actor",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "50th Filmfare Awards, held on 26 February 2005, for Hindi films of 2004.",
+  "source_ids": [
+   "SOURCE-059",
+   "SOURCE-933"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-087",
+  "film_id": "FILM-060",
+  "ceremony_year": 2005,
+  "organization": "Filmfare Awards",
+  "category": "Best Performance in a Negative Role",
+  "recipient": "Suniel Shetty",
+  "recipient_type": "Actor",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "50th Filmfare Awards, held on 26 February 2005, for Hindi films of 2004. As Raghavan Dutta, a former special-forces soldier turned militant leader. Bollywood Hungama's awards page dates it 2004, by film year.",
+  "source_ids": [
+   "SOURCE-059",
+   "SOURCE-933",
+   "SOURCE-425",
+   "SOURCE-912"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-088",
+  "film_id": "FILM-060",
+  "ceremony_year": 2005,
+  "organization": "Filmfare Awards",
+  "category": "Best Music Director",
+  "recipient": "Anu Malik",
+  "recipient_type": "Music director",
+  "result": "Win",
+  "competitive": "Competitive",
+  "notes": "50th Filmfare Awards, held on 26 February 2005, for Hindi films of 2004.",
+  "source_ids": [
+   "SOURCE-059",
+   "SOURCE-933"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-089",
+  "film_id": "FILM-060",
+  "ceremony_year": 2005,
+  "organization": "Filmfare Awards",
+  "category": "Best Lyricist",
+  "recipient": "Javed Akhtar",
+  "recipient_type": "Lyricist",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "50th Filmfare Awards, held on 26 February 2005, for Hindi films of 2004. For 'Main Hoon Na'.",
+  "source_ids": [
+   "SOURCE-059",
+   "SOURCE-933"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-090",
+  "film_id": "FILM-060",
+  "ceremony_year": 2005,
+  "organization": "Filmfare Awards",
+  "category": "Best Male Playback Singer",
+  "recipient": "Sonu Nigam",
+  "recipient_type": "Playback singer",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "50th Filmfare Awards, held on 26 February 2005, for Hindi films of 2004. For 'Main Hoon Na'.",
+  "source_ids": [
+   "SOURCE-059",
+   "SOURCE-933"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-091",
+  "film_id": "FILM-060",
+  "ceremony_year": 2005,
+  "organization": "Filmfare Awards",
+  "category": "Best Male Playback Singer",
+  "recipient": "Sonu Nigam",
+  "recipient_type": "Playback singer",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "50th Filmfare Awards, held on 26 February 2005, for Hindi films of 2004. For 'Tumse Milke Dilka Jo Haal'.",
+  "source_ids": [
+   "SOURCE-059",
+   "SOURCE-933"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-092",
+  "film_id": "FILM-060",
+  "ceremony_year": 2005,
+  "organization": "Filmfare Awards",
+  "category": "Best Action",
+  "recipient": "Allan Amin",
+  "recipient_type": "Technician",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "50th Filmfare Awards, held on 26 February 2005, for Hindi films of 2004. Only the film's article gives this nomination; the ceremony article lists the technical awards as winners only (Vikram Dharma for Yuva).",
+  "source_ids": [
+   "SOURCE-059",
+   "SOURCE-933"
+  ],
+  "confidence": "Low"
+ },
+ {
+  "award_id": "AWARD-093",
+  "film_id": "FILM-060",
+  "ceremony_year": 2005,
+  "organization": "IIFA Awards",
+  "category": "Best Director",
+  "recipient": "Farah Khan",
+  "recipient_type": "Director",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "6th IIFA Awards, held 11 June 2005, for films of 2004.",
+  "source_ids": [
+   "SOURCE-059",
+   "SOURCE-934"
+  ],
+  "confidence": "Medium"
+ },
+ {
+  "award_id": "AWARD-094",
+  "film_id": "FILM-060",
+  "ceremony_year": 2005,
+  "organization": "IIFA Awards",
+  "category": "Best Debut Director",
+  "recipient": "Farah Khan",
+  "recipient_type": "Director",
+  "result": "Win",
+  "competitive": "Competitive",
+  "notes": "6th IIFA Awards, held 11 June 2005, for films of 2004.",
+  "source_ids": [
+   "SOURCE-059",
+   "SOURCE-934"
+  ],
+  "confidence": "Medium"
+ },
+ {
+  "award_id": "AWARD-095",
+  "film_id": "FILM-060",
+  "ceremony_year": 2005,
+  "organization": "IIFA Awards",
+  "category": "Best Performance in a Negative Role",
+  "recipient": "Suniel Shetty",
+  "recipient_type": "Actor",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "6th IIFA Awards, held 11 June 2005, for films of 2004. The award went to John Abraham for Dhoom.",
+  "source_ids": [
+   "SOURCE-059",
+   "SOURCE-934",
+   "SOURCE-425"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-096",
+  "film_id": "FILM-060",
+  "ceremony_year": 2005,
+  "organization": "Global Indian Film Awards",
+  "category": "Best Film",
+  "recipient": "Shah Rukh Khan",
+  "recipient_type": "Producer",
+  "result": "Win",
+  "competitive": "Competitive",
+  "notes": "Global Indian Film Awards, 2005, the first edition. The first Global Indian Film Awards.",
+  "source_ids": [
+   "SOURCE-935"
+  ],
+  "confidence": "Medium"
+ },
+ {
+  "award_id": "AWARD-097",
+  "film_id": "FILM-060",
+  "ceremony_year": 2005,
+  "organization": "Global Indian Film Awards",
+  "category": "Best Director",
+  "recipient": "Farah Khan",
+  "recipient_type": "Director",
+  "result": "Win",
+  "competitive": "Competitive",
+  "notes": "Global Indian Film Awards, 2005, the first edition.",
+  "source_ids": [
+   "SOURCE-059",
+   "SOURCE-935"
+  ],
+  "confidence": "Medium"
+ },
+ {
+  "award_id": "AWARD-098",
+  "film_id": "FILM-060",
+  "ceremony_year": 2005,
+  "organization": "Global Indian Film Awards",
+  "category": "Best Villain",
+  "recipient": "Suniel Shetty",
+  "recipient_type": "Actor",
+  "result": "Win",
+  "competitive": "Competitive",
+  "notes": "Global Indian Film Awards, 2005, the first edition. Shared with Priyanka Chopra for Aitraaz. The awards' own article says the ceremony was produced by Global Events, Dubai and 'backed by Suniel Shetty, Chairman of Popcorn Entertainment', so the winner was also a backer of the ceremony; the article does not say whether that was true of the first edition.",
+  "source_ids": [
+   "SOURCE-059",
+   "SOURCE-935",
+   "SOURCE-425"
+  ],
+  "confidence": "Medium"
+ },
+ {
+  "award_id": "AWARD-099",
+  "film_id": "FILM-060",
+  "ceremony_year": 2005,
+  "organization": "Zee Cine Awards",
+  "category": "Best Film (Critics)",
+  "recipient": "Red Chillies Entertainment",
+  "recipient_type": "Producer",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "Zee Cine Awards 2005, for films of 2004.",
+  "source_ids": [
+   "SOURCE-059"
+  ],
+  "confidence": "Medium"
+ },
+ {
+  "award_id": "AWARD-100",
+  "film_id": "FILM-060",
+  "ceremony_year": 2005,
+  "organization": "Zee Cine Awards",
+  "category": "Best Director",
+  "recipient": "Farah Khan",
+  "recipient_type": "Director",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "Zee Cine Awards 2005, for films of 2004.",
+  "source_ids": [
+   "SOURCE-059"
+  ],
+  "confidence": "Medium"
+ },
+ {
+  "award_id": "AWARD-101",
+  "film_id": "FILM-060",
+  "ceremony_year": 2005,
+  "organization": "Zee Cine Awards",
+  "category": "Most Promising Director",
+  "recipient": "Farah Khan",
+  "recipient_type": "Director",
+  "result": "Win",
+  "competitive": "Competitive",
+  "notes": "Zee Cine Awards 2005, for films of 2004.",
+  "source_ids": [
+   "SOURCE-059"
+  ],
+  "confidence": "Medium"
+ },
+ {
+  "award_id": "AWARD-102",
+  "film_id": "FILM-063",
+  "ceremony_year": 2005,
+  "organization": "Filmfare Awards",
+  "category": "Best Female Playback Singer",
+  "recipient": "Sadhana Sargam",
+  "recipient_type": "Playback singer",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "50th Filmfare Awards, held on 26 February 2005, for Hindi films of 2004. For 'Aao Na'.",
+  "source_ids": [
+   "SOURCE-933"
+  ],
+  "confidence": "Medium"
+ },
+ {
+  "award_id": "AWARD-103",
+  "film_id": "FILM-066",
+  "ceremony_year": 2005,
+  "organization": "Filmfare Awards",
+  "category": "Best Performance in a Comic Role",
+  "recipient": "Arshad Warsi",
+  "recipient_type": "Actor",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "50th Filmfare Awards, held on 26 February 2005, for Hindi films of 2004.",
+  "source_ids": [
+   "SOURCE-065",
+   "SOURCE-933"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-104",
+  "film_id": "FILM-066",
+  "ceremony_year": 2005,
+  "organization": "Filmfare Awards",
+  "category": "Best Performance in a Comic Role",
+  "recipient": "Paresh Rawal",
+  "recipient_type": "Actor",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "50th Filmfare Awards, held on 26 February 2005, for Hindi films of 2004.",
+  "source_ids": [
+   "SOURCE-065",
+   "SOURCE-933"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-105",
+  "film_id": "FILM-067",
+  "ceremony_year": 2006,
+  "organization": "Filmfare Awards",
+  "category": "Best Film",
+  "recipient": "Bobby Pushkarna; Kavita Pushkarna",
+  "recipient_type": "Producer",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "51st Filmfare Awards, held on 25 February 2006, for Hindi films of 2005. Shetty's appearance in this film is itself graded Medium in Films.",
+  "source_ids": [
+   "SOURCE-066",
+   "SOURCE-936"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-106",
+  "film_id": "FILM-067",
+  "ceremony_year": 2006,
+  "organization": "Filmfare Awards",
+  "category": "Best Director",
+  "recipient": "Madhur Bhandarkar",
+  "recipient_type": "Director",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "51st Filmfare Awards, held on 25 February 2006, for Hindi films of 2005.",
+  "source_ids": [
+   "SOURCE-066",
+   "SOURCE-936"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-107",
+  "film_id": "FILM-067",
+  "ceremony_year": 2006,
+  "organization": "Filmfare Awards",
+  "category": "Best Supporting Actress",
+  "recipient": "Sandhya Mridul",
+  "recipient_type": "Actress",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "51st Filmfare Awards, held on 25 February 2006, for Hindi films of 2005.",
+  "source_ids": [
+   "SOURCE-066",
+   "SOURCE-936"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-108",
+  "film_id": "FILM-067",
+  "ceremony_year": 2006,
+  "organization": "Filmfare Awards",
+  "category": "Best Screenplay",
+  "recipient": "Nina Arora; Manoj Tyagi",
+  "recipient_type": "Writer",
+  "result": "Win",
+  "competitive": "Competitive",
+  "notes": "51st Filmfare Awards, held on 25 February 2006, for Hindi films of 2005.",
+  "source_ids": [
+   "SOURCE-066",
+   "SOURCE-936"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-109",
+  "film_id": "FILM-067",
+  "ceremony_year": 2005,
+  "organization": "National Film Awards",
+  "category": "Best Feature Film",
+  "recipient": "Bobby Pushkarna; Kavita Pushkarna",
+  "recipient_type": "Producer",
+  "result": "Win",
+  "competitive": "Competitive",
+  "notes": "52nd National Film Awards, presented 21 October 2005, for films certified in 2004. The Golden Lotus, shared by producers and director Madhur Bhandarkar. Page 3 tied with Autograph for the most awards of the ceremony, three.",
+  "source_ids": [
+   "SOURCE-066",
+   "SOURCE-937"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-110",
+  "film_id": "FILM-067",
+  "ceremony_year": 2005,
+  "organization": "National Film Awards",
+  "category": "Best Screenplay",
+  "recipient": "Nina Arora; Manoj Tyagi",
+  "recipient_type": "Writer",
+  "result": "Win",
+  "competitive": "Competitive",
+  "notes": "52nd National Film Awards, presented 21 October 2005, for films certified in 2004.",
+  "source_ids": [
+   "SOURCE-066",
+   "SOURCE-937"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-111",
+  "film_id": "FILM-067",
+  "ceremony_year": 2005,
+  "organization": "National Film Awards",
+  "category": "Best Editing",
+  "recipient": "Suresh Pai",
+  "recipient_type": "Editor",
+  "result": "Win",
+  "competitive": "Competitive",
+  "notes": "52nd National Film Awards, presented 21 October 2005, for films certified in 2004.",
+  "source_ids": [
+   "SOURCE-066",
+   "SOURCE-937"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-112",
+  "film_id": "FILM-071",
+  "ceremony_year": 2006,
+  "organization": "Filmfare Awards",
+  "category": "Best Lyricist",
+  "recipient": "Gulzar",
+  "recipient_type": "Lyricist",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "51st Filmfare Awards, held on 25 February 2006, for Hindi films of 2005. For 'Dheere Jalna'.",
+  "source_ids": [
+   "SOURCE-070",
+   "SOURCE-936"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-113",
+  "film_id": "FILM-071",
+  "ceremony_year": 2006,
+  "organization": "Filmfare Awards",
+  "category": "Best Male Playback Singer",
+  "recipient": "Sonu Nigam",
+  "recipient_type": "Playback singer",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "51st Filmfare Awards, held on 25 February 2006, for Hindi films of 2005. For 'Dheere Jalna'.",
+  "source_ids": [
+   "SOURCE-070",
+   "SOURCE-936"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-114",
+  "film_id": "FILM-071",
+  "ceremony_year": 2007,
+  "organization": "National Film Awards",
+  "category": "Best Female Playback Singer",
+  "recipient": "Shreya Ghoshal",
+  "recipient_type": "Playback singer",
+  "result": "Win",
+  "competitive": "Competitive",
+  "notes": "53rd National Film Awards, presented 14 September 2007, for films certified in 2005. For 'Dheere Jalna'.",
+  "source_ids": [
+   "SOURCE-070",
+   "SOURCE-938"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-115",
+  "film_id": "FILM-072",
+  "ceremony_year": 2006,
+  "organization": "Filmfare Awards",
+  "category": "Best Performance in a Negative Role",
+  "recipient": "Pankaj Kapur",
+  "recipient_type": "Actor",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "51st Filmfare Awards, held on 25 February 2006, for Hindi films of 2005.",
+  "source_ids": [
+   "SOURCE-071",
+   "SOURCE-936"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-116",
+  "film_id": "FILM-072",
+  "ceremony_year": 2006,
+  "organization": "Filmfare Awards",
+  "category": "Best Music Director",
+  "recipient": "Vishal–Shekhar",
+  "recipient_type": "Music director",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "51st Filmfare Awards, held on 25 February 2006, for Hindi films of 2005.",
+  "source_ids": [
+   "SOURCE-071",
+   "SOURCE-936"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-117",
+  "film_id": "FILM-072",
+  "ceremony_year": 2006,
+  "organization": "Filmfare Awards",
+  "category": "Best Male Playback Singer",
+  "recipient": "Shaan; KK",
+  "recipient_type": "Playback singer",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "51st Filmfare Awards, held on 25 February 2006, for Hindi films of 2005. For 'Dus Bahane'.",
+  "source_ids": [
+   "SOURCE-071",
+   "SOURCE-936"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-118",
+  "film_id": "FILM-072",
+  "ceremony_year": 2006,
+  "organization": "Filmfare Awards",
+  "category": "Best Female Playback Singer",
+  "recipient": "Sunidhi Chauhan",
+  "recipient_type": "Playback singer",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "51st Filmfare Awards, held on 25 February 2006, for Hindi films of 2005. For 'Deedar De'.",
+  "source_ids": [
+   "SOURCE-071",
+   "SOURCE-936"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-119",
+  "film_id": "FILM-072",
+  "ceremony_year": 2006,
+  "organization": "Filmfare Awards",
+  "category": "Best Action",
+  "recipient": "Allan Amin",
+  "recipient_type": "Technician",
+  "result": "Win",
+  "competitive": "Competitive",
+  "notes": "51st Filmfare Awards, held on 25 February 2006, for Hindi films of 2005.",
+  "source_ids": [
+   "SOURCE-071",
+   "SOURCE-936"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-120",
+  "film_id": "FILM-082",
+  "ceremony_year": 2007,
+  "organization": "Filmfare Awards",
+  "category": "Best Performance in a Comic Role",
+  "recipient": "Paresh Rawal",
+  "recipient_type": "Actor",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "52nd Filmfare Awards, held on 17 February 2007, for Hindi films of 2006.",
+  "source_ids": [
+   "SOURCE-939"
+  ],
+  "confidence": "Medium"
+ },
+ {
+  "award_id": "AWARD-121",
+  "film_id": "FILM-085",
+  "ceremony_year": 2007,
+  "organization": "Filmfare Awards",
+  "category": "Best Performance in a Comic Role",
+  "recipient": "Chunky Pandey",
+  "recipient_type": "Actor",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "52nd Filmfare Awards, held on 17 February 2007, for Hindi films of 2006.",
+  "source_ids": [
+   "SOURCE-939"
+  ],
+  "confidence": "Medium"
+ },
+ {
+  "award_id": "AWARD-122",
+  "film_id": "FILM-087",
+  "organization": "AXN Action Awards",
+  "category": "Best Action Film",
+  "recipient": "White Feather Films",
+  "recipient_type": "Film",
+  "result": "Win",
+  "competitive": "Competitive",
+  "notes": "AXN Action Awards. Only the film's article gives it, without a ceremony year or citation.",
+  "source_ids": [
+   "SOURCE-084"
+  ],
+  "confidence": "Low"
+ },
+ {
+  "award_id": "AWARD-123",
+  "film_id": "FILM-089",
+  "ceremony_year": 2008,
+  "organization": "Filmfare Awards",
+  "category": "Best Film",
+  "recipient": "Red Chillies Entertainment",
+  "recipient_type": "Producer",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "53rd Filmfare Awards, held on 16 February 2008, for Hindi films of 2007. Shetty appears only as himself in the song 'Deewangi Deewangi'.",
+  "source_ids": [
+   "SOURCE-086",
+   "SOURCE-940"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-124",
+  "film_id": "FILM-089",
+  "ceremony_year": 2008,
+  "organization": "Filmfare Awards",
+  "category": "Best Director",
+  "recipient": "Farah Khan",
+  "recipient_type": "Director",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "53rd Filmfare Awards, held on 16 February 2008, for Hindi films of 2007.",
+  "source_ids": [
+   "SOURCE-086",
+   "SOURCE-940"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-125",
+  "film_id": "FILM-089",
+  "ceremony_year": 2008,
+  "organization": "Filmfare Awards",
+  "category": "Best Actor",
+  "recipient": "Shah Rukh Khan",
+  "recipient_type": "Actor",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "53rd Filmfare Awards, held on 16 February 2008, for Hindi films of 2007.",
+  "source_ids": [
+   "SOURCE-086",
+   "SOURCE-940"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-126",
+  "film_id": "FILM-089",
+  "ceremony_year": 2008,
+  "organization": "Filmfare Awards",
+  "category": "Best Actress",
+  "recipient": "Deepika Padukone",
+  "recipient_type": "Actress",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "53rd Filmfare Awards, held on 16 February 2008, for Hindi films of 2007.",
+  "source_ids": [
+   "SOURCE-086",
+   "SOURCE-940"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-127",
+  "film_id": "FILM-089",
+  "ceremony_year": 2008,
+  "organization": "Filmfare Awards",
+  "category": "Best Supporting Actor",
+  "recipient": "Shreyas Talpade",
+  "recipient_type": "Actor",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "53rd Filmfare Awards, held on 16 February 2008, for Hindi films of 2007.",
+  "source_ids": [
+   "SOURCE-086",
+   "SOURCE-940"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-128",
+  "film_id": "FILM-089",
+  "ceremony_year": 2008,
+  "organization": "Filmfare Awards",
+  "category": "Best Female Debut",
+  "recipient": "Deepika Padukone",
+  "recipient_type": "Actress",
+  "result": "Win",
+  "competitive": "Competitive",
+  "notes": "53rd Filmfare Awards, held on 16 February 2008, for Hindi films of 2007.",
+  "source_ids": [
+   "SOURCE-086",
+   "SOURCE-940"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-129",
+  "film_id": "FILM-089",
+  "ceremony_year": 2008,
+  "organization": "Filmfare Awards",
+  "category": "Best Music Director",
+  "recipient": "Vishal–Shekhar",
+  "recipient_type": "Music director",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "53rd Filmfare Awards, held on 16 February 2008, for Hindi films of 2007.",
+  "source_ids": [
+   "SOURCE-086",
+   "SOURCE-940"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-130",
+  "film_id": "FILM-089",
+  "ceremony_year": 2008,
+  "organization": "Filmfare Awards",
+  "category": "Best Lyricist",
+  "recipient": "Javed Akhtar",
+  "recipient_type": "Lyricist",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "53rd Filmfare Awards, held on 16 February 2008, for Hindi films of 2007. For 'Main Agar Kahoon'.",
+  "source_ids": [
+   "SOURCE-086",
+   "SOURCE-940"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-131",
+  "film_id": "FILM-089",
+  "ceremony_year": 2008,
+  "organization": "Filmfare Awards",
+  "category": "Best Lyricist",
+  "recipient": "Vishal Dadlani",
+  "recipient_type": "Lyricist",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "53rd Filmfare Awards, held on 16 February 2008, for Hindi films of 2007. For 'Aankhon Mein Teri' (the film's article calls it 'Ajab Si').",
+  "source_ids": [
+   "SOURCE-086",
+   "SOURCE-940"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-132",
+  "film_id": "FILM-089",
+  "ceremony_year": 2008,
+  "organization": "Filmfare Awards",
+  "category": "Best Male Playback Singer",
+  "recipient": "KK",
+  "recipient_type": "Playback singer",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "53rd Filmfare Awards, held on 16 February 2008, for Hindi films of 2007. For 'Aankhon Mein Teri'.",
+  "source_ids": [
+   "SOURCE-086",
+   "SOURCE-940"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-133",
+  "film_id": "FILM-089",
+  "ceremony_year": 2008,
+  "organization": "Filmfare Awards",
+  "category": "Best Male Playback Singer",
+  "recipient": "Sonu Nigam",
+  "recipient_type": "Playback singer",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "53rd Filmfare Awards, held on 16 February 2008, for Hindi films of 2007. For 'Main Agar Kahoon'.",
+  "source_ids": [
+   "SOURCE-086",
+   "SOURCE-940"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-134",
+  "film_id": "FILM-089",
+  "ceremony_year": 2008,
+  "organization": "Filmfare Awards",
+  "category": "Best Dialogue",
+  "recipient": "Mayur Puri",
+  "recipient_type": "Writer",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "53rd Filmfare Awards, held on 16 February 2008, for Hindi films of 2007. In the ceremony article only.",
+  "source_ids": [
+   "SOURCE-940"
+  ],
+  "confidence": "Medium"
+ },
+ {
+  "award_id": "AWARD-135",
+  "film_id": "FILM-089",
+  "ceremony_year": 2008,
+  "organization": "Filmfare Awards",
+  "category": "Best Special Effects",
+  "recipient": "Red Chillies VFX",
+  "recipient_type": "Technician",
+  "result": "Win",
+  "competitive": "Competitive",
+  "notes": "53rd Filmfare Awards, held on 16 February 2008, for Hindi films of 2007.",
+  "source_ids": [
+   "SOURCE-086",
+   "SOURCE-940"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-136",
+  "film_id": "FILM-089",
+  "ceremony_year": 2009,
+  "organization": "National Film Awards",
+  "category": "Best Art Direction",
+  "recipient": "Sabu Cyril",
+  "recipient_type": "Technician",
+  "result": "Win",
+  "competitive": "Competitive",
+  "notes": "55th National Film Awards, presented 21 October 2009, for films certified in 2007.",
+  "source_ids": [
+   "SOURCE-086",
+   "SOURCE-941"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-137",
+  "film_id": "FILM-089",
+  "ceremony_year": 2008,
+  "organization": "IIFA Awards",
+  "category": "Best Film",
+  "recipient": "Red Chillies Entertainment",
+  "recipient_type": "Producer",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "9th IIFA Awards, held 6–8 June 2008, for films of 2007.",
+  "source_ids": [
+   "SOURCE-086"
+  ],
+  "confidence": "Medium"
+ },
+ {
+  "award_id": "AWARD-138",
+  "film_id": "FILM-089",
+  "ceremony_year": 2008,
+  "organization": "IIFA Awards",
+  "category": "Best Director",
+  "recipient": "Farah Khan",
+  "recipient_type": "Director",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "9th IIFA Awards, held 6–8 June 2008, for films of 2007.",
+  "source_ids": [
+   "SOURCE-086"
+  ],
+  "confidence": "Medium"
+ },
+ {
+  "award_id": "AWARD-139",
+  "film_id": "FILM-089",
+  "ceremony_year": 2008,
+  "organization": "Screen Awards",
+  "category": "Best Film",
+  "recipient": "Red Chillies Entertainment",
+  "recipient_type": "Producer",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "14th Screen Awards, held 23 January 2008, for films of 2007.",
+  "source_ids": [
+   "SOURCE-086"
+  ],
+  "confidence": "Medium"
+ },
+ {
+  "award_id": "AWARD-140",
+  "film_id": "FILM-089",
+  "ceremony_year": 2008,
+  "organization": "Screen Awards",
+  "category": "Best Director",
+  "recipient": "Farah Khan",
+  "recipient_type": "Director",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "14th Screen Awards, held 23 January 2008, for films of 2007.",
+  "source_ids": [
+   "SOURCE-086"
+  ],
+  "confidence": "Medium"
+ },
+ {
+  "award_id": "AWARD-141",
+  "film_id": "FILM-089",
+  "ceremony_year": 2008,
+  "organization": "Stardust Awards",
+  "category": "Best Film",
+  "recipient": "Red Chillies Entertainment",
+  "recipient_type": "Producer",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "Stardust Awards, held 26 January 2008.",
+  "source_ids": [
+   "SOURCE-086"
+  ],
+  "confidence": "Medium"
+ },
+ {
+  "award_id": "AWARD-142",
+  "film_id": "FILM-089",
+  "ceremony_year": 2008,
+  "organization": "Stardust Awards",
+  "category": "Dream Director",
+  "recipient": "Farah Khan",
+  "recipient_type": "Director",
+  "result": "Win",
+  "competitive": "Competitive",
+  "notes": "Stardust Awards, held 26 January 2008.",
+  "source_ids": [
+   "SOURCE-086"
+  ],
+  "confidence": "Medium"
+ },
+ {
+  "award_id": "AWARD-143",
+  "film_id": "FILM-089",
+  "ceremony_year": 2008,
+  "organization": "Zee Cine Awards",
+  "category": "Best Film",
+  "recipient": "Red Chillies Entertainment",
+  "recipient_type": "Producer",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "Zee Cine Awards 2008, held 26 April 2008, for films of 2007. The film's table carries the category over from the row above.",
+  "source_ids": [
+   "SOURCE-086"
+  ],
+  "confidence": "Medium"
+ },
+ {
+  "award_id": "AWARD-144",
+  "film_id": "FILM-089",
+  "ceremony_year": 2008,
+  "organization": "Zee Cine Awards",
+  "category": "Best Director",
+  "recipient": "Farah Khan",
+  "recipient_type": "Director",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "Zee Cine Awards 2008, held 26 April 2008, for films of 2007.",
+  "source_ids": [
+   "SOURCE-086"
+  ],
+  "confidence": "Medium"
+ },
+ {
+  "award_id": "AWARD-145",
+  "film_id": "FILM-089",
+  "ceremony_year": 2008,
+  "organization": "Asia Pacific Screen Awards",
+  "category": "Best Feature Film",
+  "recipient": "Om Shanti Om",
+  "recipient_type": "Film",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "2nd Asia Pacific Screen Awards, held 11 November 2008.",
+  "source_ids": [
+   "SOURCE-086"
+  ],
+  "confidence": "Medium"
+ },
+ {
+  "award_id": "AWARD-146",
+  "film_id": "FILM-089",
+  "ceremony_year": 2008,
+  "organization": "CAAMFest",
+  "category": "Best Narrative",
+  "recipient": "Om Shanti Om",
+  "recipient_type": "Film",
+  "result": "Win",
+  "competitive": "Competitive",
+  "notes": "San Francisco International Asian American Film Festival (CAAMFest), 13–23 March 2008; a festival prize to the film.",
+  "source_ids": [
+   "SOURCE-086"
+  ],
+  "confidence": "Medium"
+ },
+ {
+  "award_id": "AWARD-147",
+  "film_id": "FILM-089",
+  "ceremony_year": 2008,
+  "organization": "Neuchâtel International Fantastic Film Festival",
+  "category": "Mad Movies Award",
+  "recipient": "Om Shanti Om",
+  "recipient_type": "Film",
+  "result": "Win",
+  "competitive": "Competitive",
+  "notes": "Neuchâtel International Fantastic Film Festival, 1–6 July 2008; a festival prize to the film.",
+  "source_ids": [
+   "SOURCE-086"
+  ],
+  "confidence": "Medium"
+ },
+ {
+  "award_id": "AWARD-148",
+  "film_id": "FILM-091",
+  "ceremony_year": 2008,
+  "organization": "Filmfare Awards",
+  "category": "Best Supporting Actor",
+  "recipient": "Anil Kapoor",
+  "recipient_type": "Actor",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "53rd Filmfare Awards, held on 16 February 2008, for Hindi films of 2007.",
+  "source_ids": [
+   "SOURCE-088",
+   "SOURCE-940"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-149",
+  "film_id": "FILM-100",
+  "ceremony_year": 2009,
+  "organization": "Indian Film Festival Stuttgart",
+  "category": "Director's Vision Award",
+  "recipient": "Ananth Mahadevan",
+  "recipient_type": "Director",
+  "result": "Win",
+  "competitive": "Competitive",
+  "notes": "Bollywood and Beyond, Stuttgart, 2009, where the film premiered on 19 July 2009; a festival prize to the film. Awarded to the film at its premiere festival; The Times of India reports it with Shetty's acting award.",
+  "source_ids": [
+   "SOURCE-096",
+   "SOURCE-942"
+  ],
+  "confidence": "Medium"
+ },
+ {
+  "award_id": "AWARD-150",
+  "film_id": "FILM-100",
+  "ceremony_year": 2009,
+  "organization": "South Asian International Film Festival",
+  "category": "Best Actor",
+  "recipient": "Suniel Shetty",
+  "recipient_type": "Actor",
+  "result": "Win",
+  "competitive": "Competitive",
+  "notes": "South Asian International Film Festival, 2009. Held in New York; The Times of India reports the award and Shetty's reaction. Its report names his character Siaram Kavalsingh, against Narasimha in the film's article.",
+  "source_ids": [
+   "SOURCE-096",
+   "SOURCE-942"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-151",
+  "film_id": "FILM-100",
+  "ceremony_year": 2011,
+  "organization": "Stardust Awards",
+  "category": "Searchlight Award for Best Actor",
+  "recipient": "Suniel Shetty",
+  "recipient_type": "Actor",
+  "result": "Win",
+  "competitive": "Competitive",
+  "notes": "Stardust Awards, 2011. The film's article calls it the Stardust Search Light Award for Best Actor; Shetty's own article calls it the Stardust Award for Best Actor (Critics) and dates it 2011. No ceremony article confirms either name.",
+  "source_ids": [
+   "SOURCE-096",
+   "SOURCE-425"
+  ],
+  "confidence": "Medium"
+ },
+ {
+  "award_id": "AWARD-152",
+  "film_id": "FILM-107",
+  "ceremony_year": 2013,
+  "organization": "National Film Awards",
+  "category": "Best Animated Film",
+  "recipient": "Anupam Patil; Kishore Patil; Nikhil Advani",
+  "recipient_type": "Producer",
+  "result": "Win",
+  "competitive": "Competitive",
+  "notes": "60th National Film Awards, presented 3 May 2013, for films certified in 2012. Awarded to the producers (Krayon Pictures), the director and the animator Rafique Shaikh. Shetty voices a character.",
+  "source_ids": [
+   "SOURCE-103",
+   "SOURCE-943"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-153",
+  "film_id": "FILM-107",
+  "ceremony_year": 2012,
+  "organization": "FICCI BAF Awards",
+  "category": "Best Animated Feature Film (Theatrical Release)",
+  "recipient": "Krayon Pictures",
+  "recipient_type": "Film",
+  "result": "Win",
+  "competitive": "Competitive",
+  "notes": "FICCI BAF Awards 2012, for animation, visual effects and gaming.",
+  "source_ids": [
+   "SOURCE-103"
+  ],
+  "confidence": "Medium"
+ },
+ {
+  "award_id": "AWARD-154",
+  "film_id": "FILM-107",
+  "ceremony_year": 2013,
+  "organization": "Screen Awards",
+  "category": "Best Animation",
+  "recipient": "Delhi Safari",
+  "recipient_type": "Film",
+  "result": "Win",
+  "competitive": "Competitive",
+  "notes": "19th Screen Awards, 2013, for films of 2012.",
+  "source_ids": [
+   "SOURCE-103"
+  ],
+  "confidence": "Medium"
+ },
+ {
+  "award_id": "AWARD-155",
+  "film_id": "FILM-109",
+  "ceremony_year": 2014,
+  "organization": "Filmfare Awards South",
+  "category": "Best Actress – Malayalam",
+  "recipient": "Shweta Menon",
+  "recipient_type": "Actress",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "61st Filmfare Awards South, held 12 July 2014, for South Indian films of 2013. Shetty appears only as himself.",
+  "source_ids": [
+   "SOURCE-944"
+  ],
+  "confidence": "Medium"
+ },
+ {
+  "award_id": "AWARD-156",
+  "film_id": "FILM-109",
+  "ceremony_year": 2014,
+  "organization": "Filmfare Awards South",
+  "category": "Best Lyricist – Malayalam",
+  "recipient": "O. N. V. Kurup",
+  "recipient_type": "Lyricist",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "61st Filmfare Awards South, held 12 July 2014, for South Indian films of 2013. For 'Shalabhamai'.",
+  "source_ids": [
+   "SOURCE-944"
+  ],
+  "confidence": "Medium"
+ },
+ {
+  "award_id": "AWARD-157",
+  "film_id": "FILM-109",
+  "ceremony_year": 2014,
+  "organization": "Filmfare Awards South",
+  "category": "Best Female Playback Singer – Malayalam",
+  "recipient": "Mridula Warrier",
+  "recipient_type": "Playback singer",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "61st Filmfare Awards South, held 12 July 2014, for South Indian films of 2013. For 'Laalee Laalee'; the film's article adds a Kerala State Film Awards Special Jury Award to her for the song.",
+  "source_ids": [
+   "SOURCE-944"
+  ],
+  "confidence": "Medium"
+ },
+ {
+  "award_id": "AWARD-158",
+  "film_id": "FILM-120",
+  "ceremony_year": 2022,
+  "organization": "Filmfare Awards South",
+  "category": "Best Music Director – Tamil",
+  "recipient": "Anirudh Ravichander",
+  "recipient_type": "Music director",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "67th Filmfare Awards South, held 9 October 2022, for South Indian films of 2020 and 2021.",
+  "source_ids": [
+   "SOURCE-945"
+  ],
+  "confidence": "Medium"
+ },
+ {
+  "award_id": "AWARD-159",
+  "film_id": "FILM-120",
+  "ceremony_year": 2021,
+  "organization": "South Indian International Movie Awards",
+  "category": "Best Director – Tamil",
+  "recipient": "A. R. Murugadoss",
+  "recipient_type": "Director",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "9th SIIMA, held 18–19 September 2021, for South Indian films of 2019 and 2020.",
+  "source_ids": [
+   "SOURCE-946"
+  ],
+  "confidence": "Medium"
+ },
+ {
+  "award_id": "AWARD-160",
+  "film_id": "FILM-120",
+  "ceremony_year": 2021,
+  "organization": "South Indian International Movie Awards",
+  "category": "Best Actor in a Negative Role – Tamil",
+  "recipient": "Suniel Shetty",
+  "recipient_type": "Actor",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "9th SIIMA, held 18–19 September 2021, for South Indian films of 2019 and 2020. As the mafia boss Hari Chopra. Shetty's own article lists it as a Tamil award but links the Telugu category.",
+  "source_ids": [
+   "SOURCE-946",
+   "SOURCE-425"
+  ],
+  "confidence": "Medium"
+ },
+ {
+  "award_id": "AWARD-161",
+  "film_id": "FILM-123",
+  "ceremony_year": 2021,
+  "organization": "National Film Awards",
+  "category": "Best Feature Film",
+  "recipient": "Antony Perumbavoor; Priyadarshan",
+  "recipient_type": "Producer",
+  "result": "Win",
+  "competitive": "Competitive",
+  "notes": "67th National Film Awards, presented 25 October 2021, for films certified in 2019. The Golden Lotus, to the producer and the director. The film was certified in 2019 and released in December 2021, after the ceremony.",
+  "source_ids": [
+   "SOURCE-132",
+   "SOURCE-947"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-162",
+  "film_id": "FILM-123",
+  "ceremony_year": 2021,
+  "organization": "National Film Awards",
+  "category": "Best Costume Design",
+  "recipient": "Sujith Sudhakaran; V. Sai",
+  "recipient_type": "Technician",
+  "result": "Win",
+  "competitive": "Competitive",
+  "notes": "67th National Film Awards, presented 25 October 2021, for films certified in 2019.",
+  "source_ids": [
+   "SOURCE-132",
+   "SOURCE-947"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-163",
+  "film_id": "FILM-123",
+  "ceremony_year": 2021,
+  "organization": "National Film Awards",
+  "category": "Best Special Effects",
+  "recipient": "Siddharth Priyadarshan",
+  "recipient_type": "Technician",
+  "result": "Win",
+  "competitive": "Competitive",
+  "notes": "67th National Film Awards, presented 25 October 2021, for films certified in 2019.",
+  "source_ids": [
+   "SOURCE-132",
+   "SOURCE-947"
+  ],
+  "confidence": "High"
+ },
+ {
+  "award_id": "AWARD-164",
+  "film_id": "FILM-123",
+  "ceremony_year": 2022,
+  "organization": "Filmfare Awards South",
+  "category": "Best Music Director – Malayalam",
+  "recipient": "Ronnie Raphael",
+  "recipient_type": "Music director",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "67th Filmfare Awards South, held 9 October 2022, for South Indian films of 2020 and 2021. Listed under the Malayalam title Marakkar: Arabikadalinte Simham.",
+  "source_ids": [
+   "SOURCE-945"
+  ],
+  "confidence": "Medium"
+ },
+ {
+  "award_id": "AWARD-165",
+  "film_id": "FILM-123",
+  "ceremony_year": 2022,
+  "organization": "Filmfare Awards South",
+  "category": "Best Lyricist – Malayalam",
+  "recipient": "B. K. Harinarayanan",
+  "recipient_type": "Lyricist",
+  "result": "Nomination",
+  "competitive": "Competitive",
+  "notes": "67th Filmfare Awards South, held 9 October 2022, for South Indian films of 2020 and 2021. For 'Neeye En Thayee'.",
+  "source_ids": [
+   "SOURCE-945"
+  ],
+  "confidence": "Medium"
+ }
+]

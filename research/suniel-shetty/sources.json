@@ -6533,10 +6533,20 @@
     "publisher": "Wikipedia",
     "url": "https://en.wikipedia.org/wiki/Suniel_Shetty",
     "access_date": "2026-10-31",
-    "claims": "Beyond acting, Shetty has produced films under Popcorn Motion Pictures.",
+    "claims": "Beyond acting, Shetty has produced films under Popcorn Motion Pictures. Its Accolades section lists Shetty's own award wins and nominations (Filmfare, IIFA, Zee Cine, Screen, Global Indian Film Awards, Stardust and SIIMA).",
     "source_type": "Reference encyclopedia",
     "reliability": "C",
-    "notes": "The actor's own article; downloaded as raw wikitext."
+    "notes": "The actor's own article; downloaded as raw wikitext.",
+    "film_ids": [
+      "FILM-005",
+      "FILM-021",
+      "FILM-034",
+      "FILM-036",
+      "FILM-056",
+      "FILM-060",
+      "FILM-100",
+      "FILM-120"
+    ]
   },
   {
     "source_id": "SOURCE-426",
@@ -11851,5 +11861,574 @@
     "source_type": "Reference encyclopedia",
     "reliability": "C",
     "notes": "Collaborator article; downloaded as raw wikitext."
+  },
+  {
+    "source_id": "SOURCE-909",
+    "film_ids": [
+      "FILM-002"
+    ],
+    "title": "39th Filmfare Awards",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/39th_Filmfare_Awards",
+    "claims": "Gives the ceremony's winners and nominees; used to confirm the category, recipient, result and year of the award rows that cite it.",
+    "source_type": "Reference encyclopedia",
+    "reliability": "C",
+    "notes": "Downloaded as raw wikitext.",
+    "access_date": "2026-12-08"
+  },
+  {
+    "source_id": "SOURCE-910",
+    "film_ids": [
+      "FILM-004",
+      "FILM-005",
+      "FILM-006"
+    ],
+    "title": "40th Filmfare Awards",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/40th_Filmfare_Awards",
+    "claims": "Gives the ceremony's winners and nominees; used to confirm the category, recipient, result and year of the award rows that cite it.",
+    "source_type": "Reference encyclopedia",
+    "reliability": "C",
+    "notes": "Downloaded as raw wikitext.",
+    "access_date": "2026-12-08"
+  },
+  {
+    "source_id": "SOURCE-911",
+    "film_ids": [
+      "FILM-004",
+      "FILM-021"
+    ],
+    "title": "Filmfare Award for Best Action",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Filmfare_Award_for_Best_Action",
+    "claims": "Gives the category's list of winners and nominees; used to confirm the category, recipient, result and year of the award rows that cite it.",
+    "source_type": "Reference encyclopedia",
+    "reliability": "C",
+    "notes": "Downloaded as raw wikitext.",
+    "access_date": "2026-12-08"
+  },
+  {
+    "source_id": "SOURCE-912",
+    "film_ids": [
+      "FILM-005",
+      "FILM-021",
+      "FILM-034",
+      "FILM-036",
+      "FILM-060"
+    ],
+    "title": "Sunil Shetty: Awards & Nominations",
+    "publisher": "Bollywood Hungama (IndiaFM)",
+    "url": "https://web.archive.org/web/20080430160452/http://www.indiafm.com/celebrities/awards/11730/index.html",
+    "claims": "Lists Shetty's Filmfare Award for Best Performance in a Negative Role for Dhadkan and his Filmfare nominations for Dilwale, Border and Refugee (Best Supporting Actor) and Main Hoon Na (Best Performance in a Negative Role), each dated by film year.",
+    "source_type": "Entertainment website",
+    "reliability": "B",
+    "notes": "Wayback Machine copy of 30 April 2008; the page Shetty's Wikipedia article cites for its accolades. It lists Filmfare results only.",
+    "access_date": "2026-12-08"
+  },
+  {
+    "source_id": "SOURCE-913",
+    "film_ids": [
+      "FILM-021"
+    ],
+    "title": "43rd Filmfare Awards",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/43rd_Filmfare_Awards",
+    "claims": "Gives the ceremony's winners and nominees; used to confirm the category, recipient, result and year of the award rows that cite it.",
+    "source_type": "Reference encyclopedia",
+    "reliability": "C",
+    "notes": "Downloaded as raw wikitext.",
+    "access_date": "2026-12-08"
+  },
+  {
+    "source_id": "SOURCE-914",
+    "film_ids": [
+      "FILM-021"
+    ],
+    "title": "Filmfare Award for Best Sound Design",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Filmfare_Award_for_Best_Sound_Design",
+    "claims": "Gives the category's list of winners and nominees; used to confirm the category, recipient, result and year of the award rows that cite it.",
+    "source_type": "Reference encyclopedia",
+    "reliability": "C",
+    "notes": "Downloaded as raw wikitext.",
+    "access_date": "2026-12-08"
+  },
+  {
+    "source_id": "SOURCE-915",
+    "film_ids": [
+      "FILM-021"
+    ],
+    "title": "45th National Film Awards",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/45th_National_Film_Awards",
+    "claims": "Gives the ceremony's winners and nominees; used to confirm the category, recipient, result and year of the award rows that cite it.",
+    "source_type": "Reference encyclopedia",
+    "reliability": "C",
+    "notes": "Downloaded as raw wikitext.",
+    "access_date": "2026-12-08"
+  },
+  {
+    "source_id": "SOURCE-916",
+    "film_ids": [
+      "FILM-021"
+    ],
+    "title": "4th Screen Awards",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/4th_Screen_Awards",
+    "claims": "Gives the ceremony's winners and nominees; used to confirm the category, recipient, result and year of the award rows that cite it.",
+    "source_type": "Reference encyclopedia",
+    "reliability": "C",
+    "notes": "Downloaded as raw wikitext.",
+    "access_date": "2026-12-08"
+  },
+  {
+    "source_id": "SOURCE-917",
+    "film_ids": [
+      "FILM-021"
+    ],
+    "title": "1998 Zee Cine Awards",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/1998_Zee_Cine_Awards",
+    "claims": "Gives the ceremony's winners and nominees; used to confirm the category, recipient, result and year of the award rows that cite it.",
+    "source_type": "Reference encyclopedia",
+    "reliability": "C",
+    "notes": "Downloaded as raw wikitext.",
+    "access_date": "2026-12-08"
+  },
+  {
+    "source_id": "SOURCE-918",
+    "film_ids": [
+      "FILM-029"
+    ],
+    "title": "45th Filmfare Awards",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/45th_Filmfare_Awards",
+    "claims": "Gives the ceremony's winners and nominees; used to confirm the category, recipient, result and year of the award rows that cite it.",
+    "source_type": "Reference encyclopedia",
+    "reliability": "C",
+    "notes": "Downloaded as raw wikitext.",
+    "access_date": "2026-12-08"
+  },
+  {
+    "source_id": "SOURCE-919",
+    "film_ids": [
+      "FILM-029"
+    ],
+    "title": "46th National Film Awards",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/46th_National_Film_Awards",
+    "claims": "Gives the ceremony's winners and nominees; used to confirm the category, recipient, result and year of the award rows that cite it.",
+    "source_type": "Reference encyclopedia",
+    "reliability": "C",
+    "notes": "Downloaded as raw wikitext.",
+    "access_date": "2026-12-08"
+  },
+  {
+    "source_id": "SOURCE-920",
+    "film_ids": [
+      "FILM-029"
+    ],
+    "title": "2000 Zee Cine Awards",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/2000_Zee_Cine_Awards",
+    "claims": "Gives the ceremony's winners and nominees; used to confirm the category, recipient, result and year of the award rows that cite it.",
+    "source_type": "Reference encyclopedia",
+    "reliability": "C",
+    "notes": "Downloaded as raw wikitext.",
+    "access_date": "2026-12-08"
+  },
+  {
+    "source_id": "SOURCE-921",
+    "film_ids": [
+      "FILM-033",
+      "FILM-034",
+      "FILM-035",
+      "FILM-036"
+    ],
+    "title": "46th Filmfare Awards",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/46th_Filmfare_Awards",
+    "claims": "Gives the ceremony's winners and nominees; used to confirm the category, recipient, result and year of the award rows that cite it.",
+    "source_type": "Reference encyclopedia",
+    "reliability": "C",
+    "notes": "Downloaded as raw wikitext.",
+    "access_date": "2026-12-08"
+  },
+  {
+    "source_id": "SOURCE-922",
+    "film_ids": [
+      "FILM-034"
+    ],
+    "title": "Filmfare Award for Best Dialogue",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Filmfare_Award_for_Best_Dialogue",
+    "claims": "Gives the category's list of winners and nominees; used to confirm the category, recipient, result and year of the award rows that cite it.",
+    "source_type": "Reference encyclopedia",
+    "reliability": "C",
+    "notes": "Downloaded as raw wikitext.",
+    "access_date": "2026-12-08"
+  },
+  {
+    "source_id": "SOURCE-923",
+    "film_ids": [
+      "FILM-034"
+    ],
+    "title": "48th National Film Awards",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/48th_National_Film_Awards",
+    "claims": "Gives the ceremony's winners and nominees; used to confirm the category, recipient, result and year of the award rows that cite it.",
+    "source_type": "Reference encyclopedia",
+    "reliability": "C",
+    "notes": "Downloaded as raw wikitext.",
+    "access_date": "2026-12-08"
+  },
+  {
+    "source_id": "SOURCE-924",
+    "film_ids": [
+      "FILM-034",
+      "FILM-036"
+    ],
+    "title": "2nd IIFA Awards",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/2nd_IIFA_Awards",
+    "claims": "Gives the ceremony's winners and nominees; used to confirm the category, recipient, result and year of the award rows that cite it.",
+    "source_type": "Reference encyclopedia",
+    "reliability": "C",
+    "notes": "Downloaded as raw wikitext.",
+    "access_date": "2026-12-08"
+  },
+  {
+    "source_id": "SOURCE-925",
+    "film_ids": [
+      "FILM-034",
+      "FILM-056"
+    ],
+    "title": "IIFA Award for Best Supporting Actor",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/IIFA_Award_for_Best_Supporting_Actor",
+    "claims": "Gives the category's list of winners and nominees; used to confirm the category, recipient, result and year of the award rows that cite it.",
+    "source_type": "Reference encyclopedia",
+    "reliability": "C",
+    "notes": "Downloaded as raw wikitext.",
+    "access_date": "2026-12-08"
+  },
+  {
+    "source_id": "SOURCE-926",
+    "film_ids": [
+      "FILM-035"
+    ],
+    "title": "Filmfare Award for Best Background Score",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Filmfare_Award_for_Best_Background_Score",
+    "claims": "Gives the category's list of winners and nominees; used to confirm the category, recipient, result and year of the award rows that cite it.",
+    "source_type": "Reference encyclopedia",
+    "reliability": "C",
+    "notes": "Downloaded as raw wikitext.",
+    "access_date": "2026-12-08"
+  },
+  {
+    "source_id": "SOURCE-927",
+    "film_ids": [
+      "FILM-035"
+    ],
+    "title": "7th Screen Awards",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/7th_Screen_Awards",
+    "claims": "Gives the ceremony's winners and nominees; used to confirm the category, recipient, result and year of the award rows that cite it.",
+    "source_type": "Reference encyclopedia",
+    "reliability": "C",
+    "notes": "Downloaded as raw wikitext.",
+    "access_date": "2026-12-08"
+  },
+  {
+    "source_id": "SOURCE-928",
+    "film_ids": [
+      "FILM-036"
+    ],
+    "title": "Zee Cine Award for Best Actor in a Supporting Role – Male",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Zee_Cine_Award_for_Best_Actor_in_a_Supporting_Role_–_Male",
+    "claims": "Gives the category's list of winners and nominees; used to confirm the category, recipient, result and year of the award rows that cite it.",
+    "source_type": "Reference encyclopedia",
+    "reliability": "C",
+    "notes": "Downloaded as raw wikitext.",
+    "access_date": "2026-12-08"
+  },
+  {
+    "source_id": "SOURCE-929",
+    "film_ids": [
+      "FILM-045"
+    ],
+    "title": "47th Filmfare Awards",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/47th_Filmfare_Awards",
+    "claims": "Gives the ceremony's winners and nominees; used to confirm the category, recipient, result and year of the award rows that cite it.",
+    "source_type": "Reference encyclopedia",
+    "reliability": "C",
+    "notes": "Downloaded as raw wikitext.",
+    "access_date": "2026-12-08"
+  },
+  {
+    "source_id": "SOURCE-930",
+    "film_ids": [
+      "FILM-047",
+      "FILM-052"
+    ],
+    "title": "48th Filmfare Awards",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/48th_Filmfare_Awards",
+    "claims": "Gives the ceremony's winners and nominees; used to confirm the category, recipient, result and year of the award rows that cite it.",
+    "source_type": "Reference encyclopedia",
+    "reliability": "C",
+    "notes": "Downloaded as raw wikitext.",
+    "access_date": "2026-12-08"
+  },
+  {
+    "source_id": "SOURCE-931",
+    "film_ids": [
+      "FILM-056",
+      "FILM-058"
+    ],
+    "title": "49th Filmfare Awards",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/49th_Filmfare_Awards",
+    "claims": "Gives the ceremony's winners and nominees; used to confirm the category, recipient, result and year of the award rows that cite it.",
+    "source_type": "Reference encyclopedia",
+    "reliability": "C",
+    "notes": "Downloaded as raw wikitext.",
+    "access_date": "2026-12-08"
+  },
+  {
+    "source_id": "SOURCE-932",
+    "film_ids": [
+      "FILM-056"
+    ],
+    "title": "5th IIFA Awards",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/5th_IIFA_Awards",
+    "claims": "Gives the ceremony's winners and nominees; used to confirm the category, recipient, result and year of the award rows that cite it.",
+    "source_type": "Reference encyclopedia",
+    "reliability": "C",
+    "notes": "Downloaded as raw wikitext.",
+    "access_date": "2026-12-08"
+  },
+  {
+    "source_id": "SOURCE-933",
+    "film_ids": [
+      "FILM-060",
+      "FILM-063",
+      "FILM-066"
+    ],
+    "title": "50th Filmfare Awards",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/50th_Filmfare_Awards",
+    "claims": "Gives the ceremony's winners and nominees; used to confirm the category, recipient, result and year of the award rows that cite it.",
+    "source_type": "Reference encyclopedia",
+    "reliability": "C",
+    "notes": "Downloaded as raw wikitext.",
+    "access_date": "2026-12-08"
+  },
+  {
+    "source_id": "SOURCE-934",
+    "film_ids": [
+      "FILM-060"
+    ],
+    "title": "6th IIFA Awards",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/6th_IIFA_Awards",
+    "claims": "Gives the ceremony's winners and nominees; used to confirm the category, recipient, result and year of the award rows that cite it.",
+    "source_type": "Reference encyclopedia",
+    "reliability": "C",
+    "notes": "Downloaded as raw wikitext.",
+    "access_date": "2026-12-08"
+  },
+  {
+    "source_id": "SOURCE-935",
+    "film_ids": [
+      "FILM-060"
+    ],
+    "title": "Global Indian Film Awards",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Global_Indian_Film_Awards",
+    "claims": "Gives the ceremony's winners and nominees; used to confirm the category, recipient, result and year of the award rows that cite it.",
+    "source_type": "Reference encyclopedia",
+    "reliability": "C",
+    "notes": "Downloaded as raw wikitext.",
+    "access_date": "2026-12-08"
+  },
+  {
+    "source_id": "SOURCE-936",
+    "film_ids": [
+      "FILM-067",
+      "FILM-071",
+      "FILM-072"
+    ],
+    "title": "51st Filmfare Awards",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/51st_Filmfare_Awards",
+    "claims": "Gives the ceremony's winners and nominees; used to confirm the category, recipient, result and year of the award rows that cite it.",
+    "source_type": "Reference encyclopedia",
+    "reliability": "C",
+    "notes": "Downloaded as raw wikitext.",
+    "access_date": "2026-12-08"
+  },
+  {
+    "source_id": "SOURCE-937",
+    "film_ids": [
+      "FILM-067"
+    ],
+    "title": "52nd National Film Awards",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/52nd_National_Film_Awards",
+    "claims": "Gives the ceremony's winners and nominees; used to confirm the category, recipient, result and year of the award rows that cite it.",
+    "source_type": "Reference encyclopedia",
+    "reliability": "C",
+    "notes": "Downloaded as raw wikitext.",
+    "access_date": "2026-12-08"
+  },
+  {
+    "source_id": "SOURCE-938",
+    "film_ids": [
+      "FILM-071"
+    ],
+    "title": "53rd National Film Awards",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/53rd_National_Film_Awards",
+    "claims": "Gives the ceremony's winners and nominees; used to confirm the category, recipient, result and year of the award rows that cite it.",
+    "source_type": "Reference encyclopedia",
+    "reliability": "C",
+    "notes": "Downloaded as raw wikitext.",
+    "access_date": "2026-12-08"
+  },
+  {
+    "source_id": "SOURCE-939",
+    "film_ids": [
+      "FILM-082",
+      "FILM-085"
+    ],
+    "title": "52nd Filmfare Awards",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/52nd_Filmfare_Awards",
+    "claims": "Gives the ceremony's winners and nominees; used to confirm the category, recipient, result and year of the award rows that cite it.",
+    "source_type": "Reference encyclopedia",
+    "reliability": "C",
+    "notes": "Downloaded as raw wikitext.",
+    "access_date": "2026-12-08"
+  },
+  {
+    "source_id": "SOURCE-940",
+    "film_ids": [
+      "FILM-089",
+      "FILM-091"
+    ],
+    "title": "53rd Filmfare Awards",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/53rd_Filmfare_Awards",
+    "claims": "Gives the ceremony's winners and nominees; used to confirm the category, recipient, result and year of the award rows that cite it.",
+    "source_type": "Reference encyclopedia",
+    "reliability": "C",
+    "notes": "Downloaded as raw wikitext.",
+    "access_date": "2026-12-08"
+  },
+  {
+    "source_id": "SOURCE-941",
+    "film_ids": [
+      "FILM-089"
+    ],
+    "title": "55th National Film Awards",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/55th_National_Film_Awards",
+    "claims": "Gives the ceremony's winners and nominees; used to confirm the category, recipient, result and year of the award rows that cite it.",
+    "source_type": "Reference encyclopedia",
+    "reliability": "C",
+    "notes": "Downloaded as raw wikitext.",
+    "access_date": "2026-12-08"
+  },
+  {
+    "source_id": "SOURCE-942",
+    "film_ids": [
+      "FILM-100"
+    ],
+    "title": "Suniel wins award for Red Alert",
+    "publisher": "The Times of India",
+    "author": "Meena Iyer",
+    "publication_date": "2009-11-10",
+    "url": "http://timesofindia.indiatimes.com/entertainment/bollywood/news-interviews/Suniel-wins-award-for-Red-Alert/iplarticleshow/5211789.cms",
+    "claims": "Shetty won the Best Actor award at the South Asian International Film Festival in New York for Red Alert: The War Within; the film premiered at Stuttgart and won the Director's Vision Award there.",
+    "source_type": "Newspaper",
+    "reliability": "B",
+    "notes": "Names Shetty's character Siaram Kavalsingh, against Narasimha in the film's Wikipedia article.",
+    "access_date": "2026-12-08"
+  },
+  {
+    "source_id": "SOURCE-943",
+    "film_ids": [
+      "FILM-107"
+    ],
+    "title": "60th National Film Awards",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/60th_National_Film_Awards",
+    "claims": "Gives the ceremony's winners and nominees; used to confirm the category, recipient, result and year of the award rows that cite it.",
+    "source_type": "Reference encyclopedia",
+    "reliability": "C",
+    "notes": "Downloaded as raw wikitext.",
+    "access_date": "2026-12-08"
+  },
+  {
+    "source_id": "SOURCE-944",
+    "film_ids": [
+      "FILM-109"
+    ],
+    "title": "61st Filmfare Awards South",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/61st_Filmfare_Awards_South",
+    "claims": "Gives the ceremony's winners and nominees; used to confirm the category, recipient, result and year of the award rows that cite it.",
+    "source_type": "Reference encyclopedia",
+    "reliability": "C",
+    "notes": "Downloaded as raw wikitext.",
+    "access_date": "2026-12-08"
+  },
+  {
+    "source_id": "SOURCE-945",
+    "film_ids": [
+      "FILM-120",
+      "FILM-123"
+    ],
+    "title": "67th Filmfare Awards South",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/67th_Filmfare_Awards_South",
+    "claims": "Gives the ceremony's winners and nominees; used to confirm the category, recipient, result and year of the award rows that cite it.",
+    "source_type": "Reference encyclopedia",
+    "reliability": "C",
+    "notes": "Downloaded as raw wikitext.",
+    "access_date": "2026-12-08"
+  },
+  {
+    "source_id": "SOURCE-946",
+    "film_ids": [
+      "FILM-120"
+    ],
+    "title": "9th South Indian International Movie Awards",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/9th_South_Indian_International_Movie_Awards",
+    "claims": "Gives the ceremony's winners and nominees; used to confirm the category, recipient, result and year of the award rows that cite it.",
+    "source_type": "Reference encyclopedia",
+    "reliability": "C",
+    "notes": "Downloaded as raw wikitext.",
+    "access_date": "2026-12-08"
+  },
+  {
+    "source_id": "SOURCE-947",
+    "film_ids": [
+      "FILM-123"
+    ],
+    "title": "67th National Film Awards",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/67th_National_Film_Awards",
+    "claims": "Gives the ceremony's winners and nominees; used to confirm the category, recipient, result and year of the award rows that cite it.",
+    "source_type": "Reference encyclopedia",
+    "reliability": "C",
+    "notes": "Downloaded as raw wikitext.",
+    "access_date": "2026-12-08"
   }
 ]
