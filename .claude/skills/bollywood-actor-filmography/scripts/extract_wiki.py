@@ -245,7 +245,7 @@ def clean(text: str | None) -> str:
     t = re.sub(r"\[https?://\S+\s+([^\]]+)\]", r"\1", t)
     t = re.sub(r"\[https?://\S+\]", "", t)
     t = re.sub(r"</?[a-zA-Z][^>]*>", "", t)
-    t = t.replace("'''", "").replace("''", "").replace("&nbsp;", " ").replace("&ndash;", "–").replace("&amp;", "&")
+    t = t.replace("'''", "").replace("''", "").replace("&nbsp;", " ").replace("\xa0", " ").replace("&ndash;", "–").replace("&amp;", "&")
     t = re.sub(r"[ \t]+", " ", t)
     return re.sub(r"\n\s*\n+", "\n", t).strip()
 
@@ -256,7 +256,8 @@ def items(text: str | None, commas: bool = True) -> list[str]:
         line = re.sub(r"^[*#:;\s]+", "", line).strip(" ,;")
         if not line:
             continue
-        parts = re.split(r",\s*|\s+and\s+(?=[A-Z])", line) if commas else [line]
+        # never split inside brackets: "Name (story, screenplay and dialogues)" is one credit
+        parts = re.split(r",\s*(?![^()]*\))|\s+and\s+(?=[A-Z])(?![^()]*\))", line) if commas else [line]
         out += [p.strip(" ,;") for p in parts if p.strip(" ,;")]
     return out
 
@@ -480,7 +481,7 @@ def parse_music(raw: str | None) -> tuple[list[str], list[str], list[str]]:
             if not it:
                 continue
         b = bucket
-        pm = re.match(r"^(.*?)\s*\(([^)]*(?:song|score|background|bgm|guest|additional)[^)]*)\)\s*$", it, re.I)
+        pm = re.match(r"^(.*?)\s*\(([^)]*(?:song|score|background|bgm|guest|additional|lyric)[^)]*)\)\s*$", it, re.I)
         if pm:
             it, b = pm.group(1), kind(pm.group(2).lower())
         names = [n.strip(" ,;") for n in re.split(r",\s*|\s+and\s+(?=[A-Z])", it) if n.strip(" ,;")]
@@ -596,7 +597,7 @@ def mechanical(text: str, actor: str) -> tuple[dict, list[str]]:
         f["background_score_composer"] = "; ".join(score)
     if guest:
         notes.append("Guest or additional composition credit: " + "; ".join(guest) + ".")
-    lyr = unique(lyr_ib + lyricists(text))
+    lyr = unique(re.sub(r"\s*\((?:lyrics?|lyricist)\)\s*$", "", x, flags=re.I) for x in lyr_ib + lyricists(text))
     if lyr:
         f["lyricist"] = "; ".join(lyr)
     starring = items(ib.get("starring"))
@@ -646,7 +647,7 @@ def load_config(path: str | None) -> dict:
 
 def config_rows(table_rows: list[dict], cfg: dict) -> list[dict]:
     """Table rows plus the config's added rows, with wrong link targets replaced."""
-    rows = table_rows + cfg.get("add", [])
+    rows = table_rows + [dict(r, _added=True) for r in cfg.get("add", [])]  # _added: not from the table
     for r in rows:
         key = f"{r['title']}|{r['year']}"
         if key in cfg.get("retarget", {}):
@@ -667,7 +668,7 @@ def role_fields(row: dict, cast: list[tuple[str, str]], actor: str) -> tuple[dic
             role = hit
             extra.append(f"Character taken from the cast list ('{hit}').")
     low, nlow = role.lower(), notes.lower()
-    role = re.sub(r"\s*\((?:cameo|special appearance|guest appearance|uncredited)[^)]*\)", "", role, flags=re.I)
+    role = re.sub(r"\s*\(\s*(?:cameo|special appearance|guest appearance|uncredited)[^)]*\)", "", role, flags=re.I)
     if "/" in role:  # double role, disguise or alias
         parts = [p.strip() for p in role.split("/") if p.strip()]
         f["character"], f["alternate_identity"] = parts[0], "; ".join(parts[1:])
@@ -687,7 +688,7 @@ def role_fields(row: dict, cast: list[tuple[str, str]], actor: str) -> tuple[dic
         f["role_type"] = "Child role"
     kept = [n.strip() for n in notes.split(";") if n.strip() and not AWARD_NOTE.search(n)]
     if kept:
-        extra.insert(0, "Filmography notes: " + "; ".join(kept) + ".")
+        extra.insert(0, ("Scope-config notes: " if row.get("_added") else "Filmography notes: ") + "; ".join(kept) + ".")
     return f, extra
 
 
@@ -732,12 +733,15 @@ def cmd_films(a) -> int:
         if resolved and resolved.startswith("List of"):  # red link redirected to a year list
             resolved = None
         text =page_file(work, resolved).read_text(encoding="utf-8") if resolved else ""
-        mech, notes = mechanical(text, a.actor) if text else ({}, ["No Wikipedia film article; fields come from the filmography table."])
+        origin = "the scope config" if row.get("_added") else "the filmography table"
+        mech, notes = mechanical(text, a.actor) if text else ({}, [f"No Wikipedia film article; fields come from {origin}."])
         if not text:
             report["no_article"].append(key)
-        if "retarget_from" in row:
+        if "retarget_from" in row and row["retarget_from"]:
             notes.append(f"The filmography table links [[{row['retarget_from']}]], which is the wrong article; "
                          f"retargeted to {'[[' + row['target'] + ']]' if row['target'] else 'no article'} in the scope config.")
+        elif "retarget_from" in row:
+            notes.append(f"The filmography table leaves this row unlinked; the scope config links it to [[{row['target']}]].")
         rf, rnotes = role_fields(row, cast_list(text) if text else [], a.actor)
         mech.update(rf)
         mech["title"] = row["title"]
@@ -751,7 +755,7 @@ def cmd_films(a) -> int:
         mech.update(cfg.get("overrides", {}).get(key, {}))
         if not mech.get("role_type"):
             report["no_role_type"].append(key)
-        src_ids = [fg["source_id"]]
+        src_ids = [] if row.get("_added") else [fg["source_id"]]  # an added film is not in the table
         if resolved:
             claims = "Infobox: " + ", ".join(k.replace("_", " ") for k in MECH[1:] if k in mech and k not in
                                              ("title", "character", "alternate_identity", "role_type")) + "."
