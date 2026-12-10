@@ -8,13 +8,13 @@
     "director": "Arjun Hingorani",
     "producers": "Kanwar Kala Mandir; Bihari Masand",
     "writers": "Bihari Masand; Janardhan Muktidoot",
-    "song_composer": "Kalyanji Anandji",
+    "song_composer": "Kalyanji–Anandji",
     "character": "Ashok",
     "billing_position": 2,
     "budget": 0.04,
     "currency": "INR crore",
     "source_ids": "SOURCE-001; SOURCE-002; SOURCE-272",
-    "research_notes": "Filmography notes: Debut film. Billed second after Balraj Sahni; the protagonist is Panchu, so the role is recorded as Supporting. No Box Office India entry for 1960. Budget figure is phase 1's infobox value.",
+    "research_notes": "Filmography notes: Debut film. Billed second after Balraj Sahni; the protagonist is Panchu, so the role is recorded as Supporting. No Box Office India entry for 1960. Budget figure is phase 1's infobox value. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Kalyanji Anandji' → 'Kalyanji–Anandji' [song_composer].",
     "genre": "Social drama",
     "secondary_genre": "Romance",
     "role_type": "Supporting",
@@ -81,12 +81,12 @@
     "producers": "Naresh Saigal; K. Dutta",
     "writers": "Shivaji Rathore",
     "source_material": "Remake of Kismet (1943), starring Ashok Kumar along with Mumtaz Shanti, Shah Nawaz and Mehmood",
-    "song_composer": "Shankar-Jaikishan",
+    "song_composer": "Shankar–Jaikishan",
     "lyricist": "Hasrat Jaipuri; Shailendra; Suky Akkal",
     "character": "Sunil Singh",
     "billing_position": 4,
     "source_ids": "SOURCE-001; SOURCE-004; SOURCE-273; SOURCE-274",
-    "research_notes": "Infobox gross '₹5.2 million' has no nett/gross label and is not entered. Box Office India gross ₹52,00,000 and nett ₹26,00,000 match the infobox figure phase 1 left unentered. The romance belongs to Shammi Kapoor and Madhubala.",
+    "research_notes": "Infobox gross '₹5.2 million' has no nett/gross label and is not entered. Box Office India gross ₹52,00,000 and nett ₹26,00,000 match the infobox figure phase 1 left unentered. The romance belongs to Shammi Kapoor and Madhubala. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Shankar-Jaikishan' → 'Shankar–Jaikishan' [song_composer].",
     "genre": "Crime drama",
     "secondary_genre": "Romance",
     "role_type": "Supporting",
@@ -218,7 +218,7 @@
     "production_banner": "Bimal Roy Productions",
     "writers": "Nabendu Ghosh; Paul Mahendra",
     "source_material": "Based on Tamasi by Charu Chandra Chakraborty",
-    "song_composer": "Sachin Dev Burman",
+    "song_composer": "S. D. Burman",
     "lyricist": "Shailendra",
     "character": "Dr. Devendra",
     "billing_position": 3,
@@ -246,7 +246,7 @@
     "currency": "INR crore",
     "verdict": "Semi Hit (Box Office India)",
     "annual_rank": "10 (Box Office India, 1963)",
-    "research_notes": "Box Office India lists it 10th for 1963 (Semi Hit)."
+    "research_notes": "Box Office India lists it 10th for 1963 (Semi Hit). Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Sachin Dev Burman' → 'S. D. Burman' [song_composer]."
   },
   {
     "film_id": "FILM-008",
@@ -277,7 +277,7 @@
     "writers": "K. S. Gopalakrishnan; Rajendra Krishan",
     "source_material": "Based on Kumudham (Tamil)",
     "song_composer": "Madan Mohan",
-    "lyricist": "Rajinder Krishan",
+    "lyricist": "Rajendra Krishan",
     "character": "Balraj",
     "billing_position": 2,
     "source_ids": "SOURCE-001; SOURCE-011; SOURCE-278; SOURCE-279",
@@ -303,7 +303,7 @@
     "currency": "INR crore",
     "verdict": "Average (Box Office India)",
     "annual_rank": "19 (Box Office India, 1964)",
-    "research_notes": "Box Office India lists it 19th for 1964 (Average). The niece is Vija (Sandhya Roy). The Wikipedia plot stops at the arrest; the reconciliation and Shanti's courtroom role come from Dustedoff."
+    "research_notes": "Box Office India lists it 19th for 1964 (Average). The niece is Vija (Sandhya Roy). The Wikipedia plot stops at the arrest; the reconciliation and Shanti's courtroom role come from Dustedoff. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Rajinder Krishan' → 'Rajendra Krishan' [lyricist]."
   },
   {
     "film_id": "FILM-010",
@@ -397,7 +397,7 @@
     "language": "Hindi",
     "director": "Mohan Kumar",
     "producers": "Mohan Kumar",
-    "writers": "Mohan Kumar; Sarashar Sailani",
+    "writers": "Mohan Kumar; Sarshar Sailani",
     "song_composer": "Madan Mohan",
     "lyricist": "Raja Mehdi Ali Khan",
     "character": "Chandra Mohan Chopra (Channi)",
@@ -422,7 +422,7 @@
     "currency": "INR crore",
     "verdict": "Average (Box Office India)",
     "annual_rank": "20 (Box Office India, 1964)",
-    "research_notes": "The plot comes from TMDB's overview (tier D) and a ZEE5 listing seen only in search results; the Wikipedia article has no plot section. Asha is documented as his sweetheart but nothing about the relationship can be scored, so there is no Romances row. Box Office India lists it 20th for 1964 (Average) as \"Aap Ki Parchiyan\"."
+    "research_notes": "The plot comes from TMDB's overview (tier D) and a ZEE5 listing seen only in search results; the Wikipedia article has no plot section. Asha is documented as his sweetheart but nothing about the relationship can be scored, so there is no Romances row. Box Office India lists it 20th for 1964 (Average) as \"Aap Ki Parchiyan\". Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Sarashar Sailani' → 'Sarshar Sailani' [writers]."
   },
   {
     "film_id": "FILM-014",
@@ -432,7 +432,7 @@
     "director": "Mohan Kumar",
     "producers": "J. Om Prakash",
     "writers": "Sarshar Sailani; Sachin Bhowmick",
-    "song_composer": "Shankar Jaikishan",
+    "song_composer": "Shankar–Jaikishan",
     "lyricist": "Hasrat Jaipuri; Shailendra",
     "character": "Ranjit",
     "billing_position": 3,
@@ -461,7 +461,7 @@
     "currency": "INR crore",
     "verdict": "Super Hit (Box Office India)",
     "annual_rank": "2 (Box Office India, 1964)",
-    "research_notes": "Box Office India lists it 2nd for 1964 (Super Hit), his biggest success to that date. Recorded as Antagonist on the article's description of his first negative role; Filmfare nominated it as a supporting performance. The article does not say whether Ranjeet himself framed Shyam."
+    "research_notes": "Box Office India lists it 2nd for 1964 (Super Hit), his biggest success to that date. Recorded as Antagonist on the article's description of his first negative role; Filmfare nominated it as a supporting performance. The article does not say whether Ranjeet himself framed Shyam. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Shankar Jaikishan' → 'Shankar–Jaikishan' [song_composer]."
   },
   {
     "film_id": "FILM-015",
@@ -496,7 +496,7 @@
     "director": "Narendra Suri",
     "producers": "Mahipatray Shah",
     "writers": "S. M. Abbas",
-    "song_composer": "Kalyanji-Anandji",
+    "song_composer": "Kalyanji–Anandji",
     "lyricist": "Bharat Vyas; Gulzar; Gulshan Bawra; Prakash Mehra",
     "character": "Prakash",
     "billing_position": 1,
@@ -508,7 +508,7 @@
     "female_leads": "Meena Kumari",
     "critical_reception": "No review located.",
     "confidence": "Low",
-    "research_notes": "Romance presence left blank: the article calls it a romance film but says nothing of Prakash's relationship. Search listings give release dates from April to December 1965 and credit the story to Pandit Indra or to S. M. Abbas; none was fetched. Not in the Box Office India 1965 top 20."
+    "research_notes": "Romance presence left blank: the article calls it a romance film but says nothing of Prakash's relationship. Search listings give release dates from April to December 1965 and credit the story to Pandit Indra or to S. M. Abbas; none was fetched. Not in the Box Office India 1965 top 20. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Kalyanji-Anandji' → 'Kalyanji–Anandji' [song_composer]."
   },
   {
     "film_id": "FILM-017",
@@ -552,7 +552,7 @@
     "language": "Hindi",
     "director": "Ram Maheshwari",
     "producers": "Pannalal Maheshwari",
-    "production_banner": "Famous Cine Studios; Tardeo; Mumbai; Kalpanalok",
+    "production_banner": "Famous Cine Studios; Kalpanalok",
     "writers": "Kidar Sharma; Gulshan Nanda; Phani Majumdar",
     "source_material": "Based on Maadhavi by Gulshan Nanda",
     "song_composer": "Ravi",
@@ -580,7 +580,7 @@
     "currency": "INR crore",
     "verdict": "Hit (Box Office India)",
     "annual_rank": "10 (Box Office India, 1965)",
-    "research_notes": "Box Office India lists it 10th for 1965 (Hit). Meena Kumari's Madhavi is the protagonist; the plot section stops before the ending."
+    "research_notes": "Box Office India lists it 10th for 1965 (Hit). Meena Kumari's Madhavi is the protagonist; the plot section stops before the ending. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Tardeo' → removed [production_banner]; 'Mumbai' → removed [production_banner]."
   },
   {
     "film_id": "FILM-019",
@@ -590,7 +590,7 @@
     "director": "Phani Majumdar",
     "producers": "Phani Majumdar",
     "writers": "Phani Majumdar; Nabendu Ghosh; Vishwamitter Adil",
-    "song_composer": "Chitragupta",
+    "song_composer": "Chitragupt",
     "character": "Tarun",
     "billing_position": 1,
     "source_ids": "SOURCE-001; SOURCE-021; SOURCE-285",
@@ -610,7 +610,7 @@
     "relationship_classification": "United couple versus external world",
     "critical_reception": "Dustedoff (2010) calls it a \"terribly muddled and incoherent film\" with too many characters and plot strands, in which Dharmendra is not the main character.",
     "confidence": "Low",
-    "research_notes": "Top-billed, but the review is explicit that Ashok Kumar's Shankar is the main character, hence Co-lead. Nanda's character is Roma in the article's cast list and Ruma in the review. No plot section in the article; story from Dustedoff (tier D), written as a dialogue, which does not give the ending. Not in the Box Office India 1965 top 20."
+    "research_notes": "Top-billed, but the review is explicit that Ashok Kumar's Shankar is the main character, hence Co-lead. Nanda's character is Roma in the article's cast list and Ruma in the review. No plot section in the article; story from Dustedoff (tier D), written as a dialogue, which does not give the ending. Not in the Box Office India 1965 top 20. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Chitragupta' → 'Chitragupt' [song_composer], the spelling of his Wikipedia article and of the three other films."
   },
   {
     "film_id": "FILM-020",
@@ -646,7 +646,7 @@
     "release_date": "1966",
     "language": "Hindi",
     "director": "Jagdish Nirula",
-    "producers": "K C Gulati",
+    "producers": "K. C. Gulati",
     "song_composer": "O. P. Nayyar",
     "character": "Amar",
     "billing_position": 1,
@@ -668,7 +668,7 @@
     "relationship_classification": "Genuine incompatibility gradually resolved",
     "critical_reception": "Memsaab Story (2009) calls it a retro \"Taming of the Shrew\" with lovely O. P. Nayyar songs and a heroine who sticks up for herself; Dustedoff (2014) finds Neeta cold-blooded and the comic subplot avoidable.",
     "confidence": "Medium",
-    "research_notes": "No plot section in the article; story from the two blogs (tier D), which agree. Not in the Box Office India 1966 top 20."
+    "research_notes": "No plot section in the article; story from the two blogs (tier D), which agree. Not in the Box Office India 1966 top 20. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'K C Gulati' → 'K. C. Gulati' [producers]."
   },
   {
     "film_id": "FILM-022",
@@ -714,8 +714,8 @@
     "release_date": "1966",
     "language": "Hindi",
     "director": "C. L. Rawal",
-    "producers": "B.L. Rawal",
-    "writers": "G.L. Rawal",
+    "producers": "B. L. Rawal",
+    "writers": "G. L. Rawal",
     "song_composer": "Master Sonik; Om Prakash Sharma",
     "character": "Ashok",
     "billing_position": 1,
@@ -738,7 +738,7 @@
     "relationship_classification": "Tragic lovers",
     "critical_reception": "Both blogs pan it: Dustedoff (2020) calls it a travesty with an inane, meandering plot; Memsaab Story (2008) calls it dreadful but watchable for its cast.",
     "confidence": "Medium",
-    "research_notes": "Phase 1 recorded no double role; both blogs say Dharmendra also plays the bearded captor. Not in the Box Office India 1966 top 20."
+    "research_notes": "Phase 1 recorded no double role; both blogs say Dharmendra also plays the bearded captor. Not in the Box Office India 1966 top 20. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'B.L. Rawal' → 'B. L. Rawal' [producers]; 'G.L. Rawal' → 'G. L. Rawal' [writers]."
   },
   {
     "film_id": "FILM-024",
@@ -882,7 +882,7 @@
     "language": "Hindi",
     "director": "O. P. Ralhan",
     "producers": "O. P. Ralhan",
-    "writers": "Ahsan Rizvi; Akhtar ul Iman; O. P. Ralhan",
+    "writers": "Ehsan Rizvi; Akhtar ul Iman; O. P. Ralhan",
     "song_composer": "Ravi",
     "lyricist": "Shakeel Badayuni",
     "character": "Shakti Singh (Shaka)",
@@ -911,17 +911,17 @@
     "currency": "INR crore",
     "verdict": "Blockbuster (Box Office India)",
     "annual_rank": "1 (Box Office India, 1966)",
-    "research_notes": "Box Office India lists it 1st for 1966 (Blockbuster), gross ₹7,50,00,000 and nett ₹2,75,00,000; the article's worldwide breakdown adds an estimated 46.4 million Soviet tickets (1970), kept out of the money columns. The 2.7:1 gross-to-nett ratio is as Box Office India prints it."
+    "research_notes": "Box Office India lists it 1st for 1966 (Blockbuster), gross ₹7,50,00,000 and nett ₹2,75,00,000; the article's worldwide breakdown adds an estimated 46.4 million Soviet tickets (1970), kept out of the money columns. The 2.7:1 gross-to-nett ratio is as Box Office India prints it. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Ahsan Rizvi' → 'Ehsan Rizvi' [writers]."
   },
   {
     "film_id": "FILM-029",
     "title": "Aaye Din Bahar Ke",
     "release_date": "1966-11-04",
     "language": "Hindi",
-    "director": "Raghunath Jalani",
+    "director": "Raghunath Jhalani",
     "producers": "J. Om Prakash",
     "writers": "Sachin Bhowmick",
-    "song_composer": "Laxmikant Pyarelal",
+    "song_composer": "Laxmikant–Pyarelal",
     "lyricist": "Anand Bakshi",
     "character": "Ravi",
     "billing_position": 1,
@@ -949,7 +949,7 @@
     "currency": "INR crore",
     "verdict": "Hit (Box Office India)",
     "annual_rank": "7 (Box Office India, 1966)",
-    "research_notes": "Box Office India lists it 7th for 1966 (Hit). The cast list credits him \"Ravi Shukla / Prakash\"."
+    "research_notes": "Box Office India lists it 7th for 1966 (Hit). The cast list credits him \"Ravi Shukla / Prakash\". Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Raghunath Jalani' → 'Raghunath Jhalani' [director]; 'Laxmikant Pyarelal' → 'Laxmikant–Pyarelal' [song_composer]."
   },
   {
     "film_id": "FILM-030",
@@ -1011,14 +1011,14 @@
     "runtime": 157,
     "director": "Jagdev Bhambri",
     "producers": "Jagdev Bhambri",
-    "writers": "Shivaji Rathor",
+    "writers": "Shivaji Rathore",
     "song_composer": "Madan Mohan",
     "lyricist": "Kaifi Azmi",
     "character": "(Himself)",
     "role_type": "Self appearance",
     "billing_position": 1,
     "source_ids": "SOURCE-001; SOURCE-033; SOURCE-297",
-    "research_notes": "Filmography notes: Guest appearance. Box Office India lists it 19th for 1967 (Average), against the article's \"not a success at the box office\". Role type stays Self appearance from phase 1 (table: guest appearance); the article does not say whether he plays himself.",
+    "research_notes": "Filmography notes: Guest appearance. Box Office India lists it 19th for 1967 (Average), against the article's \"not a success at the box office\". Role type stays Self appearance from phase 1 (table: guest appearance); the article does not say whether he plays himself. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Shivaji Rathor' → 'Shivaji Rathore' [writers].",
     "genre": "Social melodrama",
     "secondary_genre": "Children's film",
     "role_gist": "A special appearance in Jagdev Bhambri's melodrama about a beggar-gang leader, once a good man named Madho, whose own son is unknowingly blinded and sent out to beg by his gang. The article lists Dharmendra only in the cast, as a special appearance, and does not describe the scene; the filmography table records it as a guest appearance.",
@@ -1037,9 +1037,9 @@
     "title": "Dulhan Ek Raat Ki",
     "release_date": "1967",
     "language": "Hindi",
-    "director": "D.D. Kashyap",
+    "director": "D. D. Kashyap",
     "producers": "M. Bhavani Singh",
-    "writers": "Satish Bhatnagar; D.D. Kashyap",
+    "writers": "Satish Bhatnagar; D. D. Kashyap",
     "source_material": "Based on Tess of the D’Urbervilles by Thomas Hardy",
     "song_composer": "Madan Mohan",
     "lyricist": "Raja Mehdi Ali Khan",
@@ -1064,7 +1064,7 @@
     "critical_reception": "Memsaab Story (2008) expected and found a sad film; her print was badly damaged.",
     "recognition": "An adaptation of Thomas Hardy's Tess of the D'Urbervilles.",
     "confidence": "Medium",
-    "research_notes": "Not in the Box Office India 1967 top 20."
+    "research_notes": "Not in the Box Office India 1967 top 20. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'D.D. Kashyap' → 'D. D. Kashyap' [director]; 'D.D. Kashyap' → 'D. D. Kashyap' [writers]."
   },
   {
     "film_id": "FILM-034",
@@ -1221,7 +1221,7 @@
     "release_date": "1968-05-15",
     "language": "Hindi",
     "director": "Yakub Hassan Rizvi",
-    "song_composer": "Laxmikant Pyarelal",
+    "song_composer": "Laxmikant–Pyarelal",
     "character": "Dr. Rajesh Khanna",
     "billing_position": 2,
     "source_ids": "SOURCE-001; SOURCE-039; SOURCE-306",
@@ -1241,7 +1241,7 @@
     "relationship_classification": "No meaningful romance",
     "critical_reception": "Dustedoff (2023) calls it a good suspense thriller and singles out Meena Kumari's performance.",
     "confidence": "Medium",
-    "research_notes": "Not in the Box Office India 1968 top 20."
+    "research_notes": "Not in the Box Office India 1968 top 20. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Laxmikant Pyarelal' → 'Laxmikant–Pyarelal' [song_composer]."
   },
   {
     "film_id": "FILM-039",
@@ -1251,14 +1251,14 @@
     "director": "Atma Ram",
     "producers": "Atma Ram",
     "writers": "Abrar Alvi; Dhruva Chatterjee",
-    "song_composer": "Shankar-Jaikishan",
+    "song_composer": "Shankar–Jaikishan",
     "lyricist": "Hasrat Jaipuri",
     "character": "Ajay Singh",
     "billing_position": 1,
     "budget": 2,
     "currency": "INR crore",
     "source_ids": "SOURCE-001; SOURCE-036; SOURCE-299; SOURCE-307; SOURCE-308",
-    "research_notes": "Infobox gross '₹35 million' has no nett/gross label and is not entered. Box Office India lists it 5th for 1968 (Hit), gross ₹3,50,00,000 and nett ₹1,50,00,000; the article's \"net gross ₹15 million\" matches the nett. Budget ₹2 crore is from phase 1.",
+    "research_notes": "Infobox gross '₹35 million' has no nett/gross label and is not entered. Box Office India lists it 5th for 1968 (Hit), gross ₹3,50,00,000 and nett ₹1,50,00,000; the article's \"net gross ₹15 million\" matches the nett. Budget ₹2 crore is from phase 1. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Shankar-Jaikishan' → 'Shankar–Jaikishan' [song_composer].",
     "genre": "Murder mystery",
     "secondary_genre": "Romance",
     "role_type": "Lead",
@@ -1289,7 +1289,7 @@
     "runtime": 141,
     "director": "Moni Bhattacharjee",
     "producers": "Tony Walker",
-    "song_composer": "Kalyanji-Anandji",
+    "song_composer": "Kalyanji–Anandji",
     "character": "Ajay",
     "billing_position": 1,
     "source_ids": "SOURCE-001; SOURCE-041; SOURCE-309",
@@ -1309,7 +1309,7 @@
     "relationship_classification": "Established relationship",
     "critical_reception": "Dustedoff (2015) found the story intriguing and liked that the romance skips the usual fake quarrels and stalking.",
     "confidence": "Medium",
-    "research_notes": "Not in the Box Office India 1968 top 20."
+    "research_notes": "Not in the Box Office India 1968 top 20. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Kalyanji-Anandji' → 'Kalyanji–Anandji' [song_composer]."
   },
   {
     "film_id": "FILM-041",
@@ -1320,7 +1320,7 @@
     "director": "Raghunath Jhalani",
     "producers": "J. Om Prakash",
     "production_banner": "Filmyug",
-    "writers": "Sachin Bhowmick; Sarashar Sailani",
+    "writers": "Sachin Bhowmick; Sarshar Sailani",
     "song_composer": "Laxmikant–Pyarelal",
     "character": "Jai Shankar",
     "billing_position": 1,
@@ -1346,7 +1346,7 @@
     "currency": "INR crore",
     "verdict": "Hit (Box Office India)",
     "annual_rank": "7 (Box Office India, 1969)",
-    "research_notes": "Box Office India lists it 7th for 1969 (Hit). The two-sentence Wikipedia plot is filled out from Dustedoff (tier D), which was not read to the end; the resolution is not recorded."
+    "research_notes": "Box Office India lists it 7th for 1969 (Hit). The two-sentence Wikipedia plot is filled out from Dustedoff (tier D), which was not read to the end; the resolution is not recorded. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Sarashar Sailani' → 'Sarshar Sailani' [writers]."
   },
   {
     "film_id": "FILM-042",
@@ -1371,7 +1371,7 @@
     "director": "Dulal Guha",
     "producers": "Deenanath Shastri",
     "production_banner": "Vaishali Films",
-    "writers": "B.R. Ishara",
+    "writers": "B. R. Ishara",
     "song_composer": "Laxmikant–Pyarelal",
     "lyricist": "Majrooh Sultanpuri",
     "character": "(Narrator)",
@@ -1383,7 +1383,7 @@
     "relationship_classification": "No meaningful romance",
     "critical_reception": "No review located.",
     "confidence": "Low",
-    "research_notes": "The article never mentions Dharmendra; the narrator credit rests on the filmography table. Not in the Box Office India 1969 top 20."
+    "research_notes": "The article never mentions Dharmendra; the narrator credit rests on the filmography table. Not in the Box Office India 1969 top 20. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'B.R. Ishara' → 'B. R. Ishara' [writers]."
   },
   {
     "film_id": "FILM-044",
@@ -1495,7 +1495,7 @@
     "director": "Bhappi Sonie",
     "producers": "Rajaram; Satish Wagle",
     "writers": "K. A. Narayan; Anand Romani",
-    "song_composer": "Shankar Jaikishan",
+    "song_composer": "Shankar–Jaikishan",
     "character": "Vijay Pratap Gupta",
     "billing_position": 1,
     "source_ids": "SOURCE-001; SOURCE-046; SOURCE-310; SOURCE-313",
@@ -1520,7 +1520,7 @@
     "currency": "INR crore",
     "verdict": "Above Average (Box Office India)",
     "annual_rank": "14 (Box Office India, 1969)",
-    "research_notes": "Box Office India lists it 14th for 1969 (Above Average). The Wikipedia plot is four sentences; the courtship detail is from Memsaab Story (tier D)."
+    "research_notes": "Box Office India lists it 14th for 1969 (Above Average). The Wikipedia plot is four sentences; the courtship detail is from Memsaab Story (tier D). Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Shankar Jaikishan' → 'Shankar–Jaikishan' [song_composer]."
   },
   {
     "film_id": "FILM-048",
@@ -1529,13 +1529,13 @@
     "language": "Hindi",
     "director": "Yash Chopra",
     "producers": "B. R. Chopra",
-    "writers": "Akhtar-Ul-Iman",
+    "writers": "Akhtar ul Iman",
     "song_composer": "Ravi",
-    "lyricist": "Sahir Ludhiyanvi",
+    "lyricist": "Sahir Ludhianvi",
     "character": "Munish Mehra",
     "billing_position": 1,
     "source_ids": "SOURCE-001; SOURCE-045; SOURCE-310",
-    "research_notes": "Filmography table lists 1969; infobox release date is 1970. Box Office India lists it on its 1969 table (16th, Average), consistent with the filmography table's 1969; the infobox gives 1970.",
+    "research_notes": "Filmography table lists 1969; infobox release date is 1970. Box Office India lists it on its 1969 table (16th, Average), consistent with the filmography table's 1969; the infobox gives 1970. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Akhtar-Ul-Iman' → 'Akhtar ul Iman' [writers]; 'Sahir Ludhiyanvi' → 'Sahir Ludhianvi' [lyricist].",
     "genre": "Social drama",
     "secondary_genre": "Romance",
     "role_type": "Lead",
@@ -1567,7 +1567,7 @@
     "director": "Raghunath Jhalani",
     "producers": "I. A. Nadiadwala",
     "writers": "Bhakri; Jwalamukhi",
-    "song_composer": "Laxmikant Pyarelal",
+    "song_composer": "Laxmikant–Pyarelal",
     "lyricist": "Sahir Ludhianvi",
     "character": "Rajesh Agarwal",
     "billing_position": 1,
@@ -1588,7 +1588,7 @@
     "relationship_classification": "United couple versus external world",
     "critical_reception": "No review located.",
     "confidence": "Low",
-    "research_notes": "The plot section stops at the father's visit. Not in the Box Office India 1970 top 20."
+    "research_notes": "The plot section stops at the father's visit. Not in the Box Office India 1970 top 20. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Laxmikant Pyarelal' → 'Laxmikant–Pyarelal' [song_composer]."
   },
   {
     "film_id": "FILM-050",
@@ -1599,7 +1599,7 @@
     "director": "Arjun Hingorani",
     "producers": "Arjun Hingorani",
     "writers": "S. M. Abbas; Arjun Hingorani; Dhruva Chatterjee",
-    "song_composer": "Kalyanji Anandji",
+    "song_composer": "Kalyanji–Anandji",
     "lyricist": "Anjaan; Indeevar",
     "character": "Anand",
     "billing_position": 1,
@@ -1625,7 +1625,7 @@
     "currency": "INR crore",
     "verdict": "Semi Hit (Box Office India)",
     "annual_rank": "13 (Box Office India, 1970)",
-    "research_notes": "Box Office India lists it 13th for 1970 (Semi Hit). No plot section in the article; story from Dustedoff (tier D), whose ending was not read."
+    "research_notes": "Box Office India lists it 13th for 1970 (Semi Hit). No plot section in the article; story from Dustedoff (tier D), whose ending was not read. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Kalyanji Anandji' → 'Kalyanji–Anandji' [song_composer]."
   },
   {
     "film_id": "FILM-051",
@@ -1676,7 +1676,7 @@
     "language": "Hindi",
     "director": "Bhappi Sonie",
     "writers": "Sachin Bhowmick; Anand Romani; Balbir Singh",
-    "song_composer": "Shankar Jaikishan",
+    "song_composer": "Shankar–Jaikishan",
     "character": "Sunil",
     "billing_position": 1,
     "source_ids": "SOURCE-001; SOURCE-051; SOURCE-314; SOURCE-317; SOURCE-318",
@@ -1702,7 +1702,7 @@
     "currency": "INR crore",
     "verdict": "Hit (Box Office India)",
     "annual_rank": "11 (Box Office India, 1970)",
-    "research_notes": "Box Office India lists it 11th for 1970 (Hit). Memsaab Story calls this his first film with Hema Malini; Dustedoff says Sharafat (released a week later) was. Both are 1970 releases, and the first pairing is recorded as disputed."
+    "research_notes": "Box Office India lists it 11th for 1970 (Hit). Memsaab Story calls this his first film with Hema Malini; Dustedoff says Sharafat (released a week later) was. Both are 1970 releases, and the first pairing is recorded as disputed. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Shankar Jaikishan' → 'Shankar–Jaikishan' [song_composer]."
   },
   {
     "film_id": "FILM-053",
@@ -1783,12 +1783,12 @@
     "producers": "Raj Kapoor",
     "production_banner": "R. K. Films",
     "writers": "K. A. Abbas",
-    "song_composer": "Shankar Jaikishan",
-    "lyricist": "Neeraj; Shailendra; Hasrat Jaipuri; Prem Dhawan",
+    "song_composer": "Shankar–Jaikishan",
+    "lyricist": "Gopaldas Neeraj; Shailendra; Hasrat Jaipuri; Prem Dhawan",
     "character": "Mahendra Singh",
     "billing_position": 7,
     "source_ids": "SOURCE-001; SOURCE-053",
-    "research_notes": "Infobox gross 'US$22 million (USSR)' has no nett/gross label and is not entered. The cast list names his character Mahendra Kumar; phase 1 recorded Mahendra Singh from the filmography table. Not in the Box Office India 1970 top 20.",
+    "research_notes": "Infobox gross 'US$22 million (USSR)' has no nett/gross label and is not entered. The cast list names his character Mahendra Kumar; phase 1 recorded Mahendra Singh from the filmography table. Not in the Box Office India 1970 top 20. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Shankar Jaikishan' → 'Shankar–Jaikishan' [song_composer]; 'Neeraj' → 'Gopaldas Neeraj' [lyricist].",
     "genre": "Drama",
     "secondary_genre": "Musical",
     "role_type": "Supporting",
@@ -1871,7 +1871,7 @@
     "release_date": "1971-05-07",
     "language": "Hindi",
     "director": "Pramod Chakravorty",
-    "producers": "Pramod Chakrovorty",
+    "producers": "Pramod Chakravorty",
     "writers": "Aghajani Kashmeri; Sachin Bhowmick; Gulshan Nanda",
     "song_composer": "S. D. Burman",
     "lyricist": "Anand Bakshi",
@@ -1899,7 +1899,7 @@
     "currency": "INR crore",
     "verdict": "Semi Hit (Box Office India)",
     "annual_rank": "12 (Box Office India, 1971)",
-    "research_notes": "Box Office India lists it 12th for 1971 (Semi Hit). The plot section stops at Seema's choice."
+    "research_notes": "Box Office India lists it 12th for 1971 (Semi Hit). The plot section stops at Seema's choice. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Pramod Chakrovorty' → 'Pramod Chakravorty' [producers]."
   },
   {
     "film_id": "FILM-059",
@@ -1908,9 +1908,9 @@
     "language": "Hindi",
     "director": "Adurthi Subba Rao",
     "producers": "T. Govindarajan; S. Krishnamoorthy",
-    "writers": "Inder Raj Anand; Prem Kapoor; R.M. Veerappan",
+    "writers": "Inder Raj Anand; Prem Kapoor; R. M. Veerappan",
     "source_material": "Remake of 1967 Tamil film Kaavalkaaran",
-    "song_composer": "Kalyanji Anandji",
+    "song_composer": "Kalyanji–Anandji",
     "character": "Deepak Kumar",
     "billing_position": 1,
     "source_ids": "SOURCE-001; SOURCE-058; SOURCE-320",
@@ -1925,7 +1925,7 @@
     "currency": "INR crore",
     "verdict": "Average (Box Office India)",
     "annual_rank": "14 (Box Office India, 1971)",
-    "research_notes": "Box Office India lists it 14th for 1971 (Average). Romance presence left blank: there is no plot, and the remake's source plot is not used as a substitute."
+    "research_notes": "Box Office India lists it 14th for 1971 (Average). Romance presence left blank: there is no plot, and the remake's source plot is not used as a substitute. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'R.M. Veerappan' → 'R. M. Veerappan' [writers]; 'Kalyanji Anandji' → 'Kalyanji–Anandji' [song_composer]."
   },
   {
     "film_id": "FILM-060",
@@ -1989,9 +1989,9 @@
     "release_date": "1972",
     "language": "Hindi",
     "runtime": 155,
-    "director": "Mohan Sehgal",
+    "director": "Mohan Segal",
     "producers": "Madan Mohla",
-    "production_banner": "Seven Art Pictures",
+    "production_banner": "Seven Arts Pictures",
     "writers": "S. Ali Raza; Nabendu Ghosh",
     "source_material": "Remake of 1965 Bengali film Rajkanya, which itself is loosely based on the 1956 American film Anastasia",
     "song_composer": "Laxmikant–Pyarelal",
@@ -2020,7 +2020,7 @@
     "currency": "INR crore",
     "verdict": "Hit (Box Office India)",
     "annual_rank": "3 (Box Office India, 1972)",
-    "research_notes": "Box Office India lists it 3rd for 1972 (Hit, gross ₹5,00,00,000). Remake of the Bengali Rajkanya (1965), loosely after Anastasia (1956). The blog index matched a Memsaab post for Raja Rani (1973), a different film, which is not cited."
+    "research_notes": "Box Office India lists it 3rd for 1972 (Hit, gross ₹5,00,00,000). Remake of the Bengali Rajkanya (1965), loosely after Anastasia (1956). The blog index matched a Memsaab post for Raja Rani (1973), a different film, which is not cited. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Mohan Sehgal' → 'Mohan Segal' [director]; 'Seven Art Pictures' → 'Seven Arts Pictures' [production_banner]."
   },
   {
     "film_id": "FILM-063",
@@ -2030,7 +2030,7 @@
     "director": "Jagganath Chatterjee",
     "producers": "R. J. Vazirani",
     "source_material": "Remake of director's own 1966 Bengali film Paari which was based on a story by Jarasandha and which also had the same cast as the original version",
-    "song_composer": "Salil Choudhury",
+    "song_composer": "Salil Chowdhury",
     "character": "Ghanshyam Dhali (Ghana)",
     "billing_position": 2,
     "source_ids": "SOURCE-001; SOURCE-068",
@@ -2051,7 +2051,7 @@
     "critical_reception": "No review located.",
     "recognition": "Hindi remake of the director's own Bengali Paari (1966) with the same leads; Dilip Kumar repeats his guest role as the Andaman warden.",
     "confidence": "Medium",
-    "research_notes": "Billed second after Dilip Kumar's guest appearance. The plot ends on Tara's choice, so the outcome is not recorded. Not in the Box Office India 1972 top 20."
+    "research_notes": "Billed second after Dilip Kumar's guest appearance. The plot ends on Tara's choice, so the outcome is not recorded. Not in the Box Office India 1972 top 20. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Salil Choudhury' → 'Salil Chowdhury' [song_composer]."
   },
   {
     "film_id": "FILM-064",
@@ -2061,7 +2061,7 @@
     "director": "Ramanand Sagar",
     "producers": "Ramanand Sagar",
     "writers": "Ramanand Sagar; Moti Sagar",
-    "song_composer": "Kalyanji-Anandji",
+    "song_composer": "Kalyanji–Anandji",
     "character": "Ram Kapoor",
     "billing_position": 1,
     "source_ids": "SOURCE-001; SOURCE-066; SOURCE-324",
@@ -2081,7 +2081,7 @@
     "relationship_classification": "Love triangle",
     "critical_reception": "Memsaab Story (2016) liked the espionage plot but found the romantic interludes tepid and Ram \"a bit of a cad\".",
     "confidence": "Low",
-    "research_notes": "The Wikipedia plot is two sentences; the story is from Memsaab Story (tier D), which ends on questions. Not in the Box Office India 1972 top 20."
+    "research_notes": "The Wikipedia plot is two sentences; the story is from Memsaab Story (tier D), which ends on questions. Not in the Box Office India 1972 top 20. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Kalyanji-Anandji' → 'Kalyanji–Anandji' [song_composer]."
   },
   {
     "film_id": "FILM-065",
@@ -2208,7 +2208,7 @@
     "director": "Ravikant Nagaich",
     "producers": "P. Mallikharjuna Rao",
     "writers": "Vishwamitter Adil",
-    "song_composer": "Laxmikant-Pyarelal",
+    "song_composer": "Laxmikant–Pyarelal",
     "character": "Gopal",
     "billing_position": 1,
     "source_ids": "SOURCE-001; SOURCE-071; SOURCE-326; SOURCE-327",
@@ -2231,7 +2231,7 @@
     "currency": "INR crore",
     "verdict": "Average (Box Office India)",
     "annual_rank": "13 (Box Office India, 1973)",
-    "research_notes": "Box Office India lists it 13th for 1973 (Average). No plot section; story from Memsaab Story (tier D). Romance presence left blank: the fetched text shows Sudha only as a partner in the case."
+    "research_notes": "Box Office India lists it 13th for 1973 (Average). No plot section; story from Memsaab Story (tier D). Romance presence left blank: the fetched text shows Sudha only as a partner in the case. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Laxmikant-Pyarelal' → 'Laxmikant–Pyarelal' [song_composer]."
   },
   {
     "film_id": "FILM-069",
@@ -2242,7 +2242,7 @@
     "producers": "Pramod Chakravorty",
     "production_banner": "Pramod Films",
     "writers": "Sachin Bhowmick; Gulshan Nanda; Ehsan Rizvi",
-    "song_composer": "Sachin Dev Burman",
+    "song_composer": "S. D. Burman",
     "lyricist": "Anand Bakshi",
     "character": "Ashok Roy (Jugnu)",
     "billing_position": 1,
@@ -2269,7 +2269,7 @@
     "currency": "INR crore",
     "verdict": "Super Hit (Box Office India)",
     "annual_rank": "2 (Box Office India, 1973)",
-    "research_notes": "Box Office India lists it 2nd for 1973 (Super Hit). The Wikipedia plot is one sentence; story from Memsaab Story (tier D)."
+    "research_notes": "Box Office India lists it 2nd for 1973 (Super Hit). The Wikipedia plot is one sentence; story from Memsaab Story (tier D). Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Sachin Dev Burman' → 'S. D. Burman' [song_composer]."
   },
   {
     "film_id": "FILM-070",
@@ -2278,9 +2278,9 @@
     "language": "Hindi",
     "director": "Bhappi Sonie",
     "producers": "Bhappi Sonie",
-    "production_banner": "R.K. Studios",
+    "production_banner": "R. K. Studios",
     "writers": "Nabendu Ghosh; Gulshan Nanda; Ramesh Pant",
-    "song_composer": "Rahul Dev Burman",
+    "song_composer": "R. D. Burman",
     "lyricist": "Anand Bakshi",
     "character": "Sameer Rai",
     "billing_position": 1,
@@ -2307,7 +2307,7 @@
     "currency": "INR crore",
     "verdict": "Above Average (Box Office India)",
     "annual_rank": "12 (Box Office India, 1973)",
-    "research_notes": "Box Office India lists it 12th for 1973 (Above Average). Jugnu's pursuit of Sameer is a scheme of his mother's, so it gets no Romances row."
+    "research_notes": "Box Office India lists it 12th for 1973 (Above Average). Jugnu's pursuit of Sameer is a scheme of his mother's, so it gets no Romances row. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'R.K. Studios' → 'R. K. Studios' [production_banner]. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Rahul Dev Burman' → 'R. D. Burman' [song_composer]."
   },
   {
     "film_id": "FILM-071",
@@ -2460,7 +2460,7 @@
     "producers": "Vinod Doshi",
     "production_banner": "R. K. Studios",
     "writers": "Vijay Anand; Vinod Kumar",
-    "song_composer": "Kalyanji-Anandji",
+    "song_composer": "Kalyanji–Anandji",
     "lyricist": "Rajendra Krishan",
     "character": "Kailash Gupta",
     "billing_position": 1,
@@ -2488,7 +2488,7 @@
     "currency": "INR crore",
     "verdict": "Below Average (Box Office India)",
     "annual_rank": "15 (Box Office India, 1973)",
-    "research_notes": "Box Office India lists it 15th for 1973 (Below Average)."
+    "research_notes": "Box Office India lists it 15th for 1973 (Below Average). Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Kalyanji-Anandji' → 'Kalyanji–Anandji' [song_composer]."
   },
   {
     "film_id": "FILM-076",
@@ -2539,7 +2539,7 @@
     "director": "Ramesh Lakhanpal",
     "producers": "Ramesh Lakhanpal; Joginder Singh Luthra",
     "writers": "Vrajendra Gaur; Mushtaq Jalili; Kaushal Bharati; Shashi Bhushan",
-    "song_composer": "Laxmikant Pyarelal",
+    "song_composer": "Laxmikant–Pyarelal",
     "lyricist": "Anand Bakshi",
     "character": "Shankar",
     "billing_position": 1,
@@ -2554,7 +2554,7 @@
     "currency": "INR crore",
     "verdict": "Below Average (Box Office India)",
     "annual_rank": "17 (Box Office India, 1974)",
-    "research_notes": "Box Office India lists it 17th for 1974 (Below Average). Lead inferred from top billing. Romance presence left blank: no plot."
+    "research_notes": "Box Office India lists it 17th for 1974 (Below Average). Lead inferred from top billing. Romance presence left blank: no plot. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Laxmikant Pyarelal' → 'Laxmikant–Pyarelal' [song_composer]."
   },
   {
     "film_id": "FILM-078",
@@ -2562,14 +2562,14 @@
     "release_date": "1974",
     "language": "Punjabi",
     "runtime": 126,
-    "director": "B.S Thapa",
+    "director": "B. S. Thapa",
     "producers": "Kunwar Mohinder Singh Bedi Sahar",
-    "production_banner": "Bedi & Bakshi productions",
+    "production_banner": "Bedi & Bakshi Productions",
     "writers": "Krishan Ksarshar",
     "song_composer": "S. Mohinder",
     "character": "Bullock Cart Driver",
     "source_ids": "SOURCE-001; SOURCE-082",
-    "research_notes": "Filmography notes: Punjabi film. Role type left blank: the cast list suggests a guest role but no source says so. Punjabi film, outside the Box Office India Hindi tables.",
+    "research_notes": "Filmography notes: Punjabi film. Role type left blank: the cast list suggests a guest role but no source says so. Punjabi film, outside the Box Office India Hindi tables. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'B.S Thapa' → 'B. S. Thapa' [director]; 'Bedi & Bakshi productions' → 'Bedi & Bakshi Productions' [production_banner].",
     "genre": "Devotional",
     "secondary_genre": "Historical",
     "role_gist": "A Punjabi devotional film built on Sikh legend from the time of Guru Ram Das, centred on Rajni, a devout daughter married to a leper in her father's anger, whose husband is cured by the waters of a pool. Dharmendra is listed as a bullock-cart driver in a cast of guest stars (Dara Singh, Sunil Dutt and Rajendra Kumar also play single roles); no source describes his scene.",
@@ -2584,10 +2584,10 @@
     "release_date": "1974",
     "language": "Hindi",
     "director": "Sukhdev Ahluwalia",
-    "song_composer": "Sonik Omi",
+    "song_composer": "Sonik–Omi",
     "billing_position": 1,
     "source_ids": "SOURCE-001; SOURCE-083",
-    "research_notes": "Filmography notes: Punjabi film. Role type and romance presence left blank: no source describes the film beyond its cast. Language conflict (table: Punjabi; phase-1 field: Hindi) left as phase 1 set it.",
+    "research_notes": "Filmography notes: Punjabi film. Role type and romance presence left blank: no source describes the film beyond its cast. Language conflict (table: Punjabi; phase-1 field: Hindi) left as phase 1 set it. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Sonik Omi' → 'Sonik–Omi' [song_composer].",
     "role_gist": "The article is a single sentence: a 1974 film starring Dharmendra, with Rajendra Kumar in the cast. The filmography table gives no character name and calls it a Punjabi film, while phase 1's language field says Hindi. Nothing describes his role.",
     "critical_reception": "No review located.",
     "confidence": "Unknown"
@@ -2662,7 +2662,7 @@
     "director": "Harmesh Malhotra",
     "producers": "K. P. Singh",
     "production_banner": "KPS Films",
-    "song_composer": "Kalyanji-Anandji",
+    "song_composer": "Kalyanji–Anandji",
     "character": "Ranjeet Singh (Chhote Thakur)",
     "billing_position": 1,
     "source_ids": "SOURCE-001; SOURCE-080; SOURCE-334; SOURCE-335",
@@ -2683,7 +2683,7 @@
     "currency": "INR crore",
     "verdict": "Semi Hit (Box Office India)",
     "annual_rank": "8 (Box Office India, 1974)",
-    "research_notes": "Box Office India lists it 8th for 1974 (Semi Hit). Romance presence left blank: the sources fetched do not describe Ranjeet's relationship with Asha."
+    "research_notes": "Box Office India lists it 8th for 1974 (Semi Hit). Romance presence left blank: the sources fetched do not describe Ranjeet's relationship with Asha. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Kalyanji-Anandji' → 'Kalyanji–Anandji' [song_composer]."
   },
   {
     "film_id": "FILM-083",
@@ -2694,8 +2694,8 @@
     "director": "Atma Ram",
     "producers": "T. C. Dewan",
     "writers": "Ranjan Bose",
-    "song_composer": "Shankar-Jaikishan",
-    "lyricist": "Indiwar; Gopaldas Neeraj; Hasrat Jaipuri",
+    "song_composer": "Shankar–Jaikishan",
+    "lyricist": "Indeevar; Gopaldas Neeraj; Hasrat Jaipuri",
     "character": "Ajit Singh",
     "billing_position": 1,
     "source_ids": "SOURCE-001; SOURCE-079; SOURCE-334",
@@ -2709,7 +2709,7 @@
     "currency": "INR crore",
     "verdict": "Above Average (Box Office India)",
     "annual_rank": "15 (Box Office India, 1974)",
-    "research_notes": "Box Office India lists it 15th for 1974 (Above Average). Romance presence left blank: no plot."
+    "research_notes": "Box Office India lists it 15th for 1974 (Above Average). Romance presence left blank: no plot. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Shankar-Jaikishan' → 'Shankar–Jaikishan' [song_composer]; 'Indiwar' → 'Indeevar' [lyricist]."
   },
   {
     "film_id": "FILM-084",
@@ -2719,7 +2719,7 @@
     "runtime": 138,
     "director": "Pachhi",
     "producers": "Pachhi",
-    "song_composer": "Shankar Jaikishan",
+    "song_composer": "Shankar–Jaikishan",
     "character": "Shekhar",
     "billing_position": 1,
     "source_ids": "SOURCE-001; SOURCE-084; SOURCE-336",
@@ -2740,7 +2740,7 @@
     "relationship_classification": "Love triangle",
     "critical_reception": "Memsaab Story (2009) calls it the work of a producer-director with \"no aptitude whatsoever\", its plot skittering \"like a frightened kitten\".",
     "confidence": "Low",
-    "research_notes": "Recorded as Antagonist because the plot reveals Shekhar as the smuggler Rajesh is hunting; he is still the top-billed lead. Not in the Box Office India 1974 top 20."
+    "research_notes": "Recorded as Antagonist because the plot reveals Shekhar as the smuggler Rajesh is hunting; he is still the top-billed lead. Not in the Box Office India 1974 top 20. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Shankar Jaikishan' → 'Shankar–Jaikishan' [song_composer]."
   },
   {
     "film_id": "FILM-085",
@@ -2808,10 +2808,10 @@
     "release_date": "1975-02-14",
     "language": "Hindi",
     "runtime": 132,
-    "director": "Kalidas J",
+    "director": "Kalidas",
     "producers": "Kalidas",
     "writers": "Ranjan Bose; Ramesh Pant",
-    "song_composer": "Shankar Jaikishan",
+    "song_composer": "Shankar–Jaikishan",
     "lyricist": "Hasrat Jaipuri",
     "character": "Jai Deep",
     "billing_position": 1,
@@ -2832,7 +2832,7 @@
     "relationship_classification": "Romance subordinate to another genre",
     "critical_reception": "Memsaab Story (2008) found Sunita shrill and the film notable mainly for Dharmendra's half-hour of fighting in his underwear.",
     "confidence": "Low",
-    "research_notes": "Not in the Box Office India 1975 top 20."
+    "research_notes": "Not in the Box Office India 1975 top 20. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Kalidas J' → 'Kalidas' [director]; 'Shankar Jaikishan' → 'Shankar–Jaikishan' [song_composer]."
   },
   {
     "film_id": "FILM-089",
@@ -2956,7 +2956,7 @@
     "runtime": 153,
     "director": "Dulal Guha",
     "producers": "Bikram Singh Dehal; Kanwar Ajit Singh",
-    "writers": "Safiq Ansari; Nabendu Ghosh; Kanwar Ajit Singh",
+    "writers": "Shafiq Ansari; Nabendu Ghosh; Kanwar Ajit Singh",
     "song_composer": "Laxmikant–Pyarelal",
     "lyricist": "Anand Bakshi",
     "character": "Devendra Singh",
@@ -2984,7 +2984,7 @@
     "currency": "INR crore",
     "verdict": "Super Hit (Box Office India)",
     "annual_rank": "5 (Box Office India, 1975)",
-    "research_notes": "Box Office India lists it 5th for 1975 (Super Hit)."
+    "research_notes": "Box Office India lists it 5th for 1975 (Super Hit). Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Safiq Ansari' → 'Shafiq Ansari' [writers]."
   },
   {
     "film_id": "FILM-093",
@@ -2994,7 +2994,7 @@
     "director": "Hrishikesh Mukherjee",
     "producers": "Manobina Roy",
     "production_banner": "Bimal Roy Productions",
-    "writers": "Ashapurna Devi; Bimal Dutt",
+    "writers": "Ashapurna Devi; Bimal Dutta",
     "song_composer": "Laxmikant–Pyarelal",
     "lyricist": "Anand Bakshi",
     "character": "Manish",
@@ -3016,7 +3016,7 @@
     "relationship_classification": "Relationship damaged by mistrust",
     "critical_reception": "No review located.",
     "confidence": "Medium",
-    "research_notes": "The plot section stops at the revelation. Not in the Box Office India 1975 top 20."
+    "research_notes": "The plot section stops at the revelation. Not in the Box Office India 1975 top 20. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Bimal Dutt' → 'Bimal Dutta' [writers]."
   },
   {
     "film_id": "FILM-094",
@@ -3061,7 +3061,7 @@
     "release_date": "1976",
     "language": "Hindi",
     "director": "M. A. Thirumugam",
-    "producers": "Sandow M.M.A. Chinnappa Devar",
+    "producers": "Sandow M. M. A. Chinnappa Thevar",
     "writers": "Sandow M. M. A. Chinnappa Thevar",
     "song_composer": "Laxmikant–Pyarelal",
     "lyricist": "Anand Bakshi",
@@ -3090,7 +3090,7 @@
     "currency": "INR crore",
     "verdict": "Semi Hit (Box Office India)",
     "annual_rank": "9 (Box Office India, 1976)",
-    "research_notes": "Box Office India lists it 9th for 1976 (Semi Hit). Nimmi gets no Romances row: the article states only that they fall in love and want to marry, with nothing more to score."
+    "research_notes": "Box Office India lists it 9th for 1976 (Semi Hit). Nimmi gets no Romances row: the article states only that they fall in love and want to marry, with nothing more to score. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Sandow M.M.A. Chinnappa Devar' → 'Sandow M. M. A. Chinnappa Thevar' [producers]."
   },
   {
     "film_id": "FILM-097",
@@ -3212,7 +3212,7 @@
     "language": "Hindi",
     "director": "Arjun Hingorani",
     "writers": "S. M. Abbas",
-    "song_composer": "Kalyanji-Anandji",
+    "song_composer": "Kalyanji–Anandji",
     "character": "Shaki Lutera",
     "alternate_identity": "Raja Saab; Ajit",
     "source_ids": "SOURCE-001; SOURCE-104; SOURCE-341; SOURCE-342",
@@ -3231,7 +3231,7 @@
     "currency": "INR crore",
     "verdict": "Above Average (Box Office India)",
     "annual_rank": "11 (Box Office India, 1977)",
-    "research_notes": "Box Office India lists it 11th for 1977 (Above Average). No plot section in the article; the setup is from Memsaab Story (tier D). Phase 1's character (Shaki Lutera) and alternate identities (Raja Saab; Ajit) come from the filmography table; the cast list calls him Ajit. Romance presence left blank."
+    "research_notes": "Box Office India lists it 11th for 1977 (Above Average). No plot section in the article; the setup is from Memsaab Story (tier D). Phase 1's character (Shaki Lutera) and alternate identities (Raja Saab; Ajit) come from the filmography table; the cast list calls him Ajit. Romance presence left blank. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Kalyanji-Anandji' → 'Kalyanji–Anandji' [song_composer]."
   },
   {
     "film_id": "FILM-102",
@@ -3401,14 +3401,14 @@
     "title": "Charandas",
     "release_date": "1977-10-21",
     "language": "Hindi",
-    "director": "B.S. Thapa",
+    "director": "B. S. Thapa",
     "producers": "Kunwar Mohinder Singh Bedi Sahar",
     "song_composer": "Rajesh Roshan",
     "character": "Qawwali Singer",
     "role_type": "Extended special appearance",
     "billing_position": 6,
     "source_ids": "SOURCE-001; SOURCE-107",
-    "research_notes": "Filmography notes: Guest appearance. Not in the Box Office India 1977 top 20.",
+    "research_notes": "Filmography notes: Guest appearance. Not in the Box Office India 1977 top 20. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'B.S. Thapa' → 'B. S. Thapa' [director].",
     "genre": "Family comedy",
     "role_gist": "A special appearance, with Amitabh Bachchan, as a qawwali singer in B. S. Thapa's comedy about Charandas, a self-made industrialist whose family is corrupted by wealth and who teams up with an abandoned wife to teach both their families a lesson. No source describes the qawwali scene beyond the credit.",
     "romance_presence": "None",
@@ -3544,7 +3544,7 @@
     "director": "Pramod Chakravorty",
     "producers": "Pramod Chakravorty",
     "writers": "Sachin Bhowmick; Gulshan Nanda; Ehsan Rizvi",
-    "song_composer": "Rahul Dev Burman",
+    "song_composer": "R. D. Burman",
     "lyricist": "Anand Bakshi",
     "character": "Ashok (Azaad)",
     "billing_position": 1,
@@ -3571,7 +3571,7 @@
     "currency": "INR crore",
     "verdict": "Semi Hit (Box Office India)",
     "annual_rank": "4 (Box Office India, 1978)",
-    "research_notes": "Box Office India lists it 4th for 1978 but as a Semi Hit; the article calls it a superhit."
+    "research_notes": "Box Office India lists it 4th for 1978 but as a Semi Hit; the article calls it a superhit. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Rahul Dev Burman' → 'R. D. Burman' [song_composer]."
   },
   {
     "film_id": "FILM-115",
@@ -3639,12 +3639,12 @@
     "title": "Kartavya",
     "release_date": "1979-05-11",
     "language": "Hindi",
-    "director": "Mohan Sehgal",
-    "producers": "Mohan Sehgal",
+    "director": "Mohan Segal",
+    "producers": "Mohan Segal",
     "production_banner": "Delux Films",
     "writers": "S. Ali Raza; M. P. Shankar",
     "source_material": "Based on Gandhada Gudi   by M.D Sundar and M. P. Shankar",
-    "song_composer": "Laxmikant-Pyarelal",
+    "song_composer": "Laxmikant–Pyarelal",
     "character": "Vijay Kumar",
     "billing_position": 1,
     "source_ids": "SOURCE-001; SOURCE-116; SOURCE-347",
@@ -3659,7 +3659,7 @@
     "currency": "INR crore",
     "verdict": "Above Average (Box Office India)",
     "annual_rank": "6 (Box Office India, 1979)",
-    "research_notes": "Box Office India lists it 6th for 1979 (Above Average). Romance presence left blank: no plot."
+    "research_notes": "Box Office India lists it 6th for 1979 (Above Average). Romance presence left blank: no plot. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Mohan Sehgal' → 'Mohan Segal' [director]; 'Mohan Sehgal' → 'Mohan Segal' [producers]; 'Laxmikant-Pyarelal' → 'Laxmikant–Pyarelal' [song_composer]."
   },
   {
     "film_id": "FILM-118",
@@ -3751,7 +3751,7 @@
     "release_date": "1980-05-30",
     "language": "Hindi; Russian",
     "runtime": 153,
-    "director": "Umesh Mehra (Hindi); Latif Faiziev (Russian)",
+    "director": "Umesh Mehra; Latif Faiziev",
     "producers": "F. C. Mehra",
     "production_banner": "Eagle Films; Uzbekfilm",
     "writers": "Shanti Prakash Bakshi; Boris Saakov",
@@ -3785,7 +3785,7 @@
     "currency": "INR crore",
     "verdict": "Semi Hit (Box Office India)",
     "annual_rank": "8 (Box Office India, 1980)",
-    "research_notes": "Box Office India lists it 8th for 1980 (Semi Hit). Co-directed by Umesh Mehra and Latif Faiziev. Fatima (Zeenat Aman) is an ally, not a romance, in the plot section."
+    "research_notes": "Box Office India lists it 8th for 1980 (Semi Hit). Co-directed by Umesh Mehra and Latif Faiziev. Fatima (Zeenat Aman) is an ally, not a romance, in the plot section. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Umesh Mehra (Hindi)' → 'Umesh Mehra' [director]; 'Latif Faiziev (Russian)' → 'Latif Faiziev' [director]."
   },
   {
     "film_id": "FILM-122",
@@ -3794,13 +3794,13 @@
     "language": "Hindi",
     "director": "B. R. Chopra",
     "producers": "B. R. Chopra",
-    "writers": "Shabdkumar",
+    "writers": "Shabd Kumar",
     "source_material": "Remake of American film Lipstick (1976 film), starring real-life sisters Margaux Hemingway and Mariel Hemingway playing as sisters in the film",
     "song_composer": "Ravindra Jain",
     "character": "Anil Dev Maini",
     "role_type": "Cameo",
     "source_ids": "SOURCE-001; SOURCE-121; SOURCE-349",
-    "research_notes": "Filmography notes: Cameo. Box Office India lists it 11th for 1980 (Hit). The cameo rests on the filmography table.",
+    "research_notes": "Filmography notes: Cameo. Box Office India lists it 11th for 1980 (Hit). The cameo rests on the filmography table. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Shabdkumar' → 'Shabd Kumar' [writers].",
     "genre": "Courtroom drama",
     "role_gist": "A cameo as Anil Dev Maini in B. R. Chopra's rape-and-justice drama, a remake of Lipstick, in which a model raped by a businessman fails to win justice in court and later kills him when he rapes her younger sister. Neither the article's plot nor its cast list mentions Dharmendra; the role comes from the filmography table.",
     "romance_presence": "None",
@@ -3947,7 +3947,7 @@
     "director": "Brij Sadanah",
     "producers": "TM Bihari",
     "writers": "Dhruva Chatterjee",
-    "song_composer": "Kalyanji-Anandji",
+    "song_composer": "Kalyanji–Anandji",
     "lyricist": "Rajendra Krishan",
     "character": "Ram",
     "alternate_identity": "Pyarelal",
@@ -3970,7 +3970,7 @@
     "currency": "INR crore",
     "verdict": "Average (Box Office India)",
     "annual_rank": "13 (Box Office India, 1981)",
-    "research_notes": "Box Office India lists it 13th for 1981 (Average). No plot section; setup from Memsaab Story (tier D). Romance presence left blank: Zeenat Aman's double-named role is not described in the fetched text."
+    "research_notes": "Box Office India lists it 13th for 1981 (Average). No plot section; setup from Memsaab Story (tier D). Romance presence left blank: Zeenat Aman's double-named role is not described in the fetched text. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Kalyanji-Anandji' → 'Kalyanji–Anandji' [song_composer]."
   },
   {
     "film_id": "FILM-128",
@@ -4006,7 +4006,7 @@
     "runtime": 165,
     "director": "Arjun Hingorani",
     "producers": "Arjun Hingorani",
-    "song_composer": "Kalyanji-Anandji",
+    "song_composer": "Kalyanji–Anandji",
     "lyricist": "Rajendra Krishan",
     "character": "Ajit",
     "alternate_identity": "Badshah",
@@ -4030,7 +4030,7 @@
     "currency": "INR crore",
     "verdict": "Hit (Box Office India)",
     "annual_rank": "7 (Box Office India, 1981)",
-    "research_notes": "Box Office India lists it 7th for 1981 (Hit). No plot section; setup from Memsaab Story (tier D). Romance presence left blank."
+    "research_notes": "Box Office India lists it 7th for 1981 (Hit). No plot section; setup from Memsaab Story (tier D). Romance presence left blank. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Kalyanji-Anandji' → 'Kalyanji–Anandji' [song_composer]."
   },
   {
     "film_id": "FILM-130",
@@ -4038,7 +4038,7 @@
     "release_date": "1982",
     "language": "Hindi",
     "director": "Dulal Guha",
-    "writers": "Kamleshwar_",
+    "writers": "Kamleshwar",
     "song_composer": "Laxmikant–Pyarelal",
     "character": "Ajitesh",
     "billing_position": 1,
@@ -4055,7 +4055,7 @@
     "romance_presence": "Major",
     "critical_reception": "No review located.",
     "confidence": "Low",
-    "research_notes": "Hema Malini plays both Maya and Uma. The marital premise is documented, but the four-sentence plot gives nothing to score, so there is no Romances row (deliberate validate warning). Not in the Box Office India 1982 top 25."
+    "research_notes": "Hema Malini plays both Maya and Uma. The marital premise is documented, but the four-sentence plot gives nothing to score, so there is no Romances row (deliberate validate warning). Not in the Box Office India 1982 top 25. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Kamleshwar_' → 'Kamleshwar' [writers]."
   },
   {
     "film_id": "FILM-131",
@@ -4135,9 +4135,9 @@
     "director": "T. Rama Rao",
     "producers": "A. V. Subba Rao",
     "production_banner": "Prasad Art Productions",
-    "writers": "D. V. Narasa Raju; Dr. Rahi Masoom Reza",
+    "writers": "D. V. Narasa Raju; Rahi Masoom Raza",
     "source_material": "Based on Thayige Thakka Maga by V. Somashekhar",
-    "song_composer": "Laxmikant-Pyarelal",
+    "song_composer": "Laxmikant–Pyarelal",
     "character": "Kumar Agnihotri (Bittu)",
     "billing_position": 1,
     "source_ids": "SOURCE-001; SOURCE-132; SOURCE-353",
@@ -4163,7 +4163,7 @@
     "currency": "INR crore",
     "verdict": "Average (Box Office India)",
     "annual_rank": "21 (Box Office India, 1982)",
-    "research_notes": "Box Office India lists it 21st for 1982 (Average). Sunny Deol appears uncredited doing push-ups for his father. Mala is engaged to him but the plot gives the relationship one line; no Romances row."
+    "research_notes": "Box Office India lists it 21st for 1982 (Average). Sunny Deol appears uncredited doing push-ups for his father. Mala is engaged to him but the plot gives the relationship one line; no Romances row. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Dr. Rahi Masoom Reza' → 'Rahi Masoom Raza' [writers]; 'Laxmikant-Pyarelal' → 'Laxmikant–Pyarelal' [song_composer]."
   },
   {
     "film_id": "FILM-134",
@@ -4228,7 +4228,7 @@
     "director": "Ramanand Sagar",
     "producers": "Ramanand Sagar",
     "production_banner": "Sagar Films",
-    "writers": "Rajinder Krishan; Ramanand Sagar; K. K. Shukla",
+    "writers": "Rajendra Krishan; Ramanand Sagar; K. K. Shukla",
     "song_composer": "Laxmikant–Pyarelal",
     "lyricist": "Anand Bakshi",
     "character": "Amar Singh",
@@ -4244,7 +4244,7 @@
     "currency": "INR crore",
     "verdict": "Semi Hit (Box Office India)",
     "annual_rank": "13 (Box Office India, 1982)",
-    "research_notes": "Box Office India lists it 13th for 1982 (Semi Hit), as \"Bhagavat\". Romance presence left blank: no plot."
+    "research_notes": "Box Office India lists it 13th for 1982 (Semi Hit), as \"Bhagavat\". Romance presence left blank: no plot. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Rajinder Krishan' → 'Rajendra Krishan' [writers]."
   },
   {
     "film_id": "FILM-137",
@@ -4255,7 +4255,7 @@
     "director": "Mohan Segal",
     "producers": "Madan Mohla",
     "production_banner": "Seven Arts Pictures",
-    "writers": "Ali Raza",
+    "writers": "S. Ali Raza",
     "song_composer": "Laxmikant–Pyarelal",
     "lyricist": "Anand Bakshi",
     "character": "Ram",
@@ -4271,7 +4271,7 @@
     "currency": "INR crore",
     "verdict": "Average (Box Office India)",
     "annual_rank": "12 (Box Office India, 1982)",
-    "research_notes": "Box Office India lists it 12th for 1982 (Average). Co-lead with Jeetendra on billing. Romance presence left blank."
+    "research_notes": "Box Office India lists it 12th for 1982 (Average). Co-lead with Jeetendra on billing. Romance presence left blank. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Ali Raza' → 'S. Ali Raza' [writers]."
   },
   {
     "film_id": "FILM-138",
@@ -4309,7 +4309,7 @@
     "director": "T. Rama Rao",
     "producers": "A. Poornachandra Rao",
     "production_banner": "Lakshmi Productions",
-    "writers": "Shoba Chandrasekhar; Rahi Masoom Reza",
+    "writers": "Shoba Chandrasekhar; Rahi Masoom Raza",
     "source_material": "Based on Sattam Oru Iruttarai (Tamil) by S. A. Chandrasekhar",
     "song_composer": "Laxmikant–Pyarelal",
     "lyricist": "Anand Bakshi",
@@ -4318,7 +4318,7 @@
     "domestic_nett": 6.4,
     "currency": "INR crore",
     "source_ids": "SOURCE-001; SOURCE-138",
-    "research_notes": "Filmography notes: Cameo. Box Office India's 1983 table lists it 5th (Hit) but prints gross ₹1,00,00,000 against nett ₹5,00,00,000, so its figures are not used; phase 1's nett of ₹6.4 crore from the infobox stands.",
+    "research_notes": "Filmography notes: Cameo. Box Office India's 1983 table lists it 5th (Hit) but prints gross ₹1,00,00,000 against nett ₹5,00,00,000, so its figures are not used; phase 1's nett of ₹6.4 crore from the infobox stands. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Rahi Masoom Reza' → 'Rahi Masoom Raza' [writers].",
     "genre": "Action crime",
     "role_gist": "A cameo as a truck driver in T. Rama Rao's revenge drama, in which Vijay (Rajinikanth), his police-officer sister Durga and the embittered ex-convict Jaan Nisar Khan (Amitabh Bachchan) take on the men who destroyed their families. The article's plot and cast list do not mention him; the role comes from the filmography table.",
     "romance_presence": "None",
@@ -4333,7 +4333,7 @@
     "language": "Hindi",
     "runtime": 153,
     "director": "K. Raghavendra Rao",
-    "producers": "C. Aswini Dutt; M.Arjuna Raju",
+    "producers": "C. Aswini Dutt; M. Arjuna Raju",
     "production_banner": "Roja Art Productions",
     "writers": "Kader Khan",
     "source_material": "Based on Adavi Simhalu",
@@ -4364,7 +4364,7 @@
     "domestic_gross": 8.0,
     "verdict": "Semi Hit (Box Office India)",
     "annual_rank": "9 (Box Office India, 1983)",
-    "research_notes": "Box Office India lists it 9th for 1983 (Semi Hit), gross ₹8,00,00,000; phase 1's nett of ₹3.76 crore (infobox) is kept against Box Office India's ₹4 crore. Budget ₹2.6 crore from phase 1. Co-lead with Jeetendra."
+    "research_notes": "Box Office India lists it 9th for 1983 (Semi Hit), gross ₹8,00,00,000; phase 1's nett of ₹3.76 crore (infobox) is kept against Box Office India's ₹4 crore. Budget ₹2.6 crore from phase 1. Co-lead with Jeetendra. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'M.Arjuna Raju' → 'M. Arjuna Raju' [producers]."
   },
   {
     "film_id": "FILM-142",
@@ -4411,11 +4411,11 @@
     "director": "Jagjeet Gill",
     "producers": "Davinder Singh Gill; Iqbal Dhillon",
     "writers": "Ajit Singh Deol",
-    "song_composer": "Mohinderjit Singh & Surinder Shinda",
+    "song_composer": "Mohinderjit Singh; Surinder Shinda",
     "character": "Chaudhary Dharam Singh",
     "billing_position": 1,
     "source_ids": "SOURCE-001; SOURCE-137",
-    "research_notes": "Filmography notes: Punjabi film. Role type from the article's lead (\"special appearances\").",
+    "research_notes": "Filmography notes: Punjabi film. Role type from the article's lead (\"special appearances\"). Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Mohinderjit Singh & Surinder Shinda' → 'Mohinderjit Singh; Surinder Shinda' [song_composer].",
     "role_type": "Extended special appearance",
     "genre": "Rural drama",
     "role_gist": "A special appearance as Chaudhary Dharam Singh in a Punjabi film starring Daljeet Kaur and Baldev Khosa, in which Shatrughan Sinha also appears as a village headman. The article has no plot, so his part cannot be described.",
@@ -4430,7 +4430,7 @@
     "release_date": "1983-09-16",
     "language": "Hindustani",
     "director": "Kamal Amrohi",
-    "producers": "A.K. Misra",
+    "producers": "A. K. Misra",
     "writers": "Kamal Amrohi",
     "song_composer": "Khayyam",
     "lyricist": "Kaifi Azmi",
@@ -4439,7 +4439,7 @@
     "budget": "₹7–10 crore",
     "currency": "INR crore",
     "source_ids": "SOURCE-001; SOURCE-141",
-    "research_notes": "Infobox gross '₹2 crore' has no nett/gross label and is not entered. Phase 1 kept the budget as text (₹7–10 crore). The love story is the film's stated subject, but the one-line plot gives nothing to score, so there is no Romances row (deliberate validate warning). Not in the Box Office India 1983 top 25.",
+    "research_notes": "Infobox gross '₹2 crore' has no nett/gross label and is not entered. Phase 1 kept the budget as text (₹7–10 crore). The love story is the film's stated subject, but the one-line plot gives nothing to score, so there is no Romances row (deliberate validate warning). Not in the Box Office India 1983 top 25. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'A.K. Misra' → 'A. K. Misra' [producers].",
     "genre": "Historical romance",
     "secondary_genre": "Epic",
     "role_type": "Co-lead",
@@ -4547,12 +4547,12 @@
     "producers": "Sham Behl",
     "production_banner": "Time Films",
     "writers": "Jagdish Kanwal; Hasrat Jaipuri; Indeevar; Verma Malik; Rajkavi Inderjeet Singh Tulsi; Sham Behl",
-    "song_composer": "Shankar Jaikishan",
+    "song_composer": "Shankar–Jaikishan",
     "character": "Labor Leader Acharya",
     "role_type": "Cameo",
     "billing_position": 2,
     "source_ids": "SOURCE-001; SOURCE-152",
-    "research_notes": "Filmography notes: Cameo. Not in the Box Office India 1984 top 25.",
+    "research_notes": "Filmography notes: Cameo. Not in the Box Office India 1984 top 25. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Shankar Jaikishan' → 'Shankar–Jaikishan' [song_composer].",
     "genre": "Spy thriller",
     "role_gist": "A cameo as Acharya, a labour leader whose political assassination sets off the secret-service investigation that drives the film, led by Jeetendra's agent Gopal.",
     "romance_presence": "None",
@@ -4600,7 +4600,7 @@
     "producers": "Pranlal Mehta",
     "writers": "B. R. Ishara; Bhushan Banmali",
     "source_material": "Remake of 1982 Malayalam language film Aarambham",
-    "song_composer": "Kalyanji-Anandji",
+    "song_composer": "Kalyanji–Anandji",
     "character": "Rahim Khan",
     "billing_position": 1,
     "source_ids": "SOURCE-001; SOURCE-146",
@@ -4619,7 +4619,7 @@
     "relationship_classification": "No meaningful romance",
     "critical_reception": "No review located.",
     "confidence": "Medium",
-    "research_notes": "Remake of the Malayalam Aarambham (1982). His wife is dead before the film begins; Asha Parekh plays Diwan's wife, his \"sister\". Not in the Box Office India 1984 top 25."
+    "research_notes": "Remake of the Malayalam Aarambham (1982). His wife is dead before the film begins; Asha Parekh plays Diwan's wife, his \"sister\". Not in the Box Office India 1984 top 25. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Kalyanji-Anandji' → 'Kalyanji–Anandji' [song_composer]."
   },
   {
     "film_id": "FILM-151",
@@ -4631,7 +4631,7 @@
     "producers": "Anil Suri",
     "production_banner": "A. R. Productions",
     "writers": "Inder Raj Anand",
-    "song_composer": "Kalyanji-Anandji",
+    "song_composer": "Kalyanji–Anandji",
     "character": "Zoravar Singh",
     "billing_position": 2,
     "source_ids": "SOURCE-001; SOURCE-147",
@@ -4642,7 +4642,7 @@
     "female_leads": "Hema Malini",
     "critical_reception": "No review located.",
     "confidence": "Low",
-    "research_notes": "Billed second. Romance presence left blank: the plot section does not mention his character."
+    "research_notes": "Billed second. Romance presence left blank: the plot section does not mention his character. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Kalyanji-Anandji' → 'Kalyanji–Anandji' [song_composer]."
   },
   {
     "film_id": "FILM-152",
@@ -4816,7 +4816,7 @@
     "runtime": 130,
     "director": "Sunil Hingorani",
     "producers": "Arjun Hingorani",
-    "song_composer": "Kalyanji Anandji",
+    "song_composer": "Kalyanji–Anandji",
     "character": "Vijay",
     "alternate_identity": "Karan",
     "billing_position": 1,
@@ -4836,7 +4836,7 @@
     "relationship_classification": "Unequal or coercive relationship",
     "critical_reception": "No review located.",
     "confidence": "Low",
-    "research_notes": "Paro's relationship to Vijay is garbled in the article (\"made to marry with Vijay\"); no Romances row is scored."
+    "research_notes": "Paro's relationship to Vijay is garbled in the article (\"made to marry with Vijay\"); no Romances row is scored. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Kalyanji Anandji' → 'Kalyanji–Anandji' [song_composer]."
   },
   {
     "film_id": "FILM-159",
@@ -4981,16 +4981,16 @@
     "language": "Hindi",
     "runtime": 160,
     "director": "Raj N. Sippy",
-    "producers": "Salim",
+    "producers": "Salim Akhtar",
     "production_banner": "Aftab Pictures",
-    "writers": "Mohan Kaul-Ravi Kapoor; Kader Khan",
+    "writers": "Mohan Kaul; Ravi Kapoor; Kader Khan",
     "song_composer": "Laxmikant–Pyarelal",
     "character": "Amar",
     "billing_position": 1,
     "budget": 2.05,
     "currency": "INR crore",
     "source_ids": "SOURCE-001; SOURCE-162",
-    "research_notes": "Infobox gross '₹60 million' has no nett/gross label and is not entered. Budget ₹2.05 crore from phase 1; the infobox's unlabelled ₹60 million gross is not entered.",
+    "research_notes": "Infobox gross '₹60 million' has no nett/gross label and is not entered. Budget ₹2.05 crore from phase 1; the infobox's unlabelled ₹60 million gross is not entered. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Salim' → 'Salim Akhtar' [producers]; 'Mohan Kaul-Ravi Kapoor' → 'Mohan Kaul; Ravi Kapoor' [writers].",
     "genre": "Action thriller",
     "role_type": "Lead",
     "character_occupation": "Police inspector (resigns)",
@@ -5036,7 +5036,7 @@
     "language": "Hindi",
     "runtime": 150,
     "director": "Anil Sharma",
-    "producers": "K.C Sharma",
+    "producers": "K. C. Sharma",
     "production_banner": "Shantketan Films",
     "writers": "Anil Sharma",
     "song_composer": "Laxmikant–Pyarelal",
@@ -5061,7 +5061,7 @@
     "currency": "INR crore",
     "verdict": "Hit (Box Office India)",
     "annual_rank": "1 (Box Office India, 1987)",
-    "research_notes": "Box Office India lists it 1st for 1987 (Hit). The article has no cast list; romance presence left blank (his wife is not described)."
+    "research_notes": "Box Office India lists it 1st for 1987 (Hit). The article has no cast list; romance presence left blank (his wife is not described). Phase-3 credit canonicalisation before the collaborator roster was frozen: 'K.C Sharma' → 'K. C. Sharma' [producers]."
   },
   {
     "film_id": "FILM-168",
@@ -5071,7 +5071,7 @@
     "runtime": 170,
     "director": "Shibu Mitra",
     "producers": "Pahlaj Nihalani",
-    "writers": "Ram Kelkar; Faiz Salim",
+    "writers": "Ram Kelkar; Faiz Saleem",
     "song_composer": "Bappi Lahiri",
     "character": "Bahadur Singh",
     "alternate_identity": "Sher Singh",
@@ -5097,7 +5097,7 @@
     "currency": "INR crore",
     "verdict": "Hit (Box Office India)",
     "annual_rank": "4 (Box Office India, 1987)",
-    "research_notes": "Box Office India lists it 4th for 1987 (Hit). His wife Ganga is described only in passing; the romance belongs to the next generation (Chunky Panday and Neelam)."
+    "research_notes": "Box Office India lists it 4th for 1987 (Hit). His wife Ganga is described only in passing; the romance belongs to the next generation (Chunky Panday and Neelam). Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Faiz Salim' → 'Faiz Saleem' [writers]."
   },
   {
     "film_id": "FILM-169",
@@ -5131,7 +5131,7 @@
     "runtime": 156,
     "director": "Sudarshan Nag",
     "producers": "Suresh Bokadia",
-    "song_composer": "Laxmikant-Pyarelal",
+    "song_composer": "Laxmikant–Pyarelal",
     "character": "Veerendra (Veeru)",
     "billing_position": 1,
     "source_ids": "SOURCE-001; SOURCE-168",
@@ -5146,7 +5146,7 @@
     "female_leads": "Jaya Prada",
     "critical_reception": "No review located.",
     "confidence": "Low",
-    "research_notes": "Co-lead with Rajinikanth. Romance presence left blank: the plot does not describe Veeru's relationships."
+    "research_notes": "Co-lead with Rajinikanth. Romance presence left blank: the plot does not describe Veeru's relationships. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Laxmikant-Pyarelal' → 'Laxmikant–Pyarelal' [song_composer]."
   },
   {
     "film_id": "FILM-171",
@@ -5183,7 +5183,7 @@
     "production_banner": "A. G. Films",
     "writers": "Kader Khan; M. D. Sundar; B. Krishna Rao",
     "song_composer": "Laxmikant–Pyarelal",
-    "lyricist": "Majrooh",
+    "lyricist": "Majrooh Sultanpuri",
     "character": "Mahaveer",
     "billing_position": 3,
     "source_ids": "SOURCE-001; SOURCE-167",
@@ -5198,7 +5198,8 @@
     "romance_presence": "None",
     "relationship_classification": "No meaningful romance",
     "critical_reception": "Mainly positive reviews and a commercial success, the seventh highest-grossing film of 1987.",
-    "confidence": "Medium"
+    "confidence": "Medium",
+    "research_notes": "Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Majrooh' → 'Majrooh Sultanpuri' [lyricist]."
   },
   {
     "film_id": "FILM-173",
@@ -5345,7 +5346,7 @@
     "runtime": 156,
     "director": "T. Rama Rao",
     "producers": "V. B. Rajendra Prasad",
-    "writers": "M. D. Sunder; Faiz Saleem",
+    "writers": "M. D. Sundar; Faiz Saleem",
     "song_composer": "Laxmikant–Pyarelal",
     "lyricist": "Anand Bakshi",
     "character": "Balwant",
@@ -5365,7 +5366,7 @@
     "critical_reception": "No review located.",
     "recognition": "Remade in Telugu as Simha Swapnam.",
     "confidence": "Medium",
-    "research_notes": "His wife Sumati is described only as a victim; the romances belong to the twins (Sanjay Dutt and Chunky Panday with Madhuri Dixit and Neelam)."
+    "research_notes": "His wife Sumati is described only as a victim; the romances belong to the twins (Sanjay Dutt and Chunky Panday with Madhuri Dixit and Neelam). Phase-3 credit canonicalisation before the collaborator roster was frozen: 'M. D. Sunder' → 'M. D. Sundar' [writers]."
   },
   {
     "film_id": "FILM-179",
@@ -5374,13 +5375,13 @@
     "language": "Hindi",
     "director": "Jagdeep",
     "producers": "J. N. Entertainers",
-    "song_composer": "Dilip Sen-Sameer Sen",
+    "song_composer": "Dilip Sen–Sameer Sen",
     "lyricist": "Asad Bhopali",
     "character": "Mahendra Singh",
     "alternate_identity": "Himself",
     "role_type": "Self appearance",
     "source_ids": "SOURCE-001; SOURCE-174",
-    "research_notes": "Filmography notes: Cameo. The filmography table calls it a cameo; phase 1 recorded Self appearance from the cast credit.",
+    "research_notes": "Filmography notes: Cameo. The filmography table calls it a cameo; phase 1 recorded Self appearance from the cast credit. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Dilip Sen-Sameer Sen' → 'Dilip Sen–Sameer Sen' [song_composer].",
     "role_gist": "An appearance as himself, credited 'Mahendra Singh / Himself', in Jagdeep's comedy built on his own Soorma Bhopali character from Sholay, about a gullible timber merchant robbed of a priceless necklace; Amitabh Bachchan and Rekha also appear. No source describes the scene.",
     "romance_presence": "None",
     "relationship_classification": "No meaningful romance",
@@ -5396,7 +5397,7 @@
     "producers": "Ratan Mohan",
     "production_banner": "R. M. Art Productions",
     "writers": "Naresh Saigal",
-    "song_composer": "Kalyanji-Anandji",
+    "song_composer": "Kalyanji–Anandji",
     "character": "Ajay Verma",
     "billing_position": 2,
     "source_ids": "SOURCE-001; SOURCE-178",
@@ -5407,7 +5408,7 @@
     "moral_alignment": "Good",
     "critical_reception": "No review located.",
     "confidence": "Low",
-    "research_notes": "Billed second after Raaj Kumar; recorded as Supporting because the plot centres on Deepak and Dolly. Romance presence left blank."
+    "research_notes": "Billed second after Raaj Kumar; recorded as Supporting because the plot centres on Deepak and Dolly. Romance presence left blank. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Kalyanji-Anandji' → 'Kalyanji–Anandji' [song_composer]."
   },
   {
     "film_id": "FILM-181",
@@ -5417,7 +5418,7 @@
     "runtime": 163,
     "director": "K. Bapaiah",
     "producers": "Abdul Hafiz Nadiadwala",
-    "production_banner": "A. G. Films Pvt Ltd",
+    "production_banner": "A. G. Films",
     "writers": "Kader Khan; R. Selvaraj",
     "song_composer": "Bappi Lahiri",
     "character": "Ashwini Kumar",
@@ -5428,14 +5429,14 @@
     "critical_reception": "No review located.",
     "confidence": "Low",
     "role_type": "Ensemble lead",
-    "research_notes": "Romance presence left blank: the plot section does not mention his character. Top-billed in a cast led by Nutan, Jeetendra, Anil Kapoor and Sridevi."
+    "research_notes": "Romance presence left blank: the plot section does not mention his character. Top-billed in a cast led by Nutan, Jeetendra, Anil Kapoor and Sridevi. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'A. G. Films Pvt Ltd' → 'A. G. Films' [production_banner]."
   },
   {
     "film_id": "FILM-182",
     "title": "Paap Ko Jalaa Kar Raakh Kar Doonga",
     "release_date": "1988-09-24",
     "language": "Hindi",
-    "director": "K.R. Reddy",
+    "director": "K. R. Reddy",
     "producers": "Ram Babu",
     "production_banner": "Sri Haripriya Cine Creations",
     "writers": "K. K. Singh; Beesetty Lakshman Rao",
@@ -5455,7 +5456,7 @@
     "female_leads": "Anita Raj",
     "critical_reception": "No review located.",
     "confidence": "Low",
-    "research_notes": "Romance presence left blank: Anita Raj's Vandana is not described in the plot section."
+    "research_notes": "Romance presence left blank: Anita Raj's Vandana is not described in the plot section. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'K.R. Reddy' → 'K. R. Reddy' [director]."
   },
   {
     "film_id": "FILM-183",
@@ -5466,7 +5467,7 @@
     "director": "Vijay",
     "producers": "K. C. Bokadia",
     "production_banner": "B M B Pictures",
-    "writers": "Mahipal choudhary",
+    "writers": "Mahipal Choudhary",
     "source_material": "Remake of director's own 1987 Kannada movie Huli Hebbuli",
     "song_composer": "Laxmikant–Pyarelal",
     "character": "Vijay Nath",
@@ -5481,7 +5482,7 @@
     "female_leads": "Jaya Prada",
     "critical_reception": "No review located.",
     "confidence": "Low",
-    "research_notes": "Remake of the director's own Kannada Huli Hebbuli (1987). Romance presence left blank."
+    "research_notes": "Remake of the director's own Kannada Huli Hebbuli (1987). Romance presence left blank. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Mahipal choudhary' → 'Mahipal Choudhary' [writers]."
   },
   {
     "film_id": "FILM-184",
@@ -5513,7 +5514,7 @@
     "language": "Hindi",
     "director": "Mohan Segal",
     "producers": "N. P. Singh",
-    "writers": "Ali Raza",
+    "writers": "S. Ali Raza",
     "song_composer": "Laxmikant–Pyarelal",
     "character": "Thakur Sultan Singh",
     "billing_position": 1,
@@ -5523,7 +5524,7 @@
     "confidence": "Low",
     "role_type": "Lead",
     "female_leads": "Rekha",
-    "research_notes": "Romance presence left blank: no plot."
+    "research_notes": "Romance presence left blank: no plot. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Ali Raza' → 'S. Ali Raza' [writers]."
   },
   {
     "film_id": "FILM-186",
@@ -5559,7 +5560,7 @@
     "director": "Mehul Kumar",
     "producers": "Ratan Irani",
     "production_banner": "Shree Jagdamba Movies Combines",
-    "writers": "Anwar Khan; Indeevar & Anjaan",
+    "writers": "Anwar Khan",
     "song_composer": "Bappi Lahiri",
     "character": "Sonu",
     "billing_position": 1,
@@ -5580,7 +5581,8 @@
     "relationship_classification": "Established relationship",
     "critical_reception": "No review located.",
     "confidence": "Medium",
-    "research_notes": "Co-lead with Jeetendra."
+    "research_notes": "Co-lead with Jeetendra. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Indeevar & Anjaan' → removed [writers]; lyricists Indeevar and Anjaan moved from writers to lyricist (the infobox labels them '(lyrics)').",
+    "lyricist": "Indeevar; Anjaan"
   },
   {
     "film_id": "FILM-188",
@@ -5591,14 +5593,14 @@
     "director": "Aziz Sejawal",
     "producers": "Jyoti Guha; Raju Mavani",
     "writers": "Javed Siddiqui",
-    "song_composer": "Nadeem-Shravan",
+    "song_composer": "Nadeem–Shravan",
     "character": "Dharam Verma",
     "role_type": "Cameo",
     "billing_position": 8,
     "budget": 2.58,
     "currency": "INR crore",
     "source_ids": "SOURCE-001; SOURCE-186",
-    "research_notes": "Filmography notes: Cameo. Infobox gross '₹65.7 million' has no nett/gross label and is not entered. Budget ₹2.58 crore from phase 1; the infobox's unlabelled ₹65.7 million gross is not entered.",
+    "research_notes": "Filmography notes: Cameo. Infobox gross '₹65.7 million' has no nett/gross label and is not entered. Budget ₹2.58 crore from phase 1; the infobox's unlabelled ₹65.7 million gross is not entered. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Nadeem-Shravan' → 'Nadeem–Shravan' [song_composer].",
     "genre": "Action",
     "role_gist": "A cameo as Inspector Dharam Verma, a policeman with a score to settle with the area's crime lord Naagar, in Aziz Sejawal's action film led by Mithun Chakraborty and Sanjay Dutt; Raakhee plays his wife.",
     "romance_presence": "Minor",
@@ -5612,7 +5614,7 @@
     "language": "Hindi",
     "director": "T. Rama Rao",
     "producers": "Chander Sadanah",
-    "writers": "Faiz-Salim; M. D. Sundar",
+    "writers": "Faiz Saleem; M. D. Sundar",
     "song_composer": "Laxmikant–Pyarelal",
     "character": "Ram Singh",
     "billing_position": 1,
@@ -5622,7 +5624,7 @@
     "confidence": "Low",
     "role_type": "Lead",
     "female_leads": "Amrita Singh",
-    "research_notes": "Romance presence left blank: no plot."
+    "research_notes": "Romance presence left blank: no plot. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Faiz-Salim' → 'Faiz Saleem' [writers]."
   },
   {
     "film_id": "FILM-190",
@@ -5663,7 +5665,7 @@
     "language": "Hindi",
     "runtime": 155,
     "director": "Anil Sharma",
-    "producers": "Anil Sharma; K.C. Sharma",
+    "producers": "Anil Sharma; K. C. Sharma",
     "writers": "Anil Sharma",
     "song_composer": "Laxmikant–Pyarelal",
     "character": "Arjun Singh",
@@ -5673,7 +5675,7 @@
     "critical_reception": "India Today said Dharmendra had been \"roped\" into the film, highlighting his barefoot classical dance.",
     "confidence": "Low",
     "role_type": "Lead",
-    "research_notes": "Romance presence left blank: no cast list or plot detail."
+    "research_notes": "Romance presence left blank: no cast list or plot detail. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'K.C. Sharma' → 'K. C. Sharma' [producers]."
   },
   {
     "film_id": "FILM-192",
@@ -5781,7 +5783,7 @@
     "release_date": "1990-03-02",
     "language": "Hindi",
     "runtime": 130,
-    "director": "K.Bapaiah",
+    "director": "K. Bapaiah",
     "producers": "Sushma Shiromani",
     "song_composer": "Laxmikant–Pyarelal",
     "character": "Shekhar (Shaka)",
@@ -5791,7 +5793,7 @@
     "critical_reception": "No review located.",
     "confidence": "Low",
     "role_type": "Co-lead",
-    "research_notes": "Top-billed, but the plot is Ravi's; romance presence left blank."
+    "research_notes": "Top-billed, but the plot is Ravi's; romance presence left blank. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'K.Bapaiah' → 'K. Bapaiah' [director]."
   },
   {
     "film_id": "FILM-198",
@@ -5817,9 +5819,9 @@
     "title": "Veeru Dada",
     "release_date": "1990-07-27",
     "language": "Hindi",
-    "director": "K.R. Reddy",
+    "director": "K. R. Reddy",
     "producers": "Ram Babu",
-    "writers": "N.S. Bedi; S. Khan; M.D. Sunder",
+    "writers": "N. S. Bedi; S. Khan; M. D. Sundar",
     "song_composer": "Laxmikant–Pyarelal",
     "character": "Veeru",
     "billing_position": 1,
@@ -5835,14 +5837,14 @@
     "female_leads": "Amrita Singh",
     "critical_reception": "No review located.",
     "confidence": "Low",
-    "research_notes": "Romance presence left blank: Amrita Singh's Meena is not described in the plot section."
+    "research_notes": "Romance presence left blank: Amrita Singh's Meena is not described in the plot section. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'K.R. Reddy' → 'K. R. Reddy' [director]; 'N.S. Bedi' → 'N. S. Bedi' [writers]; 'M.D. Sunder' → 'M. D. Sundar' [writers]."
   },
   {
     "film_id": "FILM-200",
     "title": "Sherdil",
     "release_date": "1990-09-07",
     "language": "Hindi",
-    "director": "Mohan Sehgal",
+    "director": "Mohan Segal",
     "producers": "Jagdish Sidana",
     "song_composer": "Laxmikant–Pyarelal",
     "character": "Prakash Saxena",
@@ -5854,7 +5856,7 @@
     "confidence": "Low",
     "role_type": "Lead",
     "female_leads": "Anita Raj",
-    "research_notes": "Romance presence left blank: no plot."
+    "research_notes": "Romance presence left blank: no plot. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Mohan Sehgal' → 'Mohan Segal' [director]."
   },
   {
     "film_id": "FILM-201",
@@ -5878,7 +5880,7 @@
     "runtime": 197,
     "director": "Anil Sharma",
     "producers": "Sattee Shourie; Mona Kapoor",
-    "writers": "Shadb Kumar; Anil Sharma",
+    "writers": "Shabd Kumar; Anil Sharma",
     "song_composer": "Bappi Lahiri",
     "background_score_composer": "Raamlaxman",
     "lyricist": "Anand Bakshi",
@@ -5903,7 +5905,7 @@
     "relationship_classification": "Tragic lovers",
     "critical_reception": "No review located.",
     "confidence": "Medium",
-    "research_notes": "Co-lead with Vinod Khanna. Budget ₹3.27 crore and nett ₹4.8 crore from phase 1. Sridevi's Rasbhari is not described in the plot section, so only the Sheela flashback is scored."
+    "research_notes": "Co-lead with Vinod Khanna. Budget ₹3.27 crore and nett ₹4.8 crore from phase 1. Sridevi's Rasbhari is not described in the plot section, so only the Sheela flashback is scored. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Shadb Kumar' → 'Shabd Kumar' [writers]."
   },
   {
     "film_id": "FILM-203",
@@ -5913,7 +5915,7 @@
     "director": "Rahul Rawail",
     "producers": "Rahul Rawail",
     "writers": "Salim Khan",
-    "song_composer": "Laxmikant-Pyarelal",
+    "song_composer": "Laxmikant–Pyarelal",
     "character": "Shankar",
     "billing_position": 2,
     "source_ids": "SOURCE-001; SOURCE-200",
@@ -5927,7 +5929,7 @@
     "female_leads": "Dimple Kapadia",
     "critical_reception": "No review located.",
     "confidence": "Low",
-    "research_notes": "Billed second after Shammi Kapoor. Romance presence left blank."
+    "research_notes": "Billed second after Shammi Kapoor. Romance presence left blank. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Laxmikant-Pyarelal' → 'Laxmikant–Pyarelal' [song_composer]."
   },
   {
     "film_id": "FILM-204",
@@ -5964,12 +5966,12 @@
     "director": "Harry Baweja",
     "producers": "Tarlochan S. Baweja",
     "production_banner": "Baweja Arts International",
-    "writers": "Rahi Masoom Reza; Harry Baweja; Dharamveer Ram",
+    "writers": "Rahi Masoom Raza; Harry Baweja; Dharamveer Ram",
     "song_composer": "Anand–Milind",
     "character": "Raja",
     "role_type": "Cameo",
     "source_ids": "SOURCE-001; SOURCE-199",
-    "research_notes": "Filmography notes: Cameo.",
+    "research_notes": "Filmography notes: Cameo. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Rahi Masoom Reza' → 'Rahi Masoom Raza' [writers].",
     "genre": "Revenge drama",
     "role_gist": "A cameo as Raja, an aspiring singer who is killed in front of his pregnant wife Seema for refusing to carry drugs for Mr Singhania. Their son, Shiva (Mithun Chakraborty), is taken in by another woman, and Seema's vow of revenge drives the film.",
     "female_leads": "Deepa Sahi",
@@ -5984,11 +5986,11 @@
     "language": "Hindi",
     "director": "Arjun Hingorani",
     "producers": "Arjun Hingorani",
-    "song_composer": "Kalyanji Anandji",
+    "song_composer": "Kalyanji–Anandji",
     "character": "Police Inspector Arjun Singh",
     "billing_position": 1,
     "source_ids": "SOURCE-267; SOURCE-190",
-    "research_notes": "Not in the filmography table; added from its own article, which says the film stars Dharmendra and was Arjun Hingorani's seventh film with him. Bollywood Hungama lists it. Added in phase 1 from its own article. Anita Raj is credited as Anita A. Singh; romance presence left blank.",
+    "research_notes": "Not in the filmography table; added from its own article, which says the film stars Dharmendra and was Arjun Hingorani's seventh film with him. Bollywood Hungama lists it. Added in phase 1 from its own article. Anita Raj is credited as Anita A. Singh; romance presence left blank. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Kalyanji Anandji' → 'Kalyanji–Anandji' [song_composer].",
     "role_gist": "Dharmendra plays Inspector Arjun Singh, an upright policeman pursuing a criminal behind several rapes and murders, in Arjun Hingorani's action thriller with Govinda and Anita Raj; Hingorani himself plays the villain. It was their seventh film together, after Dil Bhi Tera Hum Bhi Tere (1960). The article has no plot beyond this summary.",
     "critical_reception": "No review located.",
     "confidence": "Low",
@@ -6002,14 +6004,14 @@
     "language": "Hindi",
     "runtime": 139,
     "director": "Kuku Kohli",
-    "writers": "Kuku Kohli; Dr. Rahi Masoom Reza",
+    "writers": "Kuku Kohli; Rahi Masoom Raza",
     "song_composer": "Bappi Lahiri",
     "character": "Arjun",
     "billing_position": 1,
     "budget": 2.35,
     "currency": "INR crore",
     "source_ids": "SOURCE-001; SOURCE-201",
-    "research_notes": "Infobox gross '₹37.8 million' has no nett/gross label and is not entered. Budget ₹2.35 crore from phase 1; the infobox's unlabelled ₹37.8 million gross is not entered. Romance presence left blank (the romance described belongs to Vijay and Dhanno).",
+    "research_notes": "Infobox gross '₹37.8 million' has no nett/gross label and is not entered. Budget ₹2.35 crore from phase 1; the infobox's unlabelled ₹37.8 million gross is not entered. Romance presence left blank (the romance described belongs to Vijay and Dhanno). Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Dr. Rahi Masoom Reza' → 'Rahi Masoom Raza' [writers].",
     "genre": "Action",
     "secondary_genre": "Rural revenge",
     "role_type": "Lead",
@@ -6091,9 +6093,9 @@
     "director": "Bharat Rangachary",
     "producers": "Sajid Nadiadwala; Kamlesh Chugh",
     "production_banner": "Nadiadwala Theatre Productions",
-    "writers": "Faiz-Saleem; Anees Bazmee",
+    "writers": "Faiz Saleem; Anees Bazmee",
     "source_material": "Remake of 1972 American film The Godfather",
-    "song_composer": "Dilip Sen-Sameer Sen",
+    "song_composer": "Dilip Sen–Sameer Sen",
     "character": "Pitamber Kohli",
     "billing_position": 1,
     "source_ids": "SOURCE-001; SOURCE-206",
@@ -6105,7 +6107,7 @@
     "romance_presence": "Minor",
     "role_type": "Co-lead",
     "female_leads": "Moushumi Chatterjee",
-    "research_notes": "Romance presence Minor: his wife appears only as family."
+    "research_notes": "Romance presence Minor: his wife appears only as family. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Faiz-Saleem' → 'Faiz Saleem' [writers]; 'Dilip Sen-Sameer Sen' → 'Dilip Sen–Sameer Sen' [song_composer]."
   },
   {
     "film_id": "FILM-212",
@@ -6136,7 +6138,7 @@
     "director": "Ravi Chopra",
     "producers": "B. R. Chopra; Ravi Chopra",
     "writers": "Rahi Masoom Raza; Kulwant Jani; Satish Bhatnagar",
-    "song_composer": "Nadeem-Shravan",
+    "song_composer": "Nadeem–Shravan",
     "lyricist": "Sameer Anjaan",
     "character": "Ali Haider Jaffrey",
     "billing_position": 1,
@@ -6148,7 +6150,7 @@
     "moral_alignment": "Good",
     "role_type": "Lead",
     "female_leads": "Amrita Singh",
-    "research_notes": "Romance presence left blank: Amrita Singh's school principal is not described in the plot section."
+    "research_notes": "Romance presence left blank: Amrita Singh's school principal is not described in the plot section. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Nadeem-Shravan' → 'Nadeem–Shravan' [song_composer]."
   },
   {
     "film_id": "FILM-214",
@@ -6251,8 +6253,8 @@
     "runtime": 184,
     "director": "Jagdish Sharma",
     "producers": "Vijay Sharma",
-    "production_banner": "-->",
-    "writers": "Naeem - Ejaz; S. Khan",
+    "production_banner": null,
+    "writers": "Naeem–Ejaz; S. Khan",
     "song_composer": "Bappi Lahiri",
     "character": "Dharam Singh",
     "billing_position": 1,
@@ -6263,7 +6265,7 @@
     "genre": "Action",
     "moral_alignment": "Good",
     "role_type": "Co-lead",
-    "research_notes": "Romance presence left blank: the romance belongs to Vijay and Anita."
+    "research_notes": "Romance presence left blank: the romance belongs to Vijay and Anita. Phase-3 credit canonicalisation before the collaborator roster was frozen: '-->' → removed (parser debris from an HTML comment in the studio field) [production_banner]; 'Naeem - Ejaz' → 'Naeem–Ejaz' [writers]."
   },
   {
     "film_id": "FILM-220",
@@ -6273,7 +6275,7 @@
     "runtime": 145,
     "director": "Sudharshan Lal",
     "producers": "Kishan Meharchandani",
-    "song_composer": "Sonik Omi",
+    "song_composer": "Sonik–Omi",
     "character": "Ashok",
     "billing_position": 1,
     "source_ids": "SOURCE-001; SOURCE-216",
@@ -6281,7 +6283,7 @@
     "critical_reception": "No review located.",
     "confidence": "Low",
     "role_type": "Lead",
-    "research_notes": "Romance presence left blank: no plot."
+    "research_notes": "Romance presence left blank: no plot. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Sonik Omi' → 'Sonik–Omi' [song_composer]."
   },
   {
     "film_id": "FILM-221",
@@ -6290,14 +6292,14 @@
     "language": "Hindi",
     "director": "K. C. Bokadia",
     "producers": "Dilip Kankaria",
-    "writers": "K.C. Bokadia; Subhash Jain",
+    "writers": "K. C. Bokadia; Subhash Jain",
     "song_composer": "Bappi Lahiri",
     "character": "Shankar",
     "billing_position": 1,
     "budget": 3.25,
     "currency": "INR crore",
     "source_ids": "SOURCE-001; SOURCE-218",
-    "research_notes": "Infobox gross '₹ 72.3 million' has no nett/gross label and is not entered. Budget ₹3.25 crore from phase 1; the infobox's unlabelled ₹72.3 million gross is not entered. The younger couple are Akshay Kumar and Karisma Kapoor.",
+    "research_notes": "Infobox gross '₹ 72.3 million' has no nett/gross label and is not entered. Budget ₹3.25 crore from phase 1; the infobox's unlabelled ₹72.3 million gross is not entered. The younger couple are Akshay Kumar and Karisma Kapoor. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'K.C. Bokadia' → 'K. C. Bokadia' [writers].",
     "genre": "Rural action",
     "secondary_genre": "Romance",
     "role_type": "Lead",
@@ -6322,7 +6324,7 @@
     "language": "Hindi",
     "director": "Sachin Pilgaonkar",
     "producers": "Mohan Kumar",
-    "production_banner": "Emkay Films Pvt. Ltd",
+    "production_banner": "Emkay Films",
     "writers": "Rumi Jaffery",
     "song_composer": "Anand–Milind",
     "character": "Shankar Singh Rathod",
@@ -6333,7 +6335,7 @@
     "confidence": "Low",
     "genre": "Family drama",
     "role_type": "Lead",
-    "research_notes": "Romance presence left blank."
+    "research_notes": "Romance presence left blank. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Emkay Films Pvt. Ltd' → 'Emkay Films' [production_banner]."
   },
   {
     "film_id": "FILM-223",
@@ -6387,16 +6389,16 @@
     "language": "Hindi",
     "runtime": 139,
     "director": "Harmesh Malhotra",
-    "producers": "M.M. Malhotra; Baldev Pushkarna",
+    "producers": "M. M. Malhotra; Baldev Pushkarna",
     "production_banner": "Kala Bharti",
-    "writers": "Dr.Rahi Masoom Raza; Ravi Kapoor",
-    "song_composer": "Laxmikant Pyarelal",
+    "writers": "Rahi Masoom Raza; Ravi Kapoor",
+    "song_composer": "Laxmikant–Pyarelal",
     "character": "Rahim Khan",
     "billing_position": 1,
     "budget": 1.5,
     "currency": "INR crore",
     "source_ids": "SOURCE-268; SOURCE-190",
-    "research_notes": "Infobox gross '₹16 million' has no nett/gross label and is not entered. Not in the filmography table; added from its own article (cast: Dharmendra as Rahim Khan). Bollywood Hungama lists it as 'Paapi Devta'. Co-lead with Jeetendra. Budget ₹1.5 crore from phase 1; the infobox's unlabelled ₹16 million is not entered. His love for Rosy is one clause; no Romances row.",
+    "research_notes": "Infobox gross '₹16 million' has no nett/gross label and is not entered. Not in the filmography table; added from its own article (cast: Dharmendra as Rahim Khan). Bollywood Hungama lists it as 'Paapi Devta'. Co-lead with Jeetendra. Budget ₹1.5 crore from phase 1; the infobox's unlabelled ₹16 million is not entered. His love for Rosy is one clause; no Romances row. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'M.M. Malhotra' → 'M. M. Malhotra' [producers]; 'Dr.Rahi Masoom Raza' → 'Rahi Masoom Raza' [writers]; 'Laxmikant Pyarelal' → 'Laxmikant–Pyarelal' [song_composer].",
     "genre": "Action crime",
     "role_type": "Co-lead",
     "character_occupation": "Taxi driver, formerly a truck driver",
@@ -6422,7 +6424,7 @@
     "producers": "Surekha Gawli",
     "production_banner": "Jockey Films",
     "writers": "Kanti Shah; Mangesh Kulkarni",
-    "song_composer": "Dilip Sen; Sameer Sen",
+    "song_composer": "Dilip Sen–Sameer Sen",
     "character": "Veer",
     "alternate_identity": "Ram",
     "billing_position": 1,
@@ -6433,7 +6435,7 @@
     "genre": "Action",
     "role_type": "Lead",
     "female_leads": "Jaya Prada",
-    "research_notes": "Romance presence left blank."
+    "research_notes": "Romance presence left blank. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Dilip Sen' → 'Dilip Sen–Sameer Sen' [song_composer]; 'Sameer Sen' → removed [song_composer]."
   },
   {
     "film_id": "FILM-227",
@@ -6441,7 +6443,7 @@
     "release_date": "1995-10-27",
     "language": "Hindi",
     "runtime": 141,
-    "director": "Ambrish Sanghal",
+    "director": "Ambrish Sangal",
     "producers": "Hiren Bafna; Sangeeta Bafna",
     "production_banner": "Shree Durga Laxmi Enterprises",
     "writers": "Bashir Babar; Amrit Aryan",
@@ -6460,7 +6462,7 @@
     "romance_presence": "Minor",
     "critical_reception": "No review located.",
     "confidence": "Medium",
-    "research_notes": "Co-lead with Jeetendra."
+    "research_notes": "Co-lead with Jeetendra. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Ambrish Sanghal' → 'Ambrish Sangal' [director]."
   },
   {
     "film_id": "FILM-228",
@@ -6560,7 +6562,7 @@
     "language": "Hindi",
     "director": "Talat Jani",
     "producers": "Shakeel Chisthi",
-    "song_composer": "Nadeem-Shravan",
+    "song_composer": "Nadeem–Shravan",
     "character": "Sultan",
     "billing_position": 1,
     "source_ids": "SOURCE-001; SOURCE-226",
@@ -6569,7 +6571,7 @@
     "confidence": "Low",
     "genre": "Crime drama",
     "role_type": "Lead",
-    "research_notes": "Romance presence left blank."
+    "research_notes": "Romance presence left blank. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Nadeem-Shravan' → 'Nadeem–Shravan' [song_composer]."
   },
   {
     "film_id": "FILM-233",
@@ -6578,7 +6580,7 @@
     "language": "Hindi",
     "runtime": 155,
     "director": "Ashok Tyagi",
-    "producers": "T.P. Aggarwal",
+    "producers": "T. P. Aggarwal",
     "writers": "Ranbir Pushp; Sanjay Nirupam",
     "song_composer": "Jatin–Lalit",
     "character": "Surya Dev Singh",
@@ -6586,7 +6588,7 @@
     "budget": 3.5,
     "currency": "INR crore",
     "source_ids": "SOURCE-001; SOURCE-225",
-    "research_notes": "Infobox gross '₹52.5 million' has no nett/gross label and is not entered. Sequel to Jewel Thief (1967). Budget ₹3.5 crore from phase 1; the infobox's unlabelled ₹52.5 million is not entered. Romance presence left blank.",
+    "research_notes": "Infobox gross '₹52.5 million' has no nett/gross label and is not entered. Sequel to Jewel Thief (1967). Budget ₹3.5 crore from phase 1; the infobox's unlabelled ₹52.5 million is not entered. Romance presence left blank. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'T.P. Aggarwal' → 'T. P. Aggarwal' [producers].",
     "genre": "Heist thriller",
     "role_type": "Supporting",
     "character_occupation": "Police commissioner",
@@ -6636,7 +6638,7 @@
     "release_date": "1997-06-06",
     "language": "Hindi",
     "director": "V. Sai Prasad",
-    "producers": "M.C. Bokadia",
+    "producers": "M. C. Bokadia",
     "production_banner": "BMB Productions",
     "writers": "V. Sai Prasad",
     "song_composer": "Jatin–Lalit",
@@ -6655,7 +6657,8 @@
     "romance_presence": "None",
     "relationship_classification": "No meaningful romance",
     "critical_reception": "No review located.",
-    "confidence": "Medium"
+    "confidence": "Medium",
+    "research_notes": "Phase-3 credit canonicalisation before the collaborator roster was frozen: 'M.C. Bokadia' → 'M. C. Bokadia' [producers]."
   },
   {
     "film_id": "FILM-237",
@@ -6689,7 +6692,7 @@
     "runtime": 158,
     "director": "Sohail Khan",
     "producers": "Bunty Walia; Sohail Khan; Vashu Bhagnani",
-    "production_banner": "G.S Entertainment; Pooja Entertainment",
+    "production_banner": "G. S. Entertainment; Pooja Entertainment",
     "writers": "Sohail Khan; Sanjeev Duggal",
     "song_composer": "Jatin–Lalit; Himesh Reshammiya; Sajid–Wajid",
     "character": "Thakur Ajay Singh",
@@ -6697,7 +6700,7 @@
     "budget": 7.75,
     "currency": "INR crore",
     "source_ids": "SOURCE-001; SOURCE-233",
-    "research_notes": "Infobox gross '₹33.36 crore' has no nett/gross label and is not entered. The romance belongs to Salman Khan and Kajol. Budget ₹7.75 crore from phase 1; the infobox's unlabelled ₹33.36 crore is not entered. Box Office India's 1998 table was parsed with the wrong column layout, so its figures are not used.",
+    "research_notes": "Infobox gross '₹33.36 crore' has no nett/gross label and is not entered. The romance belongs to Salman Khan and Kajol. Budget ₹7.75 crore from phase 1; the infobox's unlabelled ₹33.36 crore is not entered. Box Office India's 1998 table was parsed with the wrong column layout, so its figures are not used. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'G.S Entertainment' → 'G. S. Entertainment' [production_banner].",
     "genre": "Romantic drama",
     "secondary_genre": "Action",
     "role_type": "Supporting",
@@ -6742,7 +6745,7 @@
     "language": "Hindi",
     "director": "Hersh Kinnu",
     "producers": "R. S. Dhaka; Hardeep Singh; Gopal Kwatra",
-    "song_composer": "Dilip Sen-Sameer Sen",
+    "song_composer": "Dilip Sen–Sameer Sen",
     "character": "Ajit Singh",
     "billing_position": 1,
     "source_ids": "SOURCE-001; SOURCE-237",
@@ -6753,7 +6756,7 @@
     "romance_presence": "Minor",
     "role_type": "Lead",
     "female_leads": "Jaya Prada",
-    "research_notes": "His wife's murder is the only relationship described; presence Minor. Jaya Prada plays Aarti, presumably the wife, but the article does not say so."
+    "research_notes": "His wife's murder is the only relationship described; presence Minor. Jaya Prada plays Aarti, presumably the wife, but the article does not say so. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Dilip Sen-Sameer Sen' → 'Dilip Sen–Sameer Sen' [song_composer]."
   },
   {
     "film_id": "FILM-241",
@@ -6764,7 +6767,7 @@
     "director": "Vicky Ranawat",
     "producers": "Saroj Chaudhary; Sanjay Niranjan",
     "writers": "Sanjay Niranjan",
-    "song_composer": "Shayam Surender",
+    "song_composer": "Shyam Surender",
     "character": "Ram",
     "billing_position": 1,
     "source_ids": "SOURCE-001; SOURCE-235",
@@ -6773,7 +6776,7 @@
     "confidence": "Low",
     "role_type": "Lead",
     "female_leads": "Jaya Prada",
-    "research_notes": "Romance presence left blank."
+    "research_notes": "Romance presence left blank. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Shayam Surender' → 'Shyam Surender' [song_composer]."
   },
   {
     "film_id": "FILM-242",
@@ -6842,15 +6845,15 @@
     "release_date": "2000-03-17",
     "language": "Hindi",
     "runtime": 120,
-    "director": "T L V Prasad",
+    "director": "T. L. V. Prasad",
     "producers": "Amit Kumar",
     "source_material": "Remake of Telugu film Sultan",
-    "song_composer": "Bappi Lahiri; Aadesh Srivastav",
+    "song_composer": "Bappi Lahiri; Aadesh Shrivastava",
     "character": "Sultan Singh",
     "role_type": "Cameo",
     "billing_position": 2,
     "source_ids": "SOURCE-001; SOURCE-238",
-    "research_notes": "Filmography notes: Cameo. Billed second in the cast list despite the cameo credit.",
+    "research_notes": "Filmography notes: Cameo. Billed second in the cast list despite the cameo credit. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'T L V Prasad' → 'T. L. V. Prasad' [director]; 'Aadesh Srivastav' → 'Aadesh Shrivastava' [song_composer].",
     "role_gist": "A cameo as Sultan in T. L. V. Prasad's remake of the Telugu Sultan, the story of a don, Kabira, once an honest inspector, who helps a young woman save her garage from goons. The plot section does not mention Dharmendra's character.",
     "critical_reception": "No review located.",
     "confidence": "Low",
@@ -7098,13 +7101,13 @@
     "writers": "Neerraj Pathak",
     "song_composer": "Himesh Reshammiya",
     "background_score_composer": "Monty Sharma",
-    "lyricist": "Sameer",
+    "lyricist": "Sameer Anjaan",
     "character": "Baldev Singh Chaudhary",
     "billing_position": 1,
     "budget": 20,
     "currency": "INR crore",
     "source_ids": "SOURCE-001; SOURCE-246",
-    "research_notes": "Infobox gross '₹39.28 crore' has no nett/gross label and is not entered. Co-starring his sons Sunny and Bobby Deol. Budget ₹20 crore from phase 1; the infobox's unlabelled ₹39.28 crore is not entered. His wife (Kirron Kher) is family, not romance.",
+    "research_notes": "Infobox gross '₹39.28 crore' has no nett/gross label and is not entered. Co-starring his sons Sunny and Bobby Deol. Budget ₹20 crore from phase 1; the infobox's unlabelled ₹39.28 crore is not entered. His wife (Kirron Kher) is family, not romance. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Sameer' → 'Sameer Anjaan' [lyricist].",
     "genre": "Sports drama",
     "secondary_genre": "Family drama",
     "role_type": "Lead",
@@ -7283,13 +7286,13 @@
     "production_banner": "Pen Studios; Mangalmurti Films",
     "writers": "Shaktimaan Talwar",
     "song_composer": "Anand Raj Anand; Sonu Nigam",
-    "lyricist": "Sameer; Kumaar",
+    "lyricist": "Sameer Anjaan; Kumaar",
     "character": "(Himself)",
     "role_type": "Self appearance",
     "budget": 25,
     "currency": "INR crore",
     "source_ids": "SOURCE-001; SOURCE-252",
-    "research_notes": "Filmography notes: Guest appearance in the song \"Daru Band Kal Se\". Infobox gross '₹40.67 crore' has no nett/gross label and is not entered. Budget ₹25 crore from phase 1; the infobox's unlabelled ₹40.67 crore is not entered.",
+    "research_notes": "Filmography notes: Guest appearance in the song \"Daru Band Kal Se\". Infobox gross '₹40.67 crore' has no nett/gross label and is not entered. Budget ₹25 crore from phase 1; the infobox's unlabelled ₹40.67 crore is not entered. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Sameer' → 'Sameer Anjaan' [lyricist].",
     "role_gist": "An appearance as himself in the song \"Daru Band Kal Se\" in Anil Sharma's action film starring his son Sunny Deol as an honest IAS officer. He has no part in the story.",
     "critical_reception": "No review located.",
     "confidence": "Medium",
@@ -7304,7 +7307,7 @@
     "director": "Smeep Kang",
     "producers": "Ashok Ghai; Subhash Ghai",
     "production_banner": "Mukta Arts",
-    "writers": "Smeep Kang; Vaibhav Suman; Shreya Shrivastava; Sanjay Chandwara",
+    "writers": "Smeep Kang; Vaibhav Suman; Shreya Srivastava; Sanjay Chandwara",
     "source_material": "Based on The Comedy of Errors by William Shakespeare",
     "song_composer": "Jatinder Shah",
     "lyricist": "Kumaar; Jagdev Maan; SM Sadiq; Happy Raikoti; Veet Baljit",
@@ -7312,7 +7315,7 @@
     "alternate_identity": "Manjit",
     "billing_position": 1,
     "source_ids": "SOURCE-001; SOURCE-253",
-    "research_notes": "Filmography notes: Punjabi film. Romance presence left blank.",
+    "research_notes": "Filmography notes: Punjabi film. Romance presence left blank. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Shreya Shrivastava' → 'Shreya Srivastava' [writers].",
     "role_gist": "In this Punjabi comedy based on The Comedy of Errors, Dharmendra plays a double role, Ajit and Manjit, one of two father-and-son pairs, the sons played by Gippy Grewal, who discover their mirror images in another city. The plot is one sentence long.",
     "critical_reception": "The article quotes a review saying his presence \"helps the film immensely\".",
     "confidence": "Low",
@@ -7349,7 +7352,7 @@
     "runtime": 105,
     "director": "Smeep Kang",
     "producers": "Amolak Singh Gakhal",
-    "production_banner": "Gakhal Brothers Entertainment Pvt.Ltd.",
+    "production_banner": "Gakhal Brothers Entertainment",
     "writers": "Smeep Kang; Shreya Srivastava; Vaibhav Suman",
     "song_composer": "Dr Zeus; DJ Flow; Jatinder Shah; Badshah",
     "lyricist": "Aman Pathela; Rahul Behenwal; Kumaar; Aman Patha",
@@ -7367,7 +7370,8 @@
     "female_leads": "Rati Agnihotri",
     "romance_presence": "Minor",
     "critical_reception": "No review located.",
-    "confidence": "Medium"
+    "confidence": "Medium",
+    "research_notes": "Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Gakhal Brothers Entertainment Pvt.Ltd.' → 'Gakhal Brothers Entertainment' [production_banner]."
   },
   {
     "film_id": "FILM-272",
@@ -7376,14 +7380,14 @@
     "language": "Punjabi",
     "runtime": 138,
     "director": "Amardeep Singh Gill",
-    "producers": "Mandeep Singh Sidhu; Amardeep Singh Gill; Jaspal mand (jass mand)",
+    "producers": "Mandeep Singh Sidhu; Amardeep Singh Gill",
     "writers": "Amardeep Singh Gill",
-    "song_composer": "Sachin Ahuja; Sunny; Inder Bawra",
-    "lyricist": "Amardeep Singh Gill; Padamshri Surjit Patar Ji; Ranjit Matt Sheron Wala; Manpreet Tiwana & Traditional",
+    "song_composer": "Sachin Ahuja; Sunny and Inder Bawra",
+    "lyricist": "Amardeep Singh Gill; Surjit Patar; Ranjit Matt Sheron Wala; Manpreet Tiwana",
     "character": "Jagga",
     "billing_position": 2,
     "source_ids": "SOURCE-001; SOURCE-255",
-    "research_notes": "Filmography notes: Punjabi film. Billed second. Romance presence left blank.",
+    "research_notes": "Filmography notes: Punjabi film. Billed second. Romance presence left blank. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Jaspal mand (jass mand)' → removed (the infobox lists him as production assistant, not producer) [producers]; 'Sunny' → 'Sunny and Inder Bawra' [song_composer]; 'Inder Bawra' → removed [song_composer]; 'Padamshri Surjit Patar Ji' → 'Surjit Patar' [lyricist]; 'Manpreet Tiwana & Traditional' → 'Manpreet Tiwana' [lyricist].",
     "role_gist": "Dharmendra plays Jagga Baba in this Punjabi gangster film about a young man pushed by a traumatic childhood and a corrupt justice system into becoming a ruthless gangster, Jora (Deep Sidhu). The plot is one sentence, so his role is not described.",
     "critical_reception": "No review located.",
     "confidence": "Low",
@@ -7397,7 +7401,7 @@
     "language": "Hindi",
     "runtime": 131,
     "director": "Shreyas Talpade",
-    "production_banner": "Sony Pictures Networks India Private Limited; Sunny Sounds Private Limited; Affluence Movies Private Limited",
+    "production_banner": "Sony Pictures Networks; Sunny Sounds; Affluence Movies",
     "writers": "Shreyas Talpade; Paritosh Painter; Bunty Rathore",
     "source_material": "Based on Poshter Boyz (2014) by Sameer Patil",
     "song_composer": "Tanishk Bagchi; Rishi Rich; Sunai Marathe; Shreyas Iyengar; Sonny Ravan",
@@ -7408,7 +7412,7 @@
     "budget": 15,
     "currency": "INR crore",
     "source_ids": "SOURCE-271",
-    "research_notes": "Scope-config notes: Cameo. Infobox gross '₹30 crore' has no nett/gross label and is not entered. Not in the filmography table; added from the article's cast list, which credits him with a cameo as Amol Sharma among the film's special appearances. Neither his main article nor Bollywood Hungama lists it, so the appearance rests on that one line. Added in phase 1 from the cast list alone. Budget ₹15 crore from phase 1.",
+    "research_notes": "Scope-config notes: Cameo. Infobox gross '₹30 crore' has no nett/gross label and is not entered. Not in the filmography table; added from the article's cast list, which credits him with a cameo as Amol Sharma among the film's special appearances. Neither his main article nor Bollywood Hungama lists it, so the appearance rests on that one line. Added in phase 1 from the cast list alone. Budget ₹15 crore from phase 1. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'Sony Pictures Networks India Private Limited' → 'Sony Pictures Networks' [production_banner]; 'Sunny Sounds Private Limited' → 'Sunny Sounds' [production_banner]; 'Affluence Movies Private Limited' → 'Affluence Movies' [production_banner].",
     "role_gist": "A cameo as Amol Sharma, listed among the special appearances in Shreyas Talpade's comedy about three men whose photographs are used without consent on vasectomy posters; his sons Sunny and Bobby Deol play two of the men. The plot section does not mention his character.",
     "critical_reception": "No review located.",
     "confidence": "Low",
@@ -7535,14 +7539,14 @@
     "producers": "Dinesh Vijan; Jyoti Deshpande; Laxman Utekar",
     "production_banner": "Maddock Films; Jio Studios",
     "writers": "Amit Joshi; Aradhana Sah",
-    "song_composer": "Tanishk Bagchi; Sachin–Jigar; Mitraz; Raghav; Talwiinder; NDS; MC SQUARE",
+    "song_composer": "Tanishk Bagchi; Sachin–Jigar; Mitraz; Raghav; Talwiinder; NDS; MC Square",
     "background_score_composer": "Sachin–Jigar",
-    "lyricist": "Neeraj Rajawat; Mitraz; Tanishk Bagchi; Indraneel; Talwiinder & MC SQUARE",
+    "lyricist": "Neeraj Rajawat; Mitraz; Tanishk Bagchi; Indraneel; Talwiinder; MC Square",
     "character": "Jai Singh Agnihotri",
     "budget": 75,
     "currency": "INR crore",
     "source_ids": "SOURCE-001; SOURCE-261",
-    "research_notes": "Infobox gross '₹133.64 crore' has no nett/gross label and is not entered. Budget ₹75 crore from phase 1; the infobox's unlabelled ₹133.64 crore is not entered.",
+    "research_notes": "Infobox gross '₹133.64 crore' has no nett/gross label and is not entered. Budget ₹75 crore from phase 1; the infobox's unlabelled ₹133.64 crore is not entered. Phase-3 credit canonicalisation before the collaborator roster was frozen: 'MC SQUARE' → 'MC Square' [song_composer]; 'Talwiinder & MC SQUARE' → 'Talwiinder; MC Square' [lyricist].",
     "genre": "Romantic comedy",
     "secondary_genre": "Science fiction",
     "role_type": "Supporting",
