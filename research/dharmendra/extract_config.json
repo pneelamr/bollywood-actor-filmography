@@ -1,0 +1,577 @@
+{
+ "_about": "Scope decisions for Dharmendra (1935-2025), keyed 'Title|Year' as the Wikipedia filmography table gives them. Spine: [[Dharmendra filmography]] ==Films== (274 rows). Completeness: hastemplate:\"Infobox film\" \"Dharmendra\" returned 404 film articles; 158 are not linked from the table, and 39 of those name a Dharmendra in the cast, of which the 7 below credit this actor (Naaka Bandi is the table's unlinked Naakabandi). Bollywood Hungama's filmography was compared too: 34 titles it lists are not in the table; only Do Sholay and Sajna Saath Nibhana are corroborated by a year list, so only they are added (see _considered_not_added).",
+ "_rerun_warning": "table.json and pages.json are session-local in WORK (~/.cache/filmography/dharmendra). Re-running `films` keeps existing values; delete films.json and sources.json first only while Film IDs are unfrozen.",
+ "exclude": {
+  "Dream Catcher|2021": "Short film, per the filmography table's own note; outside the feature-film scope (the Amitabh run excluded the short Power, the Suniel run Sweetheart)."
+ },
+ "retarget": {
+  "Naakabandi|1990": "Naaka Bandi"
+ },
+ "add": [
+  {
+   "year": 1975,
+   "title": "Teri Meri Ik Jindri",
+   "target": "Teri Meri Ik Jindri",
+   "role": "",
+   "notes": "Punjabi film; Special appearance"
+  },
+  {
+   "year": 1977,
+   "title": "Do Sholay",
+   "target": null,
+   "role": "",
+   "notes": ""
+  },
+  {
+   "year": 1986,
+   "title": "Sajna Saath Nibhana",
+   "target": null,
+   "role": "",
+   "notes": ""
+  },
+  {
+   "year": 1991,
+   "title": "Kaun Kare Kurbanie",
+   "target": "Kaun Kare Kurbanie",
+   "role": "Police Inspector Arjun Singh",
+   "notes": ""
+  },
+  {
+   "year": 1995,
+   "title": "Paappi Devataa",
+   "target": "Paappi Devataa",
+   "role": "Rahim Khan",
+   "notes": ""
+  },
+  {
+   "year": 1999,
+   "title": "Sanyasi Mera Naam",
+   "target": "Sanyasi Mera Naam",
+   "role": "Ashok",
+   "notes": "Special appearance"
+  },
+  {
+   "year": 2015,
+   "title": "Singh of Festival",
+   "target": "Singh of Festival",
+   "role": "Bhai Dyala Singh",
+   "notes": "Punjabi film"
+  },
+  {
+   "year": 2017,
+   "title": "Poster Boys",
+   "target": "Poster Boys (2017 film)",
+   "role": "Amol Sharma",
+   "notes": "Cameo"
+  }
+ ],
+ "overrides": {
+  "Mera Qasoor Kya Hai|1964": {
+   "director": "Krishnan–Panju",
+   "language": "Hindi"
+  },
+  "Giddha|1978": {
+   "director": "B. S. Shaad",
+   "language": "Punjabi"
+  },
+  "Film Hi Film|1983": {
+   "director": "Hiren Nag",
+   "language": "Hindi"
+  },
+  "Sikka|1989": {
+   "release_date": "1989-09-22",
+   "language": "Hindi"
+  },
+  "Kanoon Ki Zanjeer|1990": {
+   "director": "P. Lakshman",
+   "language": "Hindi"
+  },
+  "Paap Ki Aandhi|1991": {
+   "director": "Mehul Kumar",
+   "language": "Hindi"
+  },
+  "Kundan|1993": {
+   "director": "K. C. Bokadia",
+   "language": "Hindi"
+  },
+  "Agnee Morcha|1997": {
+   "director": "Raju Chauhan",
+   "language": "Hindi",
+   "release_date": "1997-04-04"
+  },
+  "Munnibai|1999": {
+   "release_date": "1999-07-30",
+   "director": "Kanti Shah",
+   "producers": "Gulab Seikh",
+   "production_banner": "Gulab Films",
+   "language": "Hindi"
+  },
+  "The Revenge: Geeta Mera Naam|2000": {
+   "language": "Hindi"
+  },
+  "Meri Jung Ka Elaan|2000": {
+   "release_date": "2000-09-22",
+   "language": "Hindi"
+  },
+  "Jallad No. 1|2000": {
+   "release_date": "2000-12-22",
+   "language": "Hindi"
+  },
+  "Bhai Thakur|2000": {
+   "release_date": "2000-12-08",
+   "language": "Hindi"
+  },
+  "Jagira|2001": {
+   "release_date": "2001-02-16"
+  },
+  "Saugandh Geeta Ki|2001": {
+   "release_date": "2001-05-10"
+  },
+  "Bhooka Sher|2001": {
+   "release_date": "2001-08-31"
+  },
+  "Border Kashmir Ka|2002": {
+   "release_date": "2002-07-19"
+  },
+  "Reshma Aur Sultan|2002": {
+   "release_date": "2002-11-15",
+   "director": "S. Kumar",
+   "language": "Hindi"
+  },
+  "Tada|2003": {
+   "release_date": "2003-08-29",
+   "director": "Sisir P. Mishra",
+   "language": "Hindi"
+  },
+  "Khalli Balli|2022": {
+   "release_date": "2022-09-16"
+  },
+  "Desh Ke Gaddar|2024": {
+   "release_date": "2024-05-03"
+  },
+  "Do Sholay|1977": {
+   "director": "Sukhdev Ahluwalia",
+   "language": "Hindi"
+  },
+  "Sajna Saath Nibhana|1986": {
+   "director": "Jwalamukhi",
+   "language": "Hindi"
+  }
+ },
+ "notes": {
+  "Mera Qasoor Kya Hai|1964": "No Wikipedia article. [[List of Hindi films of 1964]] gives director Krishnan–Panju and cast Dharmendra, Om Prakash, Nanda; the table row cites a Google Books page.",
+  "Giddha|1978": "No Wikipedia article. [[List of Punjabi films of 1977]] lists Giddha (director B. S. Shaad; Dharmendra, Dara Singh, Veerendra) under 1977, a year earlier than the table; Bollywood Hungama does not list it.",
+  "Ambri|1983": "No Wikipedia article, no year-list entry and no Bollywood Hungama entry were found; the only support is the filmography table's uncited row. The weakest-supported film in the list.",
+  "Film Hi Film|1983": "No Wikipedia article. [[List of Hindi films of 1983]] lists it (director Hiren Nag; Pran, Ramesh Deo, Seema Deo) without naming him; the table calls his appearance a guest appearance as himself. The Amitabh run kept the same film (reportedly assembled from footage of unfinished films) at Low confidence.",
+  "Sikka|1989": "No Wikipedia article. [[List of Hindi films of 1989]] lists it among the year's top grossers (₹4.68 crore); Bollywood Hungama gives the release date 22 September 1989.",
+  "Kanoon Ki Zanjeer|1990": "No Wikipedia article. [[List of Hindi films of 1990]] gives the director, P. Lakshman, without a cast.",
+  "Paap Ki Aandhi|1991": "No Wikipedia article. [[List of Hindi films of 1991]] gives director Mehul Kumar and cast Dharmendra, Aditya Pancholi, Farah Naaz, Amrita Singh.",
+  "Aag Ka Toofan|1993": "No Wikipedia article and no year-list entry; Bollywood Hungama lists 'Aag Ka Toofaan' (1993) with him in the cast.",
+  "Kundan|1993": "No Wikipedia article. [[List of Hindi films of 1993]] gives director K. C. Bokadia and cast Dharmendra, Jaya Prada, Amrish Puri.",
+  "Agnee Morcha|1997": "The table links [[Agnee Morcha]], which redirects to [[List of Hindi films of 1998]]; the 1997 list carries it (director Raju Chauhan; Dharmendra, Ravi Kishan, Mukesh Khanna), and Bollywood Hungama dates it 4 April 1997, so the table's 1997 stands.",
+  "Munnibai|1999": "The article has no infobox; its lead gives the release date (30 July 1999), director Kanti Shah, producer Gulab Seikh and banner Gulab Films, and its cast list credits him as Daku Sher Singh.",
+  "The Revenge: Geeta Mera Naam|2000": "No Wikipedia article. Listed in [[List of Hindi films of 2000]] without a date; Bollywood Hungama lists it as 'Geeta Mera Naam: The Revenge'.",
+  "Meri Jung Ka Elaan|2000": "No Wikipedia article. [[List of Hindi films of 2000]] dates it 22 September 2000.",
+  "Kaali Ki Saugandh|2000": "No Wikipedia article and no year-list entry; Bollywood Hungama lists it (2000, placeholder date) with him in the cast.",
+  "Jallad No. 1|2000": "No Wikipedia article. [[List of Hindi films of 2000]] dates it 22 December 2000.",
+  "Bhai Thakur|2000": "No Wikipedia article. [[List of Hindi films of 2000]] dates it 8 December 2000.",
+  "Jagira|2001": "No Wikipedia article and no year-list entry; Bollywood Hungama dates it 16 February 2001.",
+  "Saugandh Geeta Ki|2001": "No Wikipedia article and no year-list entry; Bollywood Hungama dates it 10 May 2001.",
+  "Zakhmi Sherni|2001": "No Wikipedia article, no year-list entry and no Bollywood Hungama entry were found; the only support is the filmography table's uncited row.",
+  "Bhooka Sher|2001": "No Wikipedia article and no year-list entry; Bollywood Hungama dates it 31 August 2001.",
+  "Reshma Aur Sultan|2002": "No Wikipedia article. [[List of Hindi films of 2002]] gives director S. Kumar and cast Dharmendra, Ankush Mohit, Sapna, Hemant Birje; Bollywood Hungama dates it 15 November 2002.",
+  "Border Kashmir Ka|2002": "No Wikipedia article and no year-list entry; Bollywood Hungama dates it 19 July 2002.",
+  "Tada|2003": "No Wikipedia article. [[List of Hindi films of 2003]] gives director Sisir P. Mishra and cast Monica Bedi, Sharad Kapoor without naming him; Bollywood Hungama dates it 29 August 2003 and lists him in the cast.",
+  "Sabse Badi Ganga Ki Saugandh|2004": "No Wikipedia article, no year-list entry and no Bollywood Hungama entry were found; the only support is the filmography table's uncited row.",
+  "Khalli Balli|2022": "No Wikipedia article. The table cites an India TV report (11 August 2022) that the film would reach theatres in September; Bollywood Hungama dates it 16 September 2022.",
+  "Desh Ke Gaddar|2024": "No Wikipedia article. The table cites Bollywood Hungama's cast page; its filmography dates the film 3 May 2024. His role is not stated anywhere.",
+  "Teri Meri Ik Jindri|1975": "Not in the filmography table; added from its own article, whose lead says it stars Dharmendra and whose cast list has him in a special appearance (the role is given as \"Superman's Dad\", which needs checking). His main article also lists it. Not in Bollywood Hungama's list.",
+  "Do Sholay|1977": "Not in the filmography table and no article; added because [[List of Hindi films of 1977]] (director Sukhdev Ahluwalia; cast Dharmendra) and Bollywood Hungama's list both credit him.",
+  "Sajna Saath Nibhana|1986": "Not in the filmography table and no article; added because [[List of Hindi films of 1986]] (director Jwalamukhi; Dr. Anand, Dharmendra, Satyendra Kapoor) and Bollywood Hungama's list both credit him.",
+  "Kaun Kare Kurbanie|1991": "Not in the filmography table; added from its own article, which says the film stars Dharmendra and was Arjun Hingorani's seventh film with him. Bollywood Hungama lists it.",
+  "Paappi Devataa|1995": "Not in the filmography table; added from its own article (cast: Dharmendra as Rahim Khan). Bollywood Hungama lists it as 'Paapi Devta'.",
+  "Sanyasi Mera Naam|1999": "Not in the filmography table; added from its own article, whose lead says the film 'also has Dharmendra in a special appearance'.",
+  "Singh of Festival|2015": "Not in the filmography table; added from its own article, a Punjabi devotional film whose lead names him among the stars (as Bhai Dyala Singh in the cast list). Neither his main article nor Bollywood Hungama lists it.",
+  "Poster Boys|2017": "Not in the filmography table; added from the article's cast list, which credits him with a cameo as Amol Sharma among the film's special appearances. Neither his main article nor Bollywood Hungama lists it, so the appearance rests on that one line."
+ },
+ "extra_sources": {
+  "Mera Qasoor Kya Hai|1964": [
+   {
+    "title": "List of Hindi films of 1964",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/List_of_Hindi_films_of_1964",
+    "claims": "Mera Qasoor Kya Hai (1964): director Krishnan–Panju; cast Dharmendra, Om Prakash, Nanda; evidence of release.",
+    "source_type": "Reference encyclopedia",
+    "reliability": "C",
+    "notes": "Downloaded as raw wikitext."
+   }
+  ],
+  "Giddha|1978": [
+   {
+    "title": "List of Punjabi films of 1977",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/List_of_Punjabi_films_of_1977",
+    "claims": "Giddha (1977): director B. S. Shaad; cast Dharmendra, Dara Singh, Veerendra, Mehar Mittal, Daljeet Kaur, Manorama.",
+    "source_type": "Reference encyclopedia",
+    "reliability": "C",
+    "notes": "Downloaded as raw wikitext."
+   }
+  ],
+  "Film Hi Film|1983": [
+   {
+    "title": "List of Hindi films of 1983",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/List_of_Hindi_films_of_1983",
+    "claims": "Film Hi Film (1983): director Hiren Nag; cast Pran, Ramesh Deo, Seema Deo; evidence of release.",
+    "source_type": "Reference encyclopedia",
+    "reliability": "C",
+    "notes": "Downloaded as raw wikitext."
+   }
+  ],
+  "Sikka|1989": [
+   {
+    "title": "List of Hindi films of 1989",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/List_of_Hindi_films_of_1989",
+    "claims": "Sikka (1989) among the year's top grossers (₹4.68 crore).",
+    "source_type": "Reference encyclopedia",
+    "reliability": "C",
+    "notes": "Downloaded as raw wikitext."
+   },
+   {
+    "title": "Dharmendra Movies List",
+    "publisher": "Bollywood Hungama",
+    "url": "https://www.bollywoodhungama.com/celebrity/dharmendra/filmography/",
+    "claims": "Dharmendra's film list with release dates and status; corroborates article-less films the Wikipedia table lists.",
+    "source_type": "Entertainment news and film database",
+    "reliability": "B",
+    "notes": "Fetched 2026-12-09; the page's structured film list was parsed. It also lists films he was not in (Yateem, Railway Platform), so it is used only alongside another source, and its 01 January dates are placeholders."
+   }
+  ],
+  "Kanoon Ki Zanjeer|1990": [
+   {
+    "title": "List of Hindi films of 1990",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/List_of_Hindi_films_of_1990",
+    "claims": "Kanoon Ki Zanjeer (1990): director P. Lakshman; evidence of release.",
+    "source_type": "Reference encyclopedia",
+    "reliability": "C",
+    "notes": "Downloaded as raw wikitext."
+   }
+  ],
+  "Paap Ki Aandhi|1991": [
+   {
+    "title": "List of Hindi films of 1991",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/List_of_Hindi_films_of_1991",
+    "claims": "Paap Ki Aandhi (1991): director Mehul Kumar; cast Dharmendra, Aditya Pancholi, Farah Naaz, Amrita Singh.",
+    "source_type": "Reference encyclopedia",
+    "reliability": "C",
+    "notes": "Downloaded as raw wikitext."
+   }
+  ],
+  "Aag Ka Toofan|1993": [
+   {
+    "title": "Dharmendra Movies List",
+    "publisher": "Bollywood Hungama",
+    "url": "https://www.bollywoodhungama.com/celebrity/dharmendra/filmography/",
+    "claims": "Dharmendra's film list with release dates and status; corroborates article-less films the Wikipedia table lists.",
+    "source_type": "Entertainment news and film database",
+    "reliability": "B",
+    "notes": "Fetched 2026-12-09; the page's structured film list was parsed. It also lists films he was not in (Yateem, Railway Platform), so it is used only alongside another source, and its 01 January dates are placeholders."
+   }
+  ],
+  "Kundan|1993": [
+   {
+    "title": "List of Hindi films of 1993",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/List_of_Hindi_films_of_1993",
+    "claims": "Kundan (1993): director K. C. Bokadia; cast Dharmendra, Jaya Prada, Amrish Puri.",
+    "source_type": "Reference encyclopedia",
+    "reliability": "C",
+    "notes": "Downloaded as raw wikitext."
+   }
+  ],
+  "Agnee Morcha|1997": [
+   {
+    "title": "List of Hindi films of 1997",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/List_of_Hindi_films_of_1997",
+    "claims": "Agnee Morcha (1997): director Raju Chauhan; cast Dharmendra, Ravi Kishan, Mukesh Khanna.",
+    "source_type": "Reference encyclopedia",
+    "reliability": "C",
+    "notes": "Downloaded as raw wikitext."
+   },
+   {
+    "title": "Dharmendra Movies List",
+    "publisher": "Bollywood Hungama",
+    "url": "https://www.bollywoodhungama.com/celebrity/dharmendra/filmography/",
+    "claims": "Dharmendra's film list with release dates and status; corroborates article-less films the Wikipedia table lists.",
+    "source_type": "Entertainment news and film database",
+    "reliability": "B",
+    "notes": "Fetched 2026-12-09; the page's structured film list was parsed. It also lists films he was not in (Yateem, Railway Platform), so it is used only alongside another source, and its 01 January dates are placeholders."
+   }
+  ],
+  "The Revenge: Geeta Mera Naam|2000": [
+   {
+    "title": "List of Hindi films of 2000",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/List_of_Hindi_films_of_2000",
+    "claims": "Release listings for 2000: The Revenge: Geeta Mera Naam; Meri Jung Ka Elaan (22 September); Bhai Thakur (8 December); Jallad No. 1 (22 December).",
+    "source_type": "Reference encyclopedia",
+    "reliability": "C",
+    "notes": "Downloaded as raw wikitext."
+   },
+   {
+    "title": "Dharmendra Movies List",
+    "publisher": "Bollywood Hungama",
+    "url": "https://www.bollywoodhungama.com/celebrity/dharmendra/filmography/",
+    "claims": "Dharmendra's film list with release dates and status; corroborates article-less films the Wikipedia table lists.",
+    "source_type": "Entertainment news and film database",
+    "reliability": "B",
+    "notes": "Fetched 2026-12-09; the page's structured film list was parsed. It also lists films he was not in (Yateem, Railway Platform), so it is used only alongside another source, and its 01 January dates are placeholders."
+   }
+  ],
+  "Meri Jung Ka Elaan|2000": [
+   {
+    "title": "List of Hindi films of 2000",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/List_of_Hindi_films_of_2000",
+    "claims": "",
+    "source_type": "Reference encyclopedia",
+    "reliability": "C",
+    "notes": "Downloaded as raw wikitext."
+   }
+  ],
+  "Kaali Ki Saugandh|2000": [
+   {
+    "title": "Dharmendra Movies List",
+    "publisher": "Bollywood Hungama",
+    "url": "https://www.bollywoodhungama.com/celebrity/dharmendra/filmography/",
+    "claims": "Dharmendra's film list with release dates and status; corroborates article-less films the Wikipedia table lists.",
+    "source_type": "Entertainment news and film database",
+    "reliability": "B",
+    "notes": "Fetched 2026-12-09; the page's structured film list was parsed. It also lists films he was not in (Yateem, Railway Platform), so it is used only alongside another source, and its 01 January dates are placeholders."
+   }
+  ],
+  "Jallad No. 1|2000": [
+   {
+    "title": "List of Hindi films of 2000",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/List_of_Hindi_films_of_2000",
+    "claims": "",
+    "source_type": "Reference encyclopedia",
+    "reliability": "C",
+    "notes": "Downloaded as raw wikitext."
+   }
+  ],
+  "Bhai Thakur|2000": [
+   {
+    "title": "List of Hindi films of 2000",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/List_of_Hindi_films_of_2000",
+    "claims": "",
+    "source_type": "Reference encyclopedia",
+    "reliability": "C",
+    "notes": "Downloaded as raw wikitext."
+   }
+  ],
+  "Jagira|2001": [
+   {
+    "title": "Dharmendra Movies List",
+    "publisher": "Bollywood Hungama",
+    "url": "https://www.bollywoodhungama.com/celebrity/dharmendra/filmography/",
+    "claims": "Dharmendra's film list with release dates and status; corroborates article-less films the Wikipedia table lists.",
+    "source_type": "Entertainment news and film database",
+    "reliability": "B",
+    "notes": "Fetched 2026-12-09; the page's structured film list was parsed. It also lists films he was not in (Yateem, Railway Platform), so it is used only alongside another source, and its 01 January dates are placeholders."
+   }
+  ],
+  "Saugandh Geeta Ki|2001": [
+   {
+    "title": "Dharmendra Movies List",
+    "publisher": "Bollywood Hungama",
+    "url": "https://www.bollywoodhungama.com/celebrity/dharmendra/filmography/",
+    "claims": "Dharmendra's film list with release dates and status; corroborates article-less films the Wikipedia table lists.",
+    "source_type": "Entertainment news and film database",
+    "reliability": "B",
+    "notes": "Fetched 2026-12-09; the page's structured film list was parsed. It also lists films he was not in (Yateem, Railway Platform), so it is used only alongside another source, and its 01 January dates are placeholders."
+   }
+  ],
+  "Bhooka Sher|2001": [
+   {
+    "title": "Dharmendra Movies List",
+    "publisher": "Bollywood Hungama",
+    "url": "https://www.bollywoodhungama.com/celebrity/dharmendra/filmography/",
+    "claims": "Dharmendra's film list with release dates and status; corroborates article-less films the Wikipedia table lists.",
+    "source_type": "Entertainment news and film database",
+    "reliability": "B",
+    "notes": "Fetched 2026-12-09; the page's structured film list was parsed. It also lists films he was not in (Yateem, Railway Platform), so it is used only alongside another source, and its 01 January dates are placeholders."
+   }
+  ],
+  "Reshma Aur Sultan|2002": [
+   {
+    "title": "List of Hindi films of 2002",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/List_of_Hindi_films_of_2002",
+    "claims": "Reshma Aur Sultan (2002): director S. Kumar; cast Dharmendra, Ankush Mohit, Sapna, Hemant Birje, Satnam Kaur.",
+    "source_type": "Reference encyclopedia",
+    "reliability": "C",
+    "notes": "Downloaded as raw wikitext."
+   },
+   {
+    "title": "Dharmendra Movies List",
+    "publisher": "Bollywood Hungama",
+    "url": "https://www.bollywoodhungama.com/celebrity/dharmendra/filmography/",
+    "claims": "Dharmendra's film list with release dates and status; corroborates article-less films the Wikipedia table lists.",
+    "source_type": "Entertainment news and film database",
+    "reliability": "B",
+    "notes": "Fetched 2026-12-09; the page's structured film list was parsed. It also lists films he was not in (Yateem, Railway Platform), so it is used only alongside another source, and its 01 January dates are placeholders."
+   }
+  ],
+  "Border Kashmir Ka|2002": [
+   {
+    "title": "Dharmendra Movies List",
+    "publisher": "Bollywood Hungama",
+    "url": "https://www.bollywoodhungama.com/celebrity/dharmendra/filmography/",
+    "claims": "Dharmendra's film list with release dates and status; corroborates article-less films the Wikipedia table lists.",
+    "source_type": "Entertainment news and film database",
+    "reliability": "B",
+    "notes": "Fetched 2026-12-09; the page's structured film list was parsed. It also lists films he was not in (Yateem, Railway Platform), so it is used only alongside another source, and its 01 January dates are placeholders."
+   }
+  ],
+  "Tada|2003": [
+   {
+    "title": "List of Hindi films of 2003",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/List_of_Hindi_films_of_2003",
+    "claims": "Tada (2003): director Sisir P. Mishra; cast Monica Bedi, Sharad Kapoor.",
+    "source_type": "Reference encyclopedia",
+    "reliability": "C",
+    "notes": "Downloaded as raw wikitext."
+   },
+   {
+    "title": "Dharmendra Movies List",
+    "publisher": "Bollywood Hungama",
+    "url": "https://www.bollywoodhungama.com/celebrity/dharmendra/filmography/",
+    "claims": "Dharmendra's film list with release dates and status; corroborates article-less films the Wikipedia table lists.",
+    "source_type": "Entertainment news and film database",
+    "reliability": "B",
+    "notes": "Fetched 2026-12-09; the page's structured film list was parsed. It also lists films he was not in (Yateem, Railway Platform), so it is used only alongside another source, and its 01 January dates are placeholders."
+   }
+  ],
+  "Khalli Balli|2022": [
+   {
+    "title": "Dharmendra starrer horror comedy Khalli Balli to hit the theatres in September. Know details",
+    "publisher": "India TV",
+    "url": "https://www.indiatvnews.com/entertainment/bollywood/dharmendra-starrer-horror-comedy-khalli-balli-to-hit-the-theatres-in-september-know-details-2022-08-11-799201",
+    "publication_date": "2022-08-11",
+    "claims": "Khalli Balli, a horror comedy starring Dharmendra, announced for theatrical release in September 2022.",
+    "source_type": "News report",
+    "reliability": "B",
+    "notes": "Cited by the Wikipedia filmography table; not fetched."
+   },
+   {
+    "title": "Dharmendra Movies List",
+    "publisher": "Bollywood Hungama",
+    "url": "https://www.bollywoodhungama.com/celebrity/dharmendra/filmography/",
+    "claims": "Dharmendra's film list with release dates and status; corroborates article-less films the Wikipedia table lists.",
+    "source_type": "Entertainment news and film database",
+    "reliability": "B",
+    "notes": "Fetched 2026-12-09; the page's structured film list was parsed. It also lists films he was not in (Yateem, Railway Platform), so it is used only alongside another source, and its 01 January dates are placeholders."
+   }
+  ],
+  "Desh Ke Gaddar|2024": [
+   {
+    "title": "Desh Ke Gaddar Cast",
+    "publisher": "Bollywood Hungama",
+    "url": "https://www.bollywoodhungama.com/movie/desh-ke-gaddar/cast/",
+    "publication_date": "2024-05-03",
+    "claims": "Desh Ke Gaddar cast list naming Dharmendra.",
+    "source_type": "Entertainment news and film database",
+    "reliability": "B",
+    "notes": "Cited by the Wikipedia filmography table; not fetched."
+   },
+   {
+    "title": "Dharmendra Movies List",
+    "publisher": "Bollywood Hungama",
+    "url": "https://www.bollywoodhungama.com/celebrity/dharmendra/filmography/",
+    "claims": "Dharmendra's film list with release dates and status; corroborates article-less films the Wikipedia table lists.",
+    "source_type": "Entertainment news and film database",
+    "reliability": "B",
+    "notes": "Fetched 2026-12-09; the page's structured film list was parsed. It also lists films he was not in (Yateem, Railway Platform), so it is used only alongside another source, and its 01 January dates are placeholders."
+   }
+  ],
+  "Do Sholay|1977": [
+   {
+    "title": "List of Hindi films of 1977",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/List_of_Hindi_films_of_1977",
+    "claims": "Do Sholay (1977): director Sukhdev Ahluwalia; cast Dharmendra.",
+    "source_type": "Reference encyclopedia",
+    "reliability": "C",
+    "notes": "Downloaded as raw wikitext."
+   },
+   {
+    "title": "Dharmendra Movies List",
+    "publisher": "Bollywood Hungama",
+    "url": "https://www.bollywoodhungama.com/celebrity/dharmendra/filmography/",
+    "claims": "Dharmendra's film list with release dates and status; corroborates article-less films the Wikipedia table lists.",
+    "source_type": "Entertainment news and film database",
+    "reliability": "B",
+    "notes": "Fetched 2026-12-09; the page's structured film list was parsed. It also lists films he was not in (Yateem, Railway Platform), so it is used only alongside another source, and its 01 January dates are placeholders."
+   }
+  ],
+  "Sajna Saath Nibhana|1986": [
+   {
+    "title": "List of Hindi films of 1986",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/List_of_Hindi_films_of_1986",
+    "claims": "Sajna Saath Nibhana (1986): director Jwalamukhi; cast Dr. Anand, Dharmendra, Satyendra Kapoor.",
+    "source_type": "Reference encyclopedia",
+    "reliability": "C",
+    "notes": "Downloaded as raw wikitext."
+   },
+   {
+    "title": "Dharmendra Movies List",
+    "publisher": "Bollywood Hungama",
+    "url": "https://www.bollywoodhungama.com/celebrity/dharmendra/filmography/",
+    "claims": "Dharmendra's film list with release dates and status; corroborates article-less films the Wikipedia table lists.",
+    "source_type": "Entertainment news and film database",
+    "reliability": "B",
+    "notes": "Fetched 2026-12-09; the page's structured film list was parsed. It also lists films he was not in (Yateem, Railway Platform), so it is used only alongside another source, and its 01 January dates are placeholders."
+   }
+  ],
+  "Paappi Devataa|1995": [
+   {
+    "title": "Dharmendra Movies List",
+    "publisher": "Bollywood Hungama",
+    "url": "https://www.bollywoodhungama.com/celebrity/dharmendra/filmography/",
+    "claims": "Dharmendra's film list with release dates and status; corroborates article-less films the Wikipedia table lists.",
+    "source_type": "Entertainment news and film database",
+    "reliability": "B",
+    "notes": "Fetched 2026-12-09; the page's structured film list was parsed. It also lists films he was not in (Yateem, Railway Platform), so it is used only alongside another source, and its 01 January dates are placeholders."
+   }
+  ],
+  "Kaun Kare Kurbanie|1991": [
+   {
+    "title": "Dharmendra Movies List",
+    "publisher": "Bollywood Hungama",
+    "url": "https://www.bollywoodhungama.com/celebrity/dharmendra/filmography/",
+    "claims": "Dharmendra's film list with release dates and status; corroborates article-less films the Wikipedia table lists.",
+    "source_type": "Entertainment news and film database",
+    "reliability": "B",
+    "notes": "Fetched 2026-12-09; the page's structured film list was parsed. It also lists films he was not in (Yateem, Railway Platform), so it is used only alongside another source, and its 01 January dates are placeholders."
+   }
+  ]
+ },
+ "_considered_not_added": {
+  "Har Pal": "Has an article crediting him as Preity Zinta's father, but the article calls the film unreleased.",
+  "Dillagi... Yeh Dillagi": "Has an article crediting him as Ashok, but the article calls the film unreleased.",
+  "Apne 2": "Listed by Bollywood Hungama as announced, not released.",
+  "Cheers - Celebrate Life; Ishq De Maare; Masters": "Listed by Bollywood Hungama as shelved.",
+  "Sholay 3D|2014": "A 3D re-release of Sholay (1975), which is already in the list.",
+  "Kanoon Apna Apna|1989": "Found by the article search, but the article names Dharmendra only inside a character credit, not as a cast member.",
+  "Bollywood Hungama-only titles": "Love Nation (2023), Duniya Khatam Ho Rahi Hai (2017), Main Ek Lootera (2012), Ram Balram Aur Ramkali (2005), Ek Lootera, Ek Aur Jung, Daku Bhairav Singh, Galiyon Ka Badshah (2001), Aakhri Dacait, Dacait (2000), Barsat Ki Raat, Kalicharan, Sher Khan (1998), Dharma-Karma (1997), Dushman Zamana (1992), Akayla (1991), Bhrashtachar, Aakhri Ghulam, Akhri Muqabla, Yateem (1989), Zakhmi Dil (1983), Meharbaani (1982), Tinku (1977), Aahat (1974) and Railway Platform (1955): Bollywood Hungama lists him in each, but neither the Wikipedia table, any film article nor a year list does. The site is unreliable for these: the 1988 list gives Yateem's cast as Sunny Deol and others, and Railway Platform predates his 1960 debut. Several are probably dubbed or retitled versions of other films. Not added as unverified."
+ }
+}
