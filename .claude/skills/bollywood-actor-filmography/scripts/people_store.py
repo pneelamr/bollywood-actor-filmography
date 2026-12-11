@@ -82,8 +82,9 @@ def title_matches(name, title):
 
 
 def skey(s):
-    """A source's identity: its URL, or title and publisher for print sources."""
-    return s.get("url") or f"{s.get('title')}|{s.get('publisher')}"
+    """A source's identity: its URL with percent-escapes decoded, or title and publisher for print sources.
+    Rows cite the same article as "Sachin–Jigar" and "Sachin%E2%80%93Jigar", so the raw URL is not a reliable key."""
+    return urllib.parse.unquote(s["url"]) if s.get("url") else f"{s.get('title')}|{s.get('publisher')}"
 
 
 def dump(path, data, indent=1):
@@ -249,7 +250,14 @@ class Store:
     def save(self):
         order = ["store_id", "name", "aliases", "wikipedia_title", "title_variants"] + SHARED + [
             "actor_specific", "from", "filled_from", "conflicts", "identity_notes", "review", "appearances", "sources"]
-        self.recs = [{k: r[k] for k in order if k in r} for r in sorted(self.recs, key=lambda r: r["store_id"])]
+        for r in self.recs:                           # one entry per source: fold same-key entries into the first
+            kept = {}
+            for s in r["sources"]:
+                k = kept.setdefault(skey(s), s)
+                if k is not s:
+                    k["cited_by"] += [c for c in s["cited_by"] if c not in k["cited_by"]]
+            r["sources"] = list(kept.values())
+        self.recs =[{k: r[k] for k in order if k in r} for r in sorted(self.recs, key=lambda r: r["store_id"])]
         self.path.parent.mkdir(parents=True, exist_ok=True)
         dump(self.path, self.recs)
 
